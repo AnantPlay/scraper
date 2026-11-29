@@ -33,4 +33,12 @@ TMDB_KEY=... node languages.mjs          # every language
 TMDB_KEY=... node languages.mjs Hindi    # one
 ```
 
+## Events
+
+`events.mjs` builds [`events.json`](events.json), the **events** source: today's sports events, live and coming up, each with the sites showing it. The schedule comes from [Matchora's developer API](https://matchora.st/developers) (free, no key) and from CricHD's front page; a game both list becomes one event with both sites. Each event carries its `popularity` (channels carrying it plus people watching) and the `countries` it is on TV in, and the file lists the sports each country follows most (`favorites`): AnantPlay shows them on its Sports tab as Live now and Coming up, your country's sports and the biggest games first. A GitHub Action runs it every 30 minutes; when no schedule answers, the run fails and the old file stays.
+
+```sh
+node events.mjs      # writes events.json
+```
+
 This product uses the TMDB API but is not endorsed or certified by TMDB.
