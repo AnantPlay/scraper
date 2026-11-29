@@ -68,6 +68,27 @@ export function crichd(html, base = CRICHD) {
   return out;
 }
 
+// CricHD's stream hosts whose players the app can play. The others are left out: one answers browsers only, one is gone
+const PLAYS = /(^|\.)trend8\.st$/;
+
+/**
+ * An event page's streams as links, each straight to the stream's own player: the page lists them in a table (Link n, channel,
+ * ..., Watch) behind an ad page that carries the player's address in ?src=. Opening that address skips the page and its ads.
+ */
+export function streams(html) {
+  const out = [];
+  for (const row of html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
+    const cells = [...row[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(c => text(c[1].replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' '));
+    const src = (row[1].match(/<a href="[^"]*[?&]src=([^"]+)"/) || [])[1];
+    if (!src || cells.length < 2) continue;
+    let url;
+    try { url = new URL(decodeURIComponent(text(src))); } catch { continue; }
+    if (!PLAYS.test(url.hostname) || out.some(l => l.url === url.href)) continue;
+    out.push({ name: `CricHD: ${cells[1] || 'Stream'}`, url: url.href });
+  }
+  return out;
+}
+
 // "Australia Cricket vs England Cricket" and "England vs Australia" are one game
 const key = e => e.title.toLowerCase().replace(/\b(cricket|fc|cf|women|men)\b/g, '').split(/\s+vs\.?\s+/).map(t => t.replace(/[^a-z0-9]+/g, ' ').trim()).sort().join('|');
 
@@ -96,7 +117,15 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   // one schedule down does not empty the file: the other still fills it
   const lists = await Promise.all([
     get(MATCHORA).then(t => matchora(JSON.parse(t), now)),
-    get(CRICHD).then(t => crichd(t)),
+    // each event's own page gives its streams; an event with none the app can play is left out
+    get(CRICHD).then(async t => {
+      const out = [];
+      for (const e of crichd(t)) {
+        e.links = await get(e.links[0].url).then(streams, () => []);
+        if (e.links.length) out.push(e);
+      }
+      return out;
+    }),
   ].map(p => p.catch(e => { console.error(String(e)); return []; })));
   const events = merge(...lists).filter(e => e.end > now);
   if (events.length < MIN_EVENTS) { console.error(`only ${events.length} events: kept the old file`); process.exit(1); }

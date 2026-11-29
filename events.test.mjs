@@ -1,7 +1,7 @@
 // node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { matchora, crichd, merge } from './events.mjs';
+import { matchora, crichd, merge, streams } from './events.mjs';
 
 const NOW = 1795968000;
 const game = (o = {}) => ({ home: 'Australia Cricket', away: 'England Cricket', league: 'T20 Series', sport: 'Cricket', kickoff: NOW - 3600, live: true, finished: false,
@@ -44,4 +44,15 @@ test('the same game from two schedules is one event with both sites', () => {
   const all = merge(matchora({ events: [game({ kickoff: start + 1800 }), game({ home: 'Arsenal', away: 'Chelsea', sport: 'Soccer', kickoff: start - 60, page_url: 'https://matchora.st/match/2' })] }, NOW), crichd(PAGE));
   assert.deepEqual(all.map(e => e.title), ['International League T20', 'Arsenal vs Chelsea', 'Australia Cricket vs England Cricket']);
   assert.deepEqual(all[2].links.map(l => l.name), ['Matchora', 'CricHD']);
+});
+
+test('an event page: its playable streams, straight to their players, named by channel', () => {
+  const row = (n, name, src) => `<tr> <td>Link ${n}</td> <td>${name}</td> <td>Yes</td> <td>1500</td> <td>3</td> <td>English</td> <td> <a href="https://ads.example/fr.php?src=${src}" target="_blank"> Watch </a> </td> </tr>`;
+  const page = `<table><tr><th>Link</th><th>Channel</th></tr>${row(1, 'Willow 2 HD', 'https://gone.example/embed/willow-2')}${row(2, 'Willow 2 HD', 'https://trend8.st/live-tv?ch=willow2-usa')}
+    ${row(3, 'Sony Ten 1', 'https://trend8.st/live-tv?ch=sony-in')}${row(4, 'Sony Ten 1', 'https://trend8.st/live-tv?ch=sony-in')}</table><a href="/cricket">Cricket</a>`;
+  assert.deepEqual(streams(page), [
+    { name: 'CricHD: Willow 2 HD', url: 'https://trend8.st/live-tv?ch=willow2-usa' },
+    { name: 'CricHD: Sony Ten 1', url: 'https://trend8.st/live-tv?ch=sony-in' },
+  ]);
+  assert.deepEqual(streams('<p>nothing here</p>'), []);
 });
