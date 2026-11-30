@@ -11,19 +11,6 @@
     "index": false
    },
    {
-    "name": "Catflix",
-    "url": "https://catflix.mov/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "PopcornMovies",
     "url": "https://popcornmovies.st/",
     "mirrors": [
@@ -187,6 +174,7 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -211,11 +199,9 @@
     "index": false
    },
    {
-    "name": "Reelix",
-    "url": "https://reelix.ac/",
-    "mirrors": [
-     "https://coreflix.tv/"
-    ],
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
     "tags": [
      "4K",
      "External Subs",
@@ -369,11 +355,28 @@
    },
    {
     "name": "moanatv.",
-    "url": "https://lfmx.app/",
-    "mirrors": [],
+    "url": "https://moanatv.live/",
+    "mirrors": [
+     "https://lfmx.app/"
+    ],
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Reelix",
+    "url": "https://reelix.ac/",
+    "mirrors": [
+     "https://coreflix.tv/"
+    ],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -1735,30 +1738,6 @@
     "index": false
    },
    {
-    "name": "CineWave",
-    "url": "https://watch.cinewave.qzz.io/",
-    "mirrors": [],
-    "tags": [
-     "22 Sources"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "HydraHD",
-    "url": "https://hydrahd.gd/",
-    "mirrors": [
-     "https://hydrahd.com/"
-    ],
-    "tags": [
-     "13 Sources"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "AuroraScreen",
     "url": "https://www.aurorascreen.mov/",
     "mirrors": [
@@ -1798,6 +1777,19 @@
     "index": false
    },
    {
+    "name": "HydraHD",
+    "url": "https://hydrahd.gd/",
+    "mirrors": [
+     "https://hydrahd.com/"
+    ],
+    "tags": [
+     "13 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "HDToday",
     "url": "https://hdtoday.com.tr/",
     "mirrors": [],
@@ -1816,6 +1808,17 @@
     "tags": [
      "38 Sources",
      "Pop up + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CineWave",
+    "url": "https://watch.cinewave.qzz.io/",
+    "mirrors": [],
+    "tags": [
+     "22 Sources"
     ],
     "group": "Multi-Server",
     "pick": false,
@@ -1859,7 +1862,7 @@
    },
    {
     "name": "Heartive",
-    "url": "https://heartiveplaystv.pages.dev/",
+    "url": "https://heartivewatch.pages.dev/",
     "mirrors": [],
     "tags": [
      "12 Sources",
@@ -3118,19 +3121,6 @@
     "index": false
    },
    {
-    "name": "Catflix",
-    "url": "https://catflix.mov/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "PopcornMovies",
     "url": "https://popcornmovies.st/",
     "mirrors": [
@@ -3294,6 +3284,7 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -3318,11 +3309,9 @@
     "index": false
    },
    {
-    "name": "Reelix",
-    "url": "https://reelix.ac/",
-    "mirrors": [
-     "https://coreflix.tv/"
-    ],
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
     "tags": [
      "4K",
      "External Subs",
@@ -3476,11 +3465,28 @@
    },
    {
     "name": "moanatv.",
-    "url": "https://lfmx.app/",
-    "mirrors": [],
+    "url": "https://moanatv.live/",
+    "mirrors": [
+     "https://lfmx.app/"
+    ],
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Reelix",
+    "url": "https://reelix.ac/",
+    "mirrors": [
+     "https://coreflix.tv/"
+    ],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -4745,30 +4751,6 @@
     "index": false
    },
    {
-    "name": "CineWave",
-    "url": "https://watch.cinewave.qzz.io/",
-    "mirrors": [],
-    "tags": [
-     "22 Sources"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "HydraHD",
-    "url": "https://hydrahd.gd/",
-    "mirrors": [
-     "https://hydrahd.com/"
-    ],
-    "tags": [
-     "13 Sources"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "AuroraScreen",
     "url": "https://www.aurorascreen.mov/",
     "mirrors": [
@@ -4808,6 +4790,19 @@
     "index": false
    },
    {
+    "name": "HydraHD",
+    "url": "https://hydrahd.gd/",
+    "mirrors": [
+     "https://hydrahd.com/"
+    ],
+    "tags": [
+     "13 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "HDToday",
     "url": "https://hdtoday.com.tr/",
     "mirrors": [],
@@ -4826,6 +4821,17 @@
     "tags": [
      "38 Sources",
      "Pop up + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CineWave",
+    "url": "https://watch.cinewave.qzz.io/",
+    "mirrors": [],
+    "tags": [
+     "22 Sources"
     ],
     "group": "Multi-Server",
     "pick": false,
@@ -4869,7 +4875,7 @@
    },
    {
     "name": "Heartive",
-    "url": "https://heartiveplaystv.pages.dev/",
+    "url": "https://heartivewatch.pages.dev/",
     "mirrors": [],
     "tags": [
      "12 Sources",
@@ -6552,7 +6558,7 @@
    },
    {
     "name": "Rerace",
-    "url": "https://www.rerace.net/sports/",
+    "url": "https://www.rerace.lol/sports/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -7127,7 +7133,7 @@
    },
    {
     "name": "Rerace",
-    "url": "https://www.rerace.net/",
+    "url": "https://www.rerace.lol/",
     "mirrors": [],
     "tags": [
      "Motorsports Replays"
@@ -9613,19 +9619,6 @@
      "Anime",
      "Sub",
      "Dub",
-     "1080p"
-    ],
-    "group": "Chinese",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Anime1",
-    "url": "https://anime1.me/",
-    "mirrors": [],
-    "tags": [
-     "Anime",
-     "Sub",
      "1080p"
     ],
     "group": "Chinese",
@@ -15195,17 +15188,6 @@
     "index": false
    },
    {
-    "name": "Diziizle",
-    "url": "https://www.diziizle.you/",
-    "mirrors": [],
-    "tags": [
-     "TV"
-    ],
-    "group": "Turkish",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "Dizibox",
     "url": "https://www.dizibox.live/",
     "mirrors": [],
@@ -15232,9 +15214,9 @@
    },
    {
     "name": "Turkish123",
-    "url": "https://ahs.turkish123.com/",
+    "url": "https://turkish123.wtf/",
     "mirrors": [
-     "https://www.yoturkish.com"
+     "https://yoturkish.to/"
     ],
     "tags": [
      "Turkish TV w",
