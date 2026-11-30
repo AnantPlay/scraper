@@ -1,12 +1,14 @@
 // Builds collections.json, the brand lists inside a platform (Disney+ > Marvel, Pixar...) that AnantPlay shows, from TMDB.
-// Usage: TMDB_KEY=<v3 key or v4 token> node brands.mjs [out.json]   (default collections.json)
+// Usage: TMDB_KEY=<v3 key or v4 token> node brands.mjs [out.json] [dir]   (default collections.json, brands: each brand's whole list in files)
 //        TMDB_KEY=... node brands.mjs --check                        prints the names behind brands.json's company / network ids
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 
 const API = 'https://api.themoviedb.org/3', IMG = 'https://image.tmdb.org/t/p/w342';
 const MIN = 10;      // fewer titles for a brand means a wrong id or a TMDB change: fail, keep the old file
 const PAGES = 10;    // per query: the 200 most popular (a brand's `pages` in brands.json says otherwise: a big studio keeps its top 100)
 const MIN_GROUP = 5;
+const DEEP = 50;       // per query, for a brand's whole list: up to 1000 titles, most popular first
+const PER_FILE = 100;  // titles per file of a whole list: brands/<brand>/<movie|series>-<n>.json, n from 1 (the app loads the next as you scroll)
 
 const key = process.env.TMDB_KEY || '';
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -87,6 +89,14 @@ export function finish(brand, titles) {
   return out.map(({ date, ...t }) => t);
 }
 
+/** A whole list in files: each title once, most popular first, PER_FILE to a file (the last one shorter). */
+export function pagesOf(titles, per = PER_FILE) {
+  const seen = new Set(), all = titles.filter(t => t && t.name && !seen.has(t.id) && seen.add(t.id)).sort((a, b) => b.pop - a.pop).map(({ date, ...t }) => t);
+  const out = [];
+  for (let i = 0; i < all.length; i += per) out.push(all.slice(i, i + per));
+  return out;
+}
+
 /** A discover query's results, most popular first, PAGES pages at most. */
 export async function* discover(kind, query, pages = PAGES) {
   const params = { sort_by: 'popularity.desc', include_adult: 'false', 'vote_count.gte': kind === 'tv' ? '10' : '30', ...query };
@@ -97,10 +107,12 @@ export async function* discover(kind, query, pages = PAGES) {
   }
 }
 
-async function build(config, old) {
-  // IMDb ids found before are kept: one TMDB call per new title only
+async function build(config, old, deep) {
+  // IMDb ids found before are kept: one TMDB call per new title only (also those of the whole lists, in their files)
   const known = new Map();
   for (const p of Object.values((old && old.platforms) || {})) for (const b of p.brands || []) for (const t of b.titles || []) known.set(t.type + t.tmdb, t.id);
+  for (const list of Object.values(deep)) for (const t of list) known.set(t.type + t.tmdb, t.id);
+  const whole = {};   // brand > its whole list, both kinds
   const today = new Date().toISOString().slice(0, 10);
   const out = { platforms: {} };
   for (const [pid, p] of Object.entries(config.platforms)) {
@@ -112,15 +124,21 @@ async function build(config, old) {
         if (Object.keys(extra).length) for (const { kind, match, ...query } of b.queries.filter(q => !only || q.kind === only))
           for await (const item of discover(kind, { ...query, ...extra }, b.pages)) inGroup.set(kind + item.id, [...(inGroup.get(kind + item.id) || []), id]);
       const titles = [];
+      whole[b.id] = [];
       // `match`: only titles whose name fits (a studio that makes more than the brand: Lucasfilm also made Indiana Jones)
+      // The first `pages` pages are the brand's list in collections.json (as before); DEEP pages are its whole list
       for (const { kind, match, ...query } of b.queries) {
         const fits = match ? new RegExp(match, 'i') : null;
-        for await (const item of discover(kind, query, b.pages)) {
+        let n = 0;
+        for await (const item of discover(kind, query, DEEP)) {
+          const top = n++ < (b.pages || PAGES) * 20;
           if (fits && !fits.test(item.title || item.name || '')) continue;
           let imdb = known.get((kind === 'tv' ? 'series' : 'movie') + item.id);
-          if (!imdb) imdb = (await tmdb(`/${kind}/${item.id}/external_ids`)).imdb_id || '';
+          if (!imdb) { imdb = (await tmdb(`/${kind}/${item.id}/external_ids`)).imdb_id || ''; known.set((kind === 'tv' ? 'series' : 'movie') + item.id, imdb); }
           const about = { name: item.title || item.name || '', kind, year: +(item.release_date || item.first_air_date || '').slice(0, 4) };
-          titles.push(toTitle(kind, item, imdb, today, tagsOf(b.groups, about, inGroup.get(kind + item.id))));
+          const t = toTitle(kind, item, imdb, today, tagsOf(b.groups, about, inGroup.get(kind + item.id)));
+          if (top) titles.push(t);
+          whole[b.id].push(t);
         }
       }
       const done = finish(b.id, titles);
@@ -129,6 +147,30 @@ async function build(config, old) {
       if (groups.length) console.log(`  rows: ${groups.map(g => `${g.name} ${done.filter(t => (t.tags || []).includes(g.id)).length}`).join(', ')}`);
       out.platforms[pid].brands.push({ id: b.id, name: b.name, color: b.color, ...(groups.length ? { groups } : {}), titles: done });
     }
+  }
+  return { out, whole };
+}
+
+/** The whole lists as files under `dir` (brands/): <brand>/<movie|series>-<n>.json, each {"titles": [...]}; old files go first. */
+function writeWhole(dir, whole) {
+  for (const [brand, titles] of Object.entries(whole)) {
+    rmSync(`${dir}/${brand}`, { recursive: true, force: true });
+    mkdirSync(`${dir}/${brand}`, { recursive: true });
+    for (const kind of ['movie', 'series']) {
+      const pages = pagesOf(titles.filter(t => t && t.type === kind));
+      pages.forEach((p, i) => writeFileSync(`${dir}/${brand}/${kind}-${i + 1}.json`, JSON.stringify({ titles: p }) + '\n'));
+      if (pages.length) console.log(`  ${brand} ${kind}: ${pages.reduce((n, p) => n + p.length, 0)} titles in ${pages.length} files`);
+    }
+  }
+}
+
+/** The titles of the whole lists written before (for their IMDb ids). */
+function readWhole(dir) {
+  const out = {};
+  if (!existsSync(dir)) return out;
+  for (const brand of readdirSync(dir)) {
+    out[brand] = [];
+    for (const f of readdirSync(`${dir}/${brand}`)) try { out[brand].push(...JSON.parse(readFileSync(`${dir}/${brand}/${f}`, 'utf8')).titles); } catch { }
   }
   return out;
 }
@@ -142,8 +184,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       for (const id of (q.with_networks || '').split('|').filter(Boolean)) console.log(b.id, 'network', id, (await tmdb(`/network/${id}`)).name);
     }
   } else {
-    const file = process.argv[2] || 'collections.json';
+    const file = process.argv[2] || 'collections.json', dir = process.argv[3] || 'brands';
     const old = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
-    writeFileSync(file, JSON.stringify(await build(config, old), null, 1) + '\n');
+    const { out, whole } = await build(config, old, readWhole(dir));
+    writeFileSync(file, JSON.stringify(out, null, 1) + '\n');
+    writeWhole(dir, whole);
   }
 }

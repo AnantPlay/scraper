@@ -25,7 +25,7 @@ jobs:
           TMDB_KEY: ${{ secrets.TMDB_KEY }}
       - name: Commit when it changed
         run: |
-          git add collections.json
+          git add -A collections.json brands
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

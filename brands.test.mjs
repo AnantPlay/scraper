@@ -1,7 +1,7 @@
 // node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { toTitle, finish, groupsOf, tagsOf } from './brands.mjs';
+import { toTitle, finish, groupsOf, tagsOf, pagesOf } from './brands.mjs';
 
 test('toTitle: shape, and what is left out', () => {
   const t = toTitle('tv', { id: 85271, name: 'WandaVision', first_air_date: '2021-01-15', poster_path: '/a.jpg' }, 'tt9140560', '2026-11-14');
@@ -44,4 +44,13 @@ test('tagsOf: by narrowed query, by name, by kind, by years', () => {
   assert.deepEqual(tagsOf(groups, t('A film'), ['channel']), []);
   assert.deepEqual(tagsOf(null, t('Anything')), []);
   assert.deepEqual(toTitle('movie', { id: 1, title: 'Doc', release_date: '2020-01-01', genre_ids: [99] }, 'tt1', '2026-11-14').tags, ['documentary']);
+});
+
+test('pagesOf: a whole list in files, each title once, most popular first, no working date', () => {
+  const titles = Array.from({ length: 250 }, (_, i) => ({ id: 'tt' + i, type: 'movie', name: 'T' + i, pop: i, date: '2020-01-01' }));
+  const pages = pagesOf([...titles, titles[5], null]);
+  assert.deepEqual(pages.map(p => p.length), [100, 100, 50]);
+  assert.equal(pages[0][0].name, 'T249');
+  assert.equal('date' in pages[0][0], false);
+  assert.deepEqual(pagesOf([]), []);
 });
