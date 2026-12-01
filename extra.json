@@ -1,4 +1,5 @@
 {
+ "remove": ["rivestream.app"],
  "rows": {
   "movies": [{"name": "Bingr", "url": "https://bingr.one/", "pick": true}],
   "tv": [{"name": "Bingr", "url": "https://bingr.one/", "pick": true}],

@@ -103,9 +103,13 @@ export function parseLanguages(md) {
 
 /**
  * Hand-picked additions on top of the lists (extra.json: {"rows": {"anime": [site, ...]}}): a site already in a row takes the
- * extra's fields (pick: true moves it up), a new one is added; the row is ordered again.
+ * extra's fields (pick: true moves it up), a new one is added; the row is ordered again. "remove": [host, ...] drops the sites
+ * at those addresses (or with them as a mirror) from every row: checked not to play.
  */
 export function applyExtra(rows, extra) {
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+  const gone = new Set(((extra && extra.remove) || []).map(h => h.replace(/^www\./, '')));
+  if (gone.size) for (const r in rows) rows[r] = rows[r].filter(s => ![s.url, ...(s.mirrors || [])].some(u => gone.has(host(u))));
   for (const [r, sites] of Object.entries((extra && extra.rows) || {})) {
     if (!rows[r]) continue;
     for (const x of sites) {

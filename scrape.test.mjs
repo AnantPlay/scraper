@@ -79,3 +79,10 @@ test('applyExtra adds a site, or updates and moves one already there', () => {
   assert.deepEqual(rows.anime.map(s => [s.name, s.group, s.pick]), [['B', 'Anime Streaming', false]]);
   assert.equal(rows.nope, undefined);
 });
+
+test('applyExtra removes a site by its address or a mirror, in every row', () => {
+  const rows = { movies: [{ name: 'R', url: 'https://www.r.example/' }, { name: 'K', url: 'https://k.example/' }, { name: 'M', url: 'https://m.example/', mirrors: ['https://r2.example/'] }], tv: [{ name: 'R', url: 'https://www.r.example/' }] };
+  applyExtra(rows, { remove: ['r.example', 'r2.example'] });
+  assert.deepEqual(rows.movies.map(s => s.name), ['K']);
+  assert.deepEqual(rows.tv, []);
+});
