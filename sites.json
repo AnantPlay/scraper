@@ -365,26 +365,6 @@
     "index": false
    },
    {
-    "name": "Rive",
-    "url": "https://www.rivestream.app/",
-    "mirrors": [
-     "https://rivestream.st/",
-     "https://rivestream.pro/",
-     "https://rivestream.cz/",
-     "https://watch.corsflix.net",
-     "https://watch.corsflix.dpdns.org"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Basement",
     "url": "https://basement.rest/",
     "mirrors": [],
@@ -432,6 +412,19 @@
     "index": false
    },
    {
+    "name": "LE MOVIE",
+    "url": "https://lemovie.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "NEPU",
     "url": "https://nepu.io/",
     "mirrors": [
@@ -446,13 +439,16 @@
     "index": false
    },
    {
-    "name": "LE MOVIE",
-    "url": "https://lemovie.site/",
-    "mirrors": [],
+    "name": "EE3",
+    "url": "https://ee3.me/",
+    "mirrors": [
+     "https://rips.cc/"
+    ],
     "tags": [
-     "720p",
-     "Dual Audio",
-     "Pop up + Redirect Free"
+     "1080p",
+     "Pop up + Redirect Free",
+     "Invite Codes: mpgh or 1hack",
+     "Requires Sign-Up"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -754,6 +750,19 @@
     "index": false
    },
    {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Lightflix",
     "url": "https://lightflix.app/",
     "mirrors": [
@@ -807,19 +816,6 @@
      "4K",
      "Dual Audio",
      "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Sleepy",
-    "url": "https://sleepy.lat/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1064,7 +1060,7 @@
      "https://cinemaos.in"
     ],
     "tags": [
-     "1080p",
+     "4K",
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
@@ -2607,23 +2603,6 @@
     "index": false
    },
    {
-    "name": "Rive",
-    "url": "https://www.rivestream.app/kdrama",
-    "mirrors": [
-     "https://rivestream.st/kdrama",
-     "https://rivestream.pro/kdrama",
-     "https://rivestream.cz/kdrama"
-    ],
-    "tags": [
-     "Korean Drama",
-     "TV",
-     "Movies"
-    ],
-    "group": "Drama Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "Vidbox",
     "url": "https://vidbox.wtf/asian-drama",
     "mirrors": [],
@@ -3475,26 +3454,6 @@
     "index": false
    },
    {
-    "name": "Rive",
-    "url": "https://www.rivestream.app/",
-    "mirrors": [
-     "https://rivestream.st/",
-     "https://rivestream.pro/",
-     "https://rivestream.cz/",
-     "https://watch.corsflix.net",
-     "https://watch.corsflix.dpdns.org"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Basement",
     "url": "https://basement.rest/",
     "mirrors": [],
@@ -3542,6 +3501,19 @@
     "index": false
    },
    {
+    "name": "LE MOVIE",
+    "url": "https://lemovie.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "NEPU",
     "url": "https://nepu.io/",
     "mirrors": [
@@ -3556,13 +3528,16 @@
     "index": false
    },
    {
-    "name": "LE MOVIE",
-    "url": "https://lemovie.site/",
-    "mirrors": [],
+    "name": "EE3",
+    "url": "https://ee3.me/",
+    "mirrors": [
+     "https://rips.cc/"
+    ],
     "tags": [
-     "720p",
-     "Dual Audio",
-     "Pop up + Redirect Free"
+     "1080p",
+     "Pop up + Redirect Free",
+     "Invite Codes: mpgh or 1hack",
+     "Requires Sign-Up"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -3767,6 +3742,19 @@
     "index": false
    },
    {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Lightflix",
     "url": "https://lightflix.app/",
     "mirrors": [
@@ -3820,19 +3808,6 @@
      "4K",
      "Dual Audio",
      "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Sleepy",
-    "url": "https://sleepy.lat/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4077,7 +4052,7 @@
      "https://cinemaos.in"
     ],
     "tags": [
-     "1080p",
+     "4K",
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
@@ -5750,23 +5725,6 @@
     "index": false
    },
    {
-    "name": "Rive",
-    "url": "https://www.rivestream.app/kdrama",
-    "mirrors": [
-     "https://rivestream.st/kdrama",
-     "https://rivestream.pro/kdrama",
-     "https://rivestream.cz/kdrama"
-    ],
-    "tags": [
-     "Korean Drama",
-     "TV",
-     "Movies"
-    ],
-    "group": "Drama Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "Vidbox",
     "url": "https://vidbox.wtf/asian-drama",
     "mirrors": [],
@@ -6256,22 +6214,6 @@
     "index": false
    },
    {
-    "name": "Rive",
-    "url": "https://www.rivestream.app/iptv",
-    "mirrors": [
-     "https://rivestream.st/iptv",
-     "https://rivestream.pro/iptv",
-     "https://rivestream.cz/iptv"
-    ],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "vipotv",
     "url": "https://vipotv.com/",
     "mirrors": [],
@@ -6405,6 +6347,28 @@
     "index": false
    },
    {
+    "name": "ScoreZone TV",
+    "url": "https://scorezone.cv/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Reedstreams",
+    "url": "https://reedstreams.pk/",
+    "mirrors": [
+     "https://reedstreams.st/"
+    ],
+    "tags": [
+     "Stream Aggregator"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "StreamEast",
     "url": "https://streameast.ga/",
     "mirrors": [
@@ -6430,19 +6394,6 @@
      "https://rentry.co/daddylivehd"
     ],
     "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Reedstreams",
-    "url": "https://reedstreams.to/",
-    "mirrors": [
-     "https://reedstreams.st/"
-    ],
-    "tags": [
-     "Stream Aggregator"
-    ],
     "group": "Live Sports",
     "pick": false,
     "index": false
@@ -6559,15 +6510,6 @@
    {
     "name": "Rerace",
     "url": "https://www.rerace.lol/sports/",
-    "mirrors": [],
-    "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "ScoreZone TV",
-    "url": "https://scorezonetv.live/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -8417,22 +8359,6 @@
     "index": false
    },
    {
-    "name": "Rive",
-    "url": "https://www.rivestream.app/iptv",
-    "mirrors": [
-     "https://rivestream.st/iptv",
-     "https://rivestream.pro/iptv",
-     "https://rivestream.cz/iptv"
-    ],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "Global Free TV",
     "url": "https://www.globalfreetv.com/",
     "mirrors": [],
@@ -8732,9 +8658,11 @@
    {
     "name": "SPELUNKR",
     "url": "https://spelunkr.tv/",
-    "mirrors": [],
+    "mirrors": [
+     "https://www.backwhentv.com/tv/"
+    ],
     "tags": [
-     "Cable TV Style Internet Archive Stream Browser"
+     "Cable TV Style Archive Stream Browsers"
     ],
     "group": "Stream Lounges",
     "pick": false,
@@ -10193,6 +10121,19 @@
      "TV",
      "Anime",
      "Dub"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Movix",
+    "url": "https://movix.online/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
     ],
     "group": "French",
     "pick": false,
