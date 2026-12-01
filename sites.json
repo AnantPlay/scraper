@@ -11,21 +11,6 @@
     "index": false
    },
    {
-    "name": "PopcornMovies",
-    "url": "https://popcornmovies.st/",
-    "mirrors": [
-     "https://bingebox.ac/"
-    ],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Atlantic",
     "url": "https://atlantic.bz/",
     "mirrors": [
@@ -212,18 +197,13 @@
     "index": false
    },
    {
-    "name": "Rive",
-    "url": "https://www.rivestream.app/",
+    "name": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
     "mirrors": [
-     "https://rivestream.st/",
-     "https://rivestream.pro/",
-     "https://rivestream.cz/",
-     "https://watch.corsflix.net",
-     "https://watch.corsflix.dpdns.org"
+     "https://bingebox.ac/"
     ],
     "tags": [
      "4K",
-     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -355,9 +335,9 @@
    },
    {
     "name": "moanatv.",
-    "url": "https://moanatv.live/",
+    "url": "https://lfmx.app/",
     "mirrors": [
-     "https://lfmx.app/"
+     "https://moanatv.live/"
     ],
     "tags": [
      "4K",
@@ -377,6 +357,26 @@
     ],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Rive",
+    "url": "https://www.rivestream.app/",
+    "mirrors": [
+     "https://rivestream.st/",
+     "https://rivestream.pro/",
+     "https://rivestream.cz/",
+     "https://watch.corsflix.net",
+     "https://watch.corsflix.dpdns.org"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -935,6 +935,19 @@
     "index": false
    },
    {
+    "name": "Plyx",
+    "url": "https://plyx.cc/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Zenox",
     "url": "https://zenox.lol/",
     "mirrors": [],
@@ -1093,19 +1106,6 @@
     "tags": [
      "4K",
      "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Plyx",
-    "url": "https://plyx.cc/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "External Subs"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3121,21 +3121,6 @@
     "index": false
    },
    {
-    "name": "PopcornMovies",
-    "url": "https://popcornmovies.st/",
-    "mirrors": [
-     "https://bingebox.ac/"
-    ],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Atlantic",
     "url": "https://atlantic.bz/",
     "mirrors": [
@@ -3322,18 +3307,13 @@
     "index": false
    },
    {
-    "name": "Rive",
-    "url": "https://www.rivestream.app/",
+    "name": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
     "mirrors": [
-     "https://rivestream.st/",
-     "https://rivestream.pro/",
-     "https://rivestream.cz/",
-     "https://watch.corsflix.net",
-     "https://watch.corsflix.dpdns.org"
+     "https://bingebox.ac/"
     ],
     "tags": [
      "4K",
-     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3465,9 +3445,9 @@
    },
    {
     "name": "moanatv.",
-    "url": "https://moanatv.live/",
+    "url": "https://lfmx.app/",
     "mirrors": [
-     "https://lfmx.app/"
+     "https://moanatv.live/"
     ],
     "tags": [
      "4K",
@@ -3487,6 +3467,26 @@
     ],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Rive",
+    "url": "https://www.rivestream.app/",
+    "mirrors": [
+     "https://rivestream.st/",
+     "https://rivestream.pro/",
+     "https://rivestream.cz/",
+     "https://watch.corsflix.net",
+     "https://watch.corsflix.dpdns.org"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3948,6 +3948,19 @@
     "index": false
    },
    {
+    "name": "Plyx",
+    "url": "https://plyx.cc/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Zenox",
     "url": "https://zenox.lol/",
     "mirrors": [],
@@ -4106,19 +4119,6 @@
     "tags": [
      "4K",
      "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Plyx",
-    "url": "https://plyx.cc/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "External Subs"
     ],
     "group": "Stream Aggregators",
     "pick": false,
