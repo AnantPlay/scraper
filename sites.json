@@ -11,22 +11,6 @@
     "index": false
    },
    {
-    "name": "Atlantic",
-    "url": "https://atlantic.bz/",
-    "mirrors": [
-     "https://fprime.at/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ShuttleTV",
     "url": "https://shuttletv.pk/",
     "mirrors": [
@@ -92,7 +76,8 @@
     "name": "Vivarium",
     "url": "https://vivarium.st/",
     "mirrors": [
-     "https://vivarium.cx/"
+     "https://vivarium.cx/",
+     "https://sinya.st/"
     ],
     "tags": [
      "4K",
@@ -204,6 +189,22 @@
     ],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Atlantic",
+    "url": "https://atlantic.bz/",
+    "mirrors": [
+     "https://fprime.at/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -359,6 +360,19 @@
      "4K",
      "External Subs",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -747,19 +761,6 @@
     ],
     "group": "Film Archives",
     "pick": true,
-    "index": false
-   },
-   {
-    "name": "Sleepy",
-    "url": "https://sleepy.lat/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
     "index": false
    },
    {
@@ -1223,24 +1224,24 @@
     "index": false
    },
    {
-    "name": "3eyedraven",
-    "url": "https://3eyedraven.watch/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "Mapple",
     "url": "https://mapple.fun/",
     "mirrors": [],
     "tags": [
      "4K",
      "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "3eyedraven",
+    "url": "https://3eyedraven.watch/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3100,22 +3101,6 @@
     "index": false
    },
    {
-    "name": "Atlantic",
-    "url": "https://atlantic.bz/",
-    "mirrors": [
-     "https://fprime.at/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ShuttleTV",
     "url": "https://shuttletv.pk/",
     "mirrors": [
@@ -3181,7 +3166,8 @@
     "name": "Vivarium",
     "url": "https://vivarium.st/",
     "mirrors": [
-     "https://vivarium.cx/"
+     "https://vivarium.cx/",
+     "https://sinya.st/"
     ],
     "tags": [
      "4K",
@@ -3293,6 +3279,22 @@
     ],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Atlantic",
+    "url": "https://atlantic.bz/",
+    "mirrors": [
+     "https://fprime.at/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3448,6 +3450,19 @@
      "4K",
      "External Subs",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3739,19 +3754,6 @@
     ],
     "group": "Drama Streaming",
     "pick": true,
-    "index": false
-   },
-   {
-    "name": "Sleepy",
-    "url": "https://sleepy.lat/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
     "index": false
    },
    {
@@ -4215,24 +4217,24 @@
     "index": false
    },
    {
-    "name": "3eyedraven",
-    "url": "https://3eyedraven.watch/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "Mapple",
     "url": "https://mapple.fun/",
     "mirrors": [],
     "tags": [
      "4K",
      "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "3eyedraven",
+    "url": "https://3eyedraven.watch/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -5850,6 +5852,18 @@
     "index": false
    },
    {
+    "name": "SportsBite TV",
+    "url": "https://sportsbite.org/channels",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "DaddyLive TV",
     "url": "https://thedaddy.li/",
     "mirrors": [
@@ -5882,18 +5896,6 @@
     "mirrors": [
      "https://iptv-web.app/"
     ],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "SportsBite TV",
-    "url": "https://sportsbite.org/channels",
-    "mirrors": [],
     "tags": [
      "TV",
      "Sports"
@@ -6268,7 +6270,7 @@
    },
    {
     "name": "BINTV",
-    "url": "https://www.bintv.cc/",
+    "url": "https://www.bintv.app",
     "mirrors": [
      "https://discord.com/invite/fp3EQjFAJQ"
     ],
@@ -8112,6 +8114,18 @@
     "index": false
    },
    {
+    "name": "SportsBite TV",
+    "url": "https://sportsbite.org/channels",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "DaddyLive TV",
     "url": "https://thedaddy.li/",
     "mirrors": [
@@ -8144,18 +8158,6 @@
     "mirrors": [
      "https://iptv-web.app/"
     ],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "SportsBite TV",
-    "url": "https://sportsbite.org/channels",
-    "mirrors": [],
     "tags": [
      "TV",
      "Sports"
