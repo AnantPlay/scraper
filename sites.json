@@ -11,23 +11,6 @@
     "index": false
    },
    {
-    "name": "SweetFox",
-    "url": "https://sweetfox.st/",
-    "mirrors": [
-     "http://sweetfox.app/",
-     "https://111flix.net/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "FlyStream",
     "url": "https://flystream.net/",
     "mirrors": [
@@ -213,14 +196,16 @@
     "index": false
    },
    {
-    "name": "Flixer",
-    "url": "https://flixer.gd",
+    "name": "SweetFox",
+    "url": "https://sweetfox.st/",
     "mirrors": [
-     "https://flixer.cx/",
-     "https://hexa.su/"
+     "http://sweetfox.app/",
+     "https://111flix.net/"
     ],
     "tags": [
-     "1080p",
+     "4K",
+     "Dual Audio",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -277,7 +262,7 @@
     "tags": [
      "4K",
      "External Subs",
-     "Popup + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -372,6 +357,21 @@
      "1080p",
      "Dual Audio",
      "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Flixer",
+    "url": "https://flixer.gd",
+    "mirrors": [
+     "https://flixer.cx/",
+     "https://hexa.su/"
+    ],
+    "tags": [
+     "1080p",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -1254,7 +1254,7 @@
    },
    {
     "name": "SubZero",
-    "url": "https://subzero.pw/",
+    "url": "https://subzero.pw/home",
     "mirrors": [],
     "tags": [
      "4K",
@@ -3155,23 +3155,6 @@
     "index": false
    },
    {
-    "name": "SweetFox",
-    "url": "https://sweetfox.st/",
-    "mirrors": [
-     "http://sweetfox.app/",
-     "https://111flix.net/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "FlyStream",
     "url": "https://flystream.net/",
     "mirrors": [
@@ -3357,14 +3340,16 @@
     "index": false
    },
    {
-    "name": "Flixer",
-    "url": "https://flixer.gd",
+    "name": "SweetFox",
+    "url": "https://sweetfox.st/",
     "mirrors": [
-     "https://flixer.cx/",
-     "https://hexa.su/"
+     "http://sweetfox.app/",
+     "https://111flix.net/"
     ],
     "tags": [
-     "1080p",
+     "4K",
+     "Dual Audio",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -3421,7 +3406,7 @@
     "tags": [
      "4K",
      "External Subs",
-     "Popup + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3516,6 +3501,21 @@
      "1080p",
      "Dual Audio",
      "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Flixer",
+    "url": "https://flixer.gd",
+    "mirrors": [
+     "https://flixer.cx/",
+     "https://hexa.su/"
+    ],
+    "tags": [
+     "1080p",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -4301,7 +4301,7 @@
    },
    {
     "name": "SubZero",
-    "url": "https://subzero.pw/",
+    "url": "https://subzero.pw/home",
     "mirrors": [],
     "tags": [
      "4K",
