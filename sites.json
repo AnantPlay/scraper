@@ -1867,6 +1867,18 @@
     "index": false
    },
    {
+    "name": "Heartive",
+    "url": "https://heartivewatch.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "12 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "VylaTube",
     "url": "https://yt.vyla.cc/",
     "mirrors": [],
@@ -1919,18 +1931,6 @@
     "mirrors": [],
     "tags": [
      "30 Sources",
-     "Popup + Redirect Free"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Heartive",
-    "url": "https://heartivewatch.pages.dev/",
-    "mirrors": [],
-    "tags": [
-     "12 Sources",
      "Popup + Redirect Free"
     ],
     "group": "Multi-Server",
@@ -4926,6 +4926,18 @@
     "index": false
    },
    {
+    "name": "Heartive",
+    "url": "https://heartivewatch.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "12 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "VylaTube",
     "url": "https://yt.vyla.cc/",
     "mirrors": [],
@@ -4978,18 +4990,6 @@
     "mirrors": [],
     "tags": [
      "30 Sources",
-     "Popup + Redirect Free"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Heartive",
-    "url": "https://heartivewatch.pages.dev/",
-    "mirrors": [],
-    "tags": [
-     "12 Sources",
      "Popup + Redirect Free"
     ],
     "group": "Multi-Server",
@@ -6424,6 +6424,19 @@
     "index": false
    },
    {
+    "name": "Reedstreams",
+    "url": "https://reedstreams.pk/",
+    "mirrors": [
+     "https://reedstreams.st/"
+    ],
+    "tags": [
+     "Stream Aggregator"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "RoxieStreams",
     "url": "https://roxiestreams.su/",
     "mirrors": [
@@ -6474,19 +6487,6 @@
     "url": "https://scorezonetv.cv/",
     "mirrors": [],
     "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Reedstreams",
-    "url": "https://reedstreams.pk/",
-    "mirrors": [
-     "https://reedstreams.st/"
-    ],
-    "tags": [
-     "Stream Aggregator"
-    ],
     "group": "Live Sports",
     "pick": false,
     "index": false
@@ -7312,7 +7312,7 @@
     "name": "Miruro",
     "url": "https://miruro.cx",
     "mirrors": [
-     "https://anivault.tv/"
+     "https://anivault.moe/"
     ],
     "tags": [
      "Hard Subs",
@@ -7632,6 +7632,31 @@
     "index": false
    },
    {
+    "name": "HinataTV",
+    "url": "https://hinatatv.site/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "bAnime",
+    "url": "https://banime.top/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Lunar",
     "url": "https://lunarx.to/",
     "mirrors": [],
@@ -7688,19 +7713,6 @@
     "tags": [
      "Sub",
      "Dub"
-    ],
-    "group": "Anime Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "bAnime",
-    "url": "https://banime.top/",
-    "mirrors": [],
-    "tags": [
-     "Sub",
-     "Dub",
-     "Auto-Next"
     ],
     "group": "Anime Streaming",
     "pick": false,
