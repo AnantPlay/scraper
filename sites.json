@@ -11,19 +11,6 @@
     "index": false
    },
    {
-    "name": "CineLite",
-    "url": "https://cinelite.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Vivarium",
     "url": "https://vivarium.st/",
     "mirrors": [
@@ -213,12 +200,12 @@
     "index": false
    },
    {
-    "name": "dulo",
-    "url": "https://dulo.mov/",
+    "name": "CineLite",
+    "url": "https://cinelite.st/",
     "mirrors": [],
     "tags": [
      "4K",
-     "External Subs",
+     "Dual Audio",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -371,6 +358,19 @@
     "tags": [
      "1080p",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "dulo",
+    "url": "https://dulo.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3167,19 +3167,6 @@
     "index": false
    },
    {
-    "name": "CineLite",
-    "url": "https://cinelite.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Vivarium",
     "url": "https://vivarium.st/",
     "mirrors": [
@@ -3369,12 +3356,12 @@
     "index": false
    },
    {
-    "name": "dulo",
-    "url": "https://dulo.mov/",
+    "name": "CineLite",
+    "url": "https://cinelite.st/",
     "mirrors": [],
     "tags": [
      "4K",
-     "External Subs",
+     "Dual Audio",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -3527,6 +3514,19 @@
     "tags": [
      "1080p",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "dulo",
+    "url": "https://dulo.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
