@@ -439,6 +439,19 @@
     "index": false
    },
    {
+    "name": "Bikiniflix",
+    "url": "https://bikiniflix.xyz/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subtitles"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "NEPU",
     "url": "https://nepu.io/",
     "mirrors": [
@@ -463,20 +476,6 @@
      "Pop up + Redirect Free",
      "Invite Codes: mpgh or 1hack",
      "Requires Sign-Up"
-    ],
-    "group": "Dedicated-Server",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "Bikiniflix",
-    "url": "https://bikiniflix.xyz/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "External Subtitles",
-     "Popup + Redirect Free"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -933,6 +932,19 @@
     "index": false
    },
    {
+    "name": "RIVO",
+    "url": "https://rivo.st/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "TaroFlix",
     "url": "https://taroflix.net/",
     "mirrors": [
@@ -1063,19 +1075,6 @@
      "4K",
      "Dual Audio",
      "External Subs",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "RIVO",
-    "url": "https://rivo.st/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
      "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -1370,6 +1369,18 @@
     "index": false
    },
    {
+    "name": "Nocturne",
+    "url": "https://nocturne.rip/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "NetPlay",
     "url": "https://netplayz.icu/",
     "mirrors": [
@@ -1516,6 +1527,18 @@
     "index": false
    },
    {
+    "name": "AZMovies",
+    "url": "https://azmovies.to/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Flixtrz",
     "url": "https://flixtrz.com/",
     "mirrors": [],
@@ -1586,19 +1609,6 @@
     "tags": [
      "1080p",
      "Switch to Dedicated First Player"
-    ],
-    "group": "Dedicated-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "AZMovies",
-    "url": "https://azmovies.to/",
-    "mirrors": [],
-    "tags": [
-     "720p",
-     "External Subs",
-     "Some 3rd Party Hosts"
     ],
     "group": "Dedicated-Server",
     "pick": false,
@@ -3595,6 +3605,19 @@
     "index": false
    },
    {
+    "name": "Bikiniflix",
+    "url": "https://bikiniflix.xyz/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subtitles"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "NEPU",
     "url": "https://nepu.io/",
     "mirrors": [
@@ -3619,20 +3642,6 @@
      "Pop up + Redirect Free",
      "Invite Codes: mpgh or 1hack",
      "Requires Sign-Up"
-    ],
-    "group": "Dedicated-Server",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "Bikiniflix",
-    "url": "https://bikiniflix.xyz/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "External Subtitles",
-     "Popup + Redirect Free"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -3992,6 +4001,19 @@
     "index": false
    },
    {
+    "name": "RIVO",
+    "url": "https://rivo.st/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "TaroFlix",
     "url": "https://taroflix.net/",
     "mirrors": [
@@ -4122,19 +4144,6 @@
      "4K",
      "Dual Audio",
      "External Subs",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "RIVO",
-    "url": "https://rivo.st/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
      "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -4429,6 +4438,18 @@
     "index": false
    },
    {
+    "name": "Nocturne",
+    "url": "https://nocturne.rip/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "NetPlay",
     "url": "https://netplayz.icu/",
     "mirrors": [
@@ -4575,6 +4596,18 @@
     "index": false
    },
    {
+    "name": "AZMovies",
+    "url": "https://azmovies.to/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Flixtrz",
     "url": "https://flixtrz.com/",
     "mirrors": [],
@@ -4645,19 +4678,6 @@
     "tags": [
      "1080p",
      "Switch to Dedicated First Player"
-    ],
-    "group": "Dedicated-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "AZMovies",
-    "url": "https://azmovies.to/",
-    "mirrors": [],
-    "tags": [
-     "720p",
-     "External Subs",
-     "Some 3rd Party Hosts"
     ],
     "group": "Dedicated-Server",
     "pick": false,
@@ -6372,6 +6392,15 @@
     "index": false
    },
    {
+    "name": "sports4u",
+    "url": "https://sports4u.st/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Matchora",
     "url": "https://matchora.st/",
     "mirrors": [],
@@ -6381,7 +6410,7 @@
     "index": false
    },
    {
-    "name": "WatchSports(su)",
+    "name": "WatchSports",
     "url": "https://watchsports.su/",
     "mirrors": [],
     "tags": [],
@@ -6476,6 +6505,15 @@
    {
     "name": "LiveTV",
     "url": "https://livetv.sx/enx/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "offside(st)",
+    "url": "https://offside.st/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -7312,6 +7350,7 @@
     "name": "Miruro",
     "url": "https://miruro.cx",
     "mirrors": [
+     "https://miruro.to/",
      "https://anivault.moe/"
     ],
     "tags": [
@@ -13571,6 +13610,17 @@
     "tags": [
      "Live TV",
      "Sports"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TvTun",
+    "url": "https://tvtun.com/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
     ],
     "group": "Romanian",
     "pick": false,
