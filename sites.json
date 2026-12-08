@@ -56,9 +56,8 @@
    },
    {
     "name": "7Movies",
-    "url": "https://7movies.ws/",
+    "url": "https://7movies.mn/",
     "mirrors": [
-     "https://7movies.ac/",
      "https://7shows.st/"
     ],
     "tags": [
@@ -341,7 +340,7 @@
      "https://redflix.ac/"
     ],
     "tags": [
-     "1080p",
+     "4K",
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
@@ -1381,7 +1380,7 @@
     "name": "NetPlay",
     "url": "https://netplayz.icu/",
     "mirrors": [
-     "https://cinelove.live/"
+     "https://cinelove.top/"
     ],
     "tags": [
      "1080p",
@@ -1422,17 +1421,6 @@
     "tags": [
      "1080p",
      "Dual Audio"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "All About Movies",
-    "url": "https://allaboutmovies.pages.dev/",
-    "mirrors": [],
-    "tags": [
-     "1080p"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3219,9 +3207,8 @@
    },
    {
     "name": "7Movies",
-    "url": "https://7movies.ws/",
+    "url": "https://7movies.mn/",
     "mirrors": [
-     "https://7movies.ac/",
      "https://7shows.st/"
     ],
     "tags": [
@@ -3504,7 +3491,7 @@
      "https://redflix.ac/"
     ],
     "tags": [
-     "1080p",
+     "4K",
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
@@ -4447,7 +4434,7 @@
     "name": "NetPlay",
     "url": "https://netplayz.icu/",
     "mirrors": [
-     "https://cinelove.live/"
+     "https://cinelove.top/"
     ],
     "tags": [
      "1080p",
@@ -4488,17 +4475,6 @@
     "tags": [
      "1080p",
      "Dual Audio"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "All About Movies",
-    "url": "https://allaboutmovies.pages.dev/",
-    "mirrors": [],
-    "tags": [
-     "1080p"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -6587,15 +6563,6 @@
     "index": false
    },
    {
-    "name": "CMVTV",
-    "url": "https://cmvwd.lovable.app/",
-    "mirrors": [],
-    "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "GuruXsports",
     "url": "https://gurux.sportsguru.st/",
     "mirrors": [],
@@ -6996,17 +6963,6 @@
    {
     "name": "r/footballhighlights",
     "url": "https://www.reddit.com/r/footballhighlights/",
-    "mirrors": [],
-    "tags": [
-     "Football Replays"
-    ],
-    "group": "Sports Replays",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "FOOTReplays",
-    "url": "https://www.footreplays.com/",
     "mirrors": [],
     "tags": [
      "Football Replays"
@@ -7890,6 +7846,19 @@
    {
     "name": "WatchAnimeX",
     "url": "https://watchanimez.me/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KOIanime",
+    "url": "https://koianime.lol/",
     "mirrors": [],
     "tags": [
      "Sub",
