@@ -405,6 +405,66 @@
        "vote_count.gte": "0"
       }
      ]
+    },
+    {
+     "id": "aqprime",
+     "name": "AQ Prime",
+     "color": "#F5A623",
+     "queries": [
+      {
+       "kind": "movie",
+       "with_companies": "177636",
+       "vote_count.gte": "0"
+      }
+     ]
+    },
+    {
+     "id": "pinkfilm",
+     "name": "Pink Films",
+     "color": "#FF4F9A",
+     "queries": [
+      {
+       "kind": "movie",
+       "with_keywords": "159551|381597",
+       "vote_count.gte": "3"
+      }
+     ]
+    },
+    {
+     "id": "romanporno",
+     "name": "Roman Porno",
+     "color": "#C8102E",
+     "queries": [
+      {
+       "kind": "movie",
+       "with_keywords": "348517|368563",
+       "vote_count.gte": "0"
+      }
+     ]
+    },
+    {
+     "id": "playboytv",
+     "name": "Playboy TV",
+     "color": "#FFFFFF",
+     "queries": [
+      {
+       "kind": "tv",
+       "with_networks": "225",
+       "vote_count.gte": "0"
+      }
+     ]
+    },
+    {
+     "id": "shortime",
+     "name": "Shortime",
+     "color": "#FF6B6B",
+     "queries": [
+      {
+       "kind": "tv",
+       "with_networks": "7893",
+       "vote_count.gte": "0"
+      }
+     ]
     }
    ]
   }
