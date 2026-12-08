@@ -365,6 +365,48 @@
      ]
     }
    ]
+  },
+  "genres": {
+   "brands": [
+    {
+     "id": "erotic",
+     "name": "Erotic",
+     "color": "#E31E24",
+     "pages": 1,
+     "queries": [
+      {
+       "kind": "movie",
+       "with_keywords": "190370|155477|256466|207767|298666|302868"
+      },
+      {
+       "kind": "tv",
+       "with_keywords": "155477|190370|256466|298666|302868",
+       "vote_count.gte": "5"
+      }
+     ]
+    }
+   ]
+  },
+  "mature": {
+   "brands": [
+    {
+     "id": "vivamax",
+     "name": "Vivamax",
+     "color": "#E31E24",
+     "queries": [
+      {
+       "kind": "movie",
+       "with_companies": "149142",
+       "vote_count.gte": "0"
+      },
+      {
+       "kind": "tv",
+       "with_companies": "149142|173083",
+       "vote_count.gte": "0"
+      }
+     ]
+    }
+   ]
   }
  }
 }
