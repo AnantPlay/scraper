@@ -11,20 +11,6 @@
     "index": false
    },
    {
-    "name": "Cinejoy",
-    "url": "https://cinejoy.pk/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Movy",
     "url": "https://www.movy.sx/",
     "mirrors": [
@@ -212,12 +198,9 @@
     "index": false
    },
    {
-    "name": "Chillflix",
-    "url": "https://chillflix.lol/",
-    "mirrors": [
-     "https://toflix.co/",
-     "https://vuflix.co/"
-    ],
+    "name": "Cinejoy",
+    "url": "https://cinejoy.pk/",
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
@@ -381,6 +364,23 @@
     "mirrors": [],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Chillflix",
+    "url": "https://chillflix.lol/",
+    "mirrors": [
+     "https://toflix.co/",
+     "https://vuflix.co/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -712,18 +712,6 @@
      "Anime"
     ],
     "group": "Cartoon Streaming",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "DramaHQ",
-    "url": "https://dramahq.tv/",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Movies"
-    ],
-    "group": "Drama Streaming",
     "pick": true,
     "index": false
    },
@@ -3162,20 +3150,6 @@
     "index": false
    },
    {
-    "name": "Cinejoy",
-    "url": "https://cinejoy.pk/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Movy",
     "url": "https://www.movy.sx/",
     "mirrors": [
@@ -3363,12 +3337,9 @@
     "index": false
    },
    {
-    "name": "Chillflix",
-    "url": "https://chillflix.lol/",
-    "mirrors": [
-     "https://toflix.co/",
-     "https://vuflix.co/"
-    ],
+    "name": "Cinejoy",
+    "url": "https://cinejoy.pk/",
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
@@ -3532,6 +3503,23 @@
     "mirrors": [],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Chillflix",
+    "url": "https://chillflix.lol/",
+    "mirrors": [
+     "https://toflix.co/",
+     "https://vuflix.co/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3813,18 +3801,6 @@
      "3rd Party Hosts"
     ],
     "group": "TV Streaming",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "DramaHQ",
-    "url": "https://dramahq.tv/",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Movies"
-    ],
-    "group": "Drama Streaming",
     "pick": true,
     "index": false
    },
@@ -5946,30 +5922,6 @@
      "TV",
      "Sports",
      "Aggregator"
-    ],
-    "group": "Live TV",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "StreamSports99",
-    "url": "https://streamsports99.is/live-tv",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "SportsBite TV",
-    "url": "https://sportsbite.org/channels",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Sports"
     ],
     "group": "Live TV",
     "pick": true,
@@ -8212,30 +8164,6 @@
      "TV",
      "Sports",
      "Aggregator"
-    ],
-    "group": "Live TV",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "StreamSports99",
-    "url": "https://streamsports99.is/live-tv",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "SportsBite TV",
-    "url": "https://sportsbite.org/channels",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Sports"
     ],
     "group": "Live TV",
     "pick": true,
