@@ -3,10 +3,17 @@
   "movies": [
    {
     "name": "Bingr",
-    "url": "https://bingr.one/",
-    "mirrors": [],
-    "tags": [],
-    "group": "",
+    "url": "https://bingr.st/home",
+    "mirrors": [
+     "https://snugtv.one/"
+    ],
+    "tags": [
+     "4k",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
     "pick": true,
     "index": false
    },
@@ -301,8 +308,8 @@
     "name": "Ghostflix",
     "url": "https://ghostflix.st/",
     "mirrors": [
-     "https://redflix.st/",
-     "https://redflix.ac/"
+     "https://redflix.ac/",
+     "https://wolftv.st/"
     ],
     "tags": [
      "4K",
@@ -775,6 +782,20 @@
     "index": false
    },
    {
+    "name": "watched",
+    "url": "https://watched.cx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Lightflix",
     "url": "https://lightflix.app/",
     "mirrors": [
@@ -791,13 +812,11 @@
     "index": false
    },
    {
-    "name": "Bingr",
-    "url": "https://bingr.st/home",
-    "mirrors": [
-     "https://snugtv.one/"
-    ],
+    "name": "Reeflix",
+    "url": "https://reeflix.st/",
+    "mirrors": [],
     "tags": [
-     "4k",
+     "4K",
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
@@ -829,20 +848,6 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Reeflix",
-    "url": "https://reeflix.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -882,6 +887,22 @@
     "tags": [
      "1080p",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Tonitrus",
+    "url": "https://tonitrus.online/",
+    "mirrors": [
+     "https://tonitrus.live/",
+     "https://tonitrus.stream/"
+    ],
+    "tags": [
+     "4K",
+     "Popup + Redirect Free",
+     "External Subs"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -944,6 +965,19 @@
     "index": false
    },
    {
+    "name": "NUUH",
+    "url": "https://nuuh.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "RIVO",
     "url": "https://rivo.st/",
     "mirrors": [],
@@ -966,6 +1000,19 @@
      "4K",
      "Dual Audio",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Reelby",
+    "url": "https://reelby.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1052,20 +1099,6 @@
     "index": false
    },
    {
-    "name": "watched",
-    "url": "https://watched.cx/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "GreyBox",
     "url": "https://www.greyboxtv.stream",
     "mirrors": [],
@@ -1136,18 +1169,6 @@
     "index": false
    },
    {
-    "name": "driftly",
-    "url": "https://driftly.live/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "VaultPlayer",
     "url": "https://vaultplayer.co.uk/",
     "mirrors": [],
@@ -1175,18 +1196,6 @@
    {
     "name": "PFlix",
     "url": "https://pflix.net/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Tonitrus",
-    "url": "https://tonitrus.online/",
     "mirrors": [],
     "tags": [
      "1080p",
@@ -1257,6 +1266,19 @@
      "Dual Audio",
      "External Subs",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FlixHeaven",
+    "url": "https://flixheaven.com/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1781,20 +1803,6 @@
     ],
     "tags": [
      "4 Sources"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Vidbox",
-    "url": "https://vidbox.wtf/",
-    "mirrors": [
-     "https://cinehd.vc/"
-    ],
-    "tags": [
-     "46 Sources",
-     "Popup + Redirect Free"
     ],
     "group": "Multi-Server",
     "pick": false,
@@ -2565,6 +2573,18 @@
     "index": false
    },
    {
+    "name": "DramaHQ",
+    "url": "https://dramahq.tv/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "KissKH",
     "url": "https://kisskh.ovh/",
     "mirrors": [
@@ -3142,10 +3162,17 @@
   "tv": [
    {
     "name": "Bingr",
-    "url": "https://bingr.one/",
-    "mirrors": [],
-    "tags": [],
-    "group": "",
+    "url": "https://bingr.st/home",
+    "mirrors": [
+     "https://snugtv.one/"
+    ],
+    "tags": [
+     "4k",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
     "pick": true,
     "index": false
    },
@@ -3440,8 +3467,8 @@
     "name": "Ghostflix",
     "url": "https://ghostflix.st/",
     "mirrors": [
-     "https://redflix.st/",
-     "https://redflix.ac/"
+     "https://redflix.ac/",
+     "https://wolftv.st/"
     ],
     "tags": [
      "4K",
@@ -3817,6 +3844,20 @@
     "index": false
    },
    {
+    "name": "watched",
+    "url": "https://watched.cx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Lightflix",
     "url": "https://lightflix.app/",
     "mirrors": [
@@ -3833,13 +3874,11 @@
     "index": false
    },
    {
-    "name": "Bingr",
-    "url": "https://bingr.st/home",
-    "mirrors": [
-     "https://snugtv.one/"
-    ],
+    "name": "Reeflix",
+    "url": "https://reeflix.st/",
+    "mirrors": [],
     "tags": [
-     "4k",
+     "4K",
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
@@ -3871,20 +3910,6 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Reeflix",
-    "url": "https://reeflix.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -3924,6 +3949,22 @@
     "tags": [
      "1080p",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Tonitrus",
+    "url": "https://tonitrus.online/",
+    "mirrors": [
+     "https://tonitrus.live/",
+     "https://tonitrus.stream/"
+    ],
+    "tags": [
+     "4K",
+     "Popup + Redirect Free",
+     "External Subs"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3986,6 +4027,19 @@
     "index": false
    },
    {
+    "name": "NUUH",
+    "url": "https://nuuh.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "RIVO",
     "url": "https://rivo.st/",
     "mirrors": [],
@@ -4008,6 +4062,19 @@
      "4K",
      "Dual Audio",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Reelby",
+    "url": "https://reelby.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4094,20 +4161,6 @@
     "index": false
    },
    {
-    "name": "watched",
-    "url": "https://watched.cx/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "GreyBox",
     "url": "https://www.greyboxtv.stream",
     "mirrors": [],
@@ -4178,18 +4231,6 @@
     "index": false
    },
    {
-    "name": "driftly",
-    "url": "https://driftly.live/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "VaultPlayer",
     "url": "https://vaultplayer.co.uk/",
     "mirrors": [],
@@ -4217,18 +4258,6 @@
    {
     "name": "PFlix",
     "url": "https://pflix.net/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Tonitrus",
-    "url": "https://tonitrus.online/",
     "mirrors": [],
     "tags": [
      "1080p",
@@ -4299,6 +4328,19 @@
      "Dual Audio",
      "External Subs",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FlixHeaven",
+    "url": "https://flixheaven.com/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4823,20 +4865,6 @@
     ],
     "tags": [
      "4 Sources"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Vidbox",
-    "url": "https://vidbox.wtf/",
-    "mirrors": [
-     "https://cinehd.vc/"
-    ],
-    "tags": [
-     "46 Sources",
-     "Popup + Redirect Free"
     ],
     "group": "Multi-Server",
     "pick": false,
@@ -5737,6 +5765,18 @@
     "index": false
    },
    {
+    "name": "DramaHQ",
+    "url": "https://dramahq.tv/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "KissKH",
     "url": "https://kisskh.ovh/",
     "mirrors": [
@@ -6195,10 +6235,9 @@
     "index": false
    },
    {
-    "name": "DamiTV",
-    "url": "https://damitv.st/livetv",
+    "name": "OnDemand",
+    "url": "https://ondemand.st/livetv",
     "mirrors": [
-     "https://ondemand.st/",
      "https://www.90minutes.pro/"
     ],
     "tags": [
@@ -6304,6 +6343,20 @@
      "https://streamsports99.is/vpns"
     ],
     "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "OnDemand",
+    "url": "https://ondemand.st/",
+    "mirrors": [
+     "https://www.90minutes.pro/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
     "group": "Live Sports",
     "pick": false,
     "index": false
@@ -6438,23 +6491,6 @@
     "index": false
    },
    {
-    "name": "StreamEast",
-    "url": "https://streameast.ga/",
-    "mirrors": [
-     "https://streameast.ph/",
-     "https://www.streameast.cf/",
-     "https://www.streameast.ch/",
-     "https://v2.streameast.ga/",
-     "https://www.streameast.fi/",
-     "https://status.streamea.st/",
-     "https://v5.gostreameast.link/"
-    ],
-    "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "DaddyLiveHD",
     "url": "https://daddylive.mov/",
     "mirrors": [
@@ -6513,6 +6549,34 @@
     "name": "Fantastic Soda",
     "url": "https://fantasticsoda.com/",
     "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Live24",
+    "url": "https://livelive24.com/",
+    "mirrors": [
+     "https://livelive24.st/"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamEast",
+    "url": "https://streameast.ga/",
+    "mirrors": [
+     "https://streameast.ph/",
+     "https://www.streameast.cf/",
+     "https://www.streameast.ch/",
+     "https://v2.streameast.ga/",
+     "https://www.streameast.fi/",
+     "https://status.streamea.st/",
+     "https://v5.gostreameast.link/"
+    ],
     "tags": [],
     "group": "Live Sports",
     "pick": false,
@@ -7188,8 +7252,10 @@
   "anime": [
    {
     "name": "Bingr",
-    "url": "https://bingr.one/",
-    "mirrors": [],
+    "url": "https://bingr.st/home",
+    "mirrors": [
+     "https://snugtv.one/"
+    ],
     "tags": [
      "Sub",
      "Dub",
@@ -8295,10 +8361,9 @@
     "index": false
    },
    {
-    "name": "DamiTV",
-    "url": "https://damitv.st/livetv",
+    "name": "OnDemand",
+    "url": "https://ondemand.st/livetv",
     "mirrors": [
-     "https://ondemand.st/",
      "https://www.90minutes.pro/"
     ],
     "tags": [
