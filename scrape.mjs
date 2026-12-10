@@ -110,9 +110,15 @@ export function applyExtra(rows, extra) {
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
   const gone = new Set(((extra && extra.remove) || []).map(h => h.replace(/^www\./, '')));
   if (gone.size) for (const r in rows) rows[r] = rows[r].filter(s => ![s.url, ...(s.mirrors || [])].some(u => gone.has(host(u))));
+  // A site moves to a new ending (bingr.one to bingr.st): a hand-picked one takes the lists' current address, by its name, in every row
+  const key = u => host(u).replace(/\.[^.]+$/, '');
+  const listed = new Map();
+  for (const r in rows) for (const s of rows[r]) if (!listed.has(key(s.url))) listed.set(key(s.url), s);
   for (const [r, sites] of Object.entries((extra && extra.rows) || {})) {
     if (!rows[r]) continue;
-    for (const x of sites) {
+    for (const x0 of sites) {
+      const now = listed.get(key(x0.url));
+      const x = now && now.url !== x0.url ? { ...x0, url: now.url, mirrors: now.mirrors || [] } : x0;
       const i = rows[r].findIndex(s => s.url === x.url);
       const site = { name: x.name, url: x.url, mirrors: [], tags: [], group: '', pick: false, index: false, ...(i >= 0 ? rows[r][i] : {}), ...x };
       if (i >= 0) rows[r].splice(i, 1);

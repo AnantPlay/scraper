@@ -20,6 +20,8 @@ const POPULAR_TOP = 100;
 // The app's full language list comes from a TMDB addon that has no list for these: their file carries it as `all` (most voted first)
 export const FULL = new Set(['Gujarati']);
 const NEW_DAYS = 365;
+// The Movies and TV tabs with the All chip: Popular only, every language's 100 most voted (their New row is the catalog's own New list)
+export const ALL = 'All';
 
 /** A row as the app reads it: the titles without the working `date`. */
 export function row(titles) {
@@ -45,7 +47,7 @@ async function build(code, old, today, full = false) {
       });
       batch.length = 0;
     };
-    for await (const item of discover(kind, { with_original_language: code, ...query }, top === Infinity ? 100 : Math.ceil(top / 20) * 2)) {
+    for await (const item of discover(kind, { ...(code ? { with_original_language: code } : {}), ...query }, top === Infinity ? 100 : Math.ceil(top / 20) * 2)) {
       if (titles.length >= top) break;
       batch.push(item);
       if (batch.length === 20) await flush();
@@ -58,6 +60,7 @@ async function build(code, old, today, full = false) {
     const voted = await collect(kind, type, { sort_by: 'vote_count.desc', 'vote_count.gte': '0' }, full ? Infinity : POPULAR_TOP);   // most voted first, no floor
     out[type] = { popular: row(voted.slice(0, POPULAR_TOP)) };
     if (full) out[type].all = row(voted);
+    if (!code) continue;   // All: no New of its own
     // New: every release of the last year, newest first, whatever its votes (a film just out has none yet); films of an hour or more
     const date = kind === 'movie' ? 'primary_release_date' : 'first_air_date';
     const fresh = await collect(kind, type, { sort_by: date + '.desc', [date + '.lte']: today, [date + '.gte']: before(today, NEW_DAYS), 'vote_count.gte': '0',
@@ -69,14 +72,14 @@ async function build(code, old, today, full = false) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   if (!process.env.TMDB_KEY) { console.error('TMDB_KEY is not set'); process.exit(1); }
-  const names = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(LANGUAGES);
+  const names = process.argv.length > 2 ? process.argv.slice(2) : [...Object.keys(LANGUAGES), ALL];
   const today = new Date().toISOString().slice(0, 10);
   mkdirSync('languages', { recursive: true });
   let written = 0;
   async function one(name) {
     const file = `languages/${name}.json`;
     try {
-      const data = await build(LANGUAGES[name], existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null, today, FULL.has(name));
+      const data = await build(LANGUAGES[name] || '', existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null, today, FULL.has(name));
       const sizes = Object.entries(data).map(([type, rows]) => Object.entries(rows).map(([r, l]) => `${type} ${r} ${l.length}`)).flat();
       if (!sizes.some(s => !s.endsWith(' 0'))) { console.log(`${name}: nothing to show`); return; }
       writeFileSync(file, JSON.stringify(data) + '\n');
@@ -86,7 +89,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       console.error(`${name}: ${e.message}`);
     }
   }
-  for (const name of names) if (!LANGUAGES[name]) { console.error(`${name}: not a language of the table`); process.exit(1); }
+  for (const name of names) if (!LANGUAGES[name] && name !== ALL) { console.error(`${name}: not a language of the table`); process.exit(1); }
   const queue = [...names];   // six languages at a time: their requests share tmdb's pace, so none waits on another's slow pages
   await Promise.all(Array.from({ length: 6 }, async () => { while (queue.length) await one(queue.shift()); }));
   if (!written) process.exit(1);

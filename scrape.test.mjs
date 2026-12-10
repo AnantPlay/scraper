@@ -80,6 +80,14 @@ test('applyExtra adds a site, or updates and moves one already there', () => {
   assert.equal(rows.nope, undefined);
 });
 
+test('applyExtra follows a site that moved to a new ending, in every row', () => {
+  const rows = { movies: [{ name: 'Bingr', url: 'https://bingr.st/home', mirrors: ['https://snug.example/'], pick: false }], anime: [] };
+  applyExtra(rows, { rows: { movies: [{ name: 'Bingr', url: 'https://bingr.one/', pick: true }], anime: [{ name: 'Bingr', url: 'https://bingr.one/' }] } });
+  assert.deepEqual(rows.movies.map(s => [s.url, s.pick]), [['https://bingr.st/home', true]]);
+  assert.deepEqual(rows.movies[0].mirrors, ['https://snug.example/']);
+  assert.deepEqual(rows.anime.map(s => s.url), ['https://bingr.st/home']);
+});
+
 test('applyExtra removes a site by its address or a mirror, in every row', () => {
   const rows = { movies: [{ name: 'R', url: 'https://www.r.example/' }, { name: 'K', url: 'https://k.example/' }, { name: 'M', url: 'https://m.example/', mirrors: ['https://r2.example/'] }], tv: [{ name: 'R', url: 'https://www.r.example/' }] };
   applyExtra(rows, { remove: ['r.example', 'r2.example'] });
