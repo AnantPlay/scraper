@@ -11,22 +11,6 @@
     "index": false
    },
    {
-    "name": "Movy",
-    "url": "https://www.movy.sx/",
-    "mirrors": [
-     "http://www.racz.to"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Vumeto",
     "url": "https://vumeto.live/",
     "mirrors": [],
@@ -212,12 +196,10 @@
     "index": false
    },
    {
-    "name": "Way2Movies",
-    "url": "https://way2movies.vip/",
+    "name": "Movy",
+    "url": "https://www.movy.sx/",
     "mirrors": [
-     "https://old.way2movies.vip",
-     "https://beta.way2movies.live/",
-     "https://way2movies.live/"
+     "http://www.racz.to"
     ],
     "tags": [
      "4K",
@@ -377,6 +359,24 @@
     "mirrors": [
      "https://toflix.co/",
      "https://vuflix.co/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Way2Movies",
+    "url": "https://way2movies.vip/",
+    "mirrors": [
+     "https://old.way2movies.vip",
+     "https://beta.way2movies.live/",
+     "https://way2movies.live/"
     ],
     "tags": [
      "4K",
@@ -3150,22 +3150,6 @@
     "index": false
    },
    {
-    "name": "Movy",
-    "url": "https://www.movy.sx/",
-    "mirrors": [
-     "http://www.racz.to"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Vumeto",
     "url": "https://vumeto.live/",
     "mirrors": [],
@@ -3351,12 +3335,10 @@
     "index": false
    },
    {
-    "name": "Way2Movies",
-    "url": "https://way2movies.vip/",
+    "name": "Movy",
+    "url": "https://www.movy.sx/",
     "mirrors": [
-     "https://old.way2movies.vip",
-     "https://beta.way2movies.live/",
-     "https://way2movies.live/"
+     "http://www.racz.to"
     ],
     "tags": [
      "4K",
@@ -3516,6 +3498,24 @@
     "mirrors": [
      "https://toflix.co/",
      "https://vuflix.co/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Way2Movies",
+    "url": "https://way2movies.vip/",
+    "mirrors": [
+     "https://old.way2movies.vip",
+     "https://beta.way2movies.live/",
+     "https://way2movies.live/"
     ],
     "tags": [
      "4K",
@@ -6159,20 +6159,6 @@
     "index": false
    },
    {
-    "name": "Live24",
-    "url": "https://livelive24.com/",
-    "mirrors": [
-     "https://livelive24.st/"
-    ],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "1TUbe",
     "url": "https://www.1tube.org/live-tv",
     "mirrors": [],
@@ -6602,6 +6588,15 @@
    {
     "name": "MainPortal66",
     "url": "https://mainportal66.com/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Full90",
+    "url": "https://full90.org/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -8246,20 +8241,6 @@
      "TV",
      "Sports",
      "European"
-    ],
-    "group": "Live TV",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Live24",
-    "url": "https://livelive24.com/",
-    "mirrors": [
-     "https://livelive24.st/"
-    ],
-    "tags": [
-     "TV",
-     "Sports"
     ],
     "group": "Live TV",
     "pick": false,
@@ -10196,6 +10177,21 @@
     "index": false
    },
    {
+    "name": "Miaw",
+    "url": "https://miaw.tv/",
+    "mirrors": [
+     "https://miaw.info/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "dulourd",
     "url": "https://www.dulourd.boo/",
     "mirrors": [],
@@ -10505,6 +10501,18 @@
     "tags": [
      "Cartoons",
      "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Miaw Sports",
+    "url": "https://miaw.ltd/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Sports"
     ],
     "group": "French",
     "pick": false,
@@ -12107,6 +12115,18 @@
      "Anime",
      "Sub",
      "Dub"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Calciogratis",
+    "url": "https://calciogratis.live/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Sports"
     ],
     "group": "Italian",
     "pick": false,
