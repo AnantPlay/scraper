@@ -18,20 +18,6 @@
     "index": false
    },
    {
-    "name": "Vumeto",
-    "url": "https://vumeto.live/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "7Movies",
     "url": "https://7movies.mn/",
     "mirrors": [
@@ -219,11 +205,9 @@
     "index": false
    },
    {
-    "name": "moanatv.",
-    "url": "https://moanatv.lfmx.app/beta",
-    "mirrors": [
-     "https://moanatv.live/"
-    ],
+    "name": "Vumeto",
+    "url": "https://vumeto.live/",
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
@@ -384,6 +368,22 @@
      "https://old.way2movies.vip",
      "https://beta.way2movies.live/",
      "https://way2movies.live/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "moanatv.",
+    "url": "https://moanatv.lfmx.app/beta",
+    "mirrors": [
+     "https://moanatv.live/"
     ],
     "tags": [
      "4K",
@@ -3177,20 +3177,6 @@
     "index": false
    },
    {
-    "name": "Vumeto",
-    "url": "https://vumeto.live/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "7Movies",
     "url": "https://7movies.mn/",
     "mirrors": [
@@ -3378,11 +3364,9 @@
     "index": false
    },
    {
-    "name": "moanatv.",
-    "url": "https://moanatv.lfmx.app/beta",
-    "mirrors": [
-     "https://moanatv.live/"
-    ],
+    "name": "Vumeto",
+    "url": "https://vumeto.live/",
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
@@ -3543,6 +3527,22 @@
      "https://old.way2movies.vip",
      "https://beta.way2movies.live/",
      "https://way2movies.live/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "moanatv.",
+    "url": "https://moanatv.lfmx.app/beta",
+    "mirrors": [
+     "https://moanatv.live/"
     ],
     "tags": [
      "4K",
