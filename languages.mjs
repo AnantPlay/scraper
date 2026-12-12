@@ -1,5 +1,6 @@
 // Builds languages/<Name>.json: for each language AnantPlay lists on its Movies and TV tabs, TMDB's new titles (newest release first, whatever
-// their popularity) and its popular ones (most votes), movies and series. The app shows them as rows above the language's full list.
+// their popularity), its popular ones (most votes), its top rated and its classics, movies and series. The app shows them as rows above the
+// language's full list.
 // Usage: TMDB_KEY=<v3 key or v4 token> node languages.mjs [Name ...]   (every language without names; one file each, the old one stays on a failure)
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { discover, tmdb, toTitle } from './brands.mjs';
@@ -22,6 +23,10 @@ export const FULL = new Set(['Gujarati']);
 const NEW_DAYS = 365;
 // The Movies and TV tabs with the All chip: Popular only, every language's 100 most voted (their New row is the catalog's own New list)
 export const ALL = 'All';
+// Two more rows, 60 each: Top rated (best score with enough votes that it means something: fewer for a smaller language, more for All)
+// and Classics (the most voted from before 2000)
+const MORE_TOP = 60, CLASSIC_BEFORE = '1999-12-31';
+export const votesFloor = (code, kind) => (code ? 50 : 1000) / (kind === 'tv' ? 2 : 1);
 
 /** A row as the app reads it: the titles without the working `date`. */
 export function row(titles) {
@@ -60,6 +65,9 @@ async function build(code, old, today, full = false) {
     const voted = await collect(kind, type, { sort_by: 'vote_count.desc', 'vote_count.gte': '0' }, full ? Infinity : POPULAR_TOP);   // most voted first, no floor
     out[type] = { popular: row(voted.slice(0, POPULAR_TOP)) };
     if (full) out[type].all = row(voted);
+    out[type].top = row(await collect(kind, type, { sort_by: 'vote_average.desc', 'vote_count.gte': String(votesFloor(code, kind)) }, MORE_TOP));
+    const first = kind === 'movie' ? 'primary_release_date' : 'first_air_date';
+    out[type].classic = row(await collect(kind, type, { sort_by: 'vote_count.desc', [first + '.lte']: CLASSIC_BEFORE, 'vote_count.gte': '0' }, MORE_TOP));
     if (!code) continue;   // All: no New of its own
     // New: every release of the last year, newest first, whatever its votes (a film just out has none yet); films of an hour or more
     const date = kind === 'movie' ? 'primary_release_date' : 'first_air_date';

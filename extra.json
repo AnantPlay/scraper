@@ -1,8 +1,8 @@
 {
  "remove": ["rivestream.app"],
  "rows": {
-  "movies": [{"name": "Bingr", "url": "https://bingr.one/", "pick": true}],
-  "tv": [{"name": "Bingr", "url": "https://bingr.one/", "pick": true}],
-  "anime": [{"name": "Bingr", "url": "https://bingr.one/", "tags": ["Sub", "Dub", "Auto-Next"], "group": "Anime Streaming", "pick": true}]
+  "movies": [{"name": "Bingr", "url": "https://bingr.one/", "mirrors": ["https://bingr.ac/"], "pick": true}],
+  "tv": [{"name": "Bingr", "url": "https://bingr.one/", "mirrors": ["https://bingr.ac/"], "pick": true}],
+  "anime": [{"name": "Bingr", "url": "https://bingr.one/", "mirrors": ["https://bingr.ac/"], "tags": ["Sub", "Dub", "Auto-Next"], "group": "Anime Streaming", "pick": true}]
  }
 }

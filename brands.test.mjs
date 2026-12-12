@@ -9,6 +9,8 @@ test('toTitle: shape, and what is left out', () => {
   const rated = toTitle('movie', { id: 5, title: 'Rated', release_date: '2020-01-01', vote_average: 7.849, vote_count: 1200, popularity: 33.456 }, 'tt5', '2026-11-14');
   assert.deepEqual([rated.rating, rated.votes, rated.pop], ['7.8', 1200, 33.5]);
   assert.equal(toTitle('movie', { id: 1, title: 'No id', release_date: '2020-01-01' }, '', '2026-11-14'), null);
+  const genred = toTitle('tv', { id: 7, name: 'G', first_air_date: '2020-01-01', genre_ids: [35, 10765, 99999] }, 'tt7', '2026-11-14');
+  assert.deepEqual(genred.genres, ['Comedy', 'Sci-Fi & Fantasy']);   // an id TMDB adds later is left out
   assert.equal(toTitle('movie', { id: 2, title: 'Not out yet', release_date: '2027-05-01' }, 'tt1', '2026-11-14'), null);
   assert.equal(toTitle('movie', { id: 3, title: 'No date' }, 'tt2', '2026-11-14'), null);
 });

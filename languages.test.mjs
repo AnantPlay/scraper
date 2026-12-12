@@ -1,7 +1,7 @@
 // node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { LANGUAGES, before, row } from './languages.mjs';
+import { LANGUAGES, before, row, votesFloor } from './languages.mjs';
 
 test('row: every title, without the working date', () => {
   const titles = Array.from({ length: 3 }, (_, i) => ({ id: 'tt' + i, type: 'movie', name: 'T' + i, year: '2020', poster: '', tmdb: String(i), pop: 1, date: '2020-01-01' }));
@@ -17,4 +17,8 @@ test('before: a year back, across a leap day', () => {
 test('LANGUAGES: a two-letter code for every name', () => {
   for (const [name, code] of Object.entries(LANGUAGES)) assert.match(code, /^[a-z]{2}$/, name);
   assert.equal(LANGUAGES.Hindi, 'hi');
+});
+
+test('Top rated needs enough votes: fewer for one language and for series, more for every language together', () => {
+  assert.deepEqual([votesFloor('hi', 'movie'), votesFloor('hi', 'tv'), votesFloor('', 'movie'), votesFloor('', 'tv')], [50, 25, 1000, 500]);
 });

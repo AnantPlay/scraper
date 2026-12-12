@@ -88,6 +88,12 @@ test('applyExtra follows a site that moved to a new ending, in every row', () =>
   assert.deepEqual(rows.anime.map(s => s.url), ['https://bingr.st/home']);
 });
 
+test('applyExtra adds the mirrors an extra names to a moved site', () => {
+  const rows = { movies: [{ name: 'Bingr', url: 'https://bingr.st/home', mirrors: ['https://snug.example/'] }] };
+  applyExtra(rows, { rows: { movies: [{ name: 'Bingr', url: 'https://bingr.one/', mirrors: ['https://bingr.ac/', 'https://snug.example/'] }] } });
+  assert.deepEqual(rows.movies[0].mirrors, ['https://snug.example/', 'https://bingr.ac/']);
+});
+
 test('applyExtra removes a site by its address or a mirror, in every row', () => {
   const rows = { movies: [{ name: 'R', url: 'https://www.r.example/' }, { name: 'K', url: 'https://k.example/' }, { name: 'M', url: 'https://m.example/', mirrors: ['https://r2.example/'] }], tv: [{ name: 'R', url: 'https://www.r.example/' }] };
   applyExtra(rows, { remove: ['r.example', 'r2.example'] });
