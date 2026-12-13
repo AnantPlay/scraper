@@ -19,19 +19,6 @@
     "index": false
    },
    {
-    "name": "Catflix",
-    "url": "https://catflix.mov/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "PopcornMovies",
     "url": "https://popcornmovies.st/",
     "mirrors": [
@@ -212,6 +199,19 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3144,19 +3144,6 @@
     "index": false
    },
    {
-    "name": "Catflix",
-    "url": "https://catflix.mov/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "PopcornMovies",
     "url": "https://popcornmovies.st/",
     "mirrors": [
@@ -3337,6 +3324,19 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
