@@ -19,21 +19,6 @@
     "index": false
    },
    {
-    "name": "PopcornMovies",
-    "url": "https://popcornmovies.st/",
-    "mirrors": [
-     "https://bingebox.st/"
-    ],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Atlantic",
     "url": "https://atlantic.bz/",
     "mirrors": [
@@ -210,6 +195,21 @@
     "name": "Catflix",
     "url": "https://catflix.mov/",
     "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
+    "mirrors": [
+     "https://bingebox.st/"
+    ],
     "tags": [
      "4K",
      "External Subs",
@@ -1020,9 +1020,11 @@
     "index": false
    },
    {
-    "name": "Plyx",
-    "url": "https://plyx.cc/",
-    "mirrors": [],
+    "name": "Chillnight",
+    "url": "https://chillnight.cc/",
+    "mirrors": [
+     "https://plyx.cc/"
+    ],
     "tags": [
      "1080p",
      "Dual Audio",
@@ -2117,7 +2119,11 @@
    {
     "name": "Ev01",
     "url": "https://ev01.ws/",
-    "mirrors": [],
+    "mirrors": [
+     "https://bingebox24.org/",
+     "https://cine2am.org/",
+     "https://take2tv.org/"
+    ],
     "tags": [
      "54 Sources"
     ],
@@ -3144,21 +3150,6 @@
     "index": false
    },
    {
-    "name": "PopcornMovies",
-    "url": "https://popcornmovies.st/",
-    "mirrors": [
-     "https://bingebox.st/"
-    ],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Atlantic",
     "url": "https://atlantic.bz/",
     "mirrors": [
@@ -3335,6 +3326,21 @@
     "name": "Catflix",
     "url": "https://catflix.mov/",
     "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
+    "mirrors": [
+     "https://bingebox.st/"
+    ],
     "tags": [
      "4K",
      "External Subs",
@@ -4048,9 +4054,11 @@
     "index": false
    },
    {
-    "name": "Plyx",
-    "url": "https://plyx.cc/",
-    "mirrors": [],
+    "name": "Chillnight",
+    "url": "https://chillnight.cc/",
+    "mirrors": [
+     "https://plyx.cc/"
+    ],
     "tags": [
      "1080p",
      "Dual Audio",
@@ -5145,7 +5153,11 @@
    {
     "name": "Ev01",
     "url": "https://ev01.ws/",
-    "mirrors": [],
+    "mirrors": [
+     "https://bingebox24.org/",
+     "https://cine2am.org/",
+     "https://take2tv.org/"
+    ],
     "tags": [
      "54 Sources"
     ],
@@ -6102,18 +6114,6 @@
     "index": false
    },
    {
-    "name": "Cinevid",
-    "url": "https://cinevid.sbs/channels",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "kool.to",
     "url": "https://kool.ws/",
     "mirrors": [
@@ -6246,6 +6246,20 @@
     "index": false
    },
    {
+    "name": "Live24",
+    "url": "https://livelive24.com/",
+    "mirrors": [
+     "https://livelive24.st/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "vipotv",
     "url": "https://vipotv.com/",
     "mirrors": [],
@@ -6329,17 +6343,6 @@
     "mirrors": [
      "https://strims24.st/",
      "https://strumyk.domains/"
-    ],
-    "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Cinevid",
-    "url": "https://cinevid.sbs/events",
-    "mirrors": [
-     "https://cinevid.link/"
     ],
     "tags": [],
     "group": "Live Sports",
@@ -6446,6 +6449,15 @@
     "index": false
    },
    {
+    "name": "Full90",
+    "url": "https://full90.org/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "TotalSportek",
     "url": "https://totalsport-ek.st/",
     "mirrors": [
@@ -6481,17 +6493,6 @@
     "name": "Fantastic Soda",
     "url": "https://fantasticsoda.com/",
     "mirrors": [],
-    "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Live24",
-    "url": "https://livelive24.com/",
-    "mirrors": [
-     "https://livelive24.st/"
-    ],
     "tags": [],
     "group": "Live Sports",
     "pick": false,
@@ -6593,15 +6594,6 @@
    {
     "name": "MainPortal66",
     "url": "https://mainportal66.com/",
-    "mirrors": [],
-    "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Full90",
-    "url": "https://full90.org/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -8215,18 +8207,6 @@
     "index": false
    },
    {
-    "name": "Cinevid",
-    "url": "https://cinevid.sbs/channels",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "kool.to",
     "url": "https://kool.ws/",
     "mirrors": [
@@ -8362,6 +8342,20 @@
     "name": "CXtv",
     "url": "https://www.cxtvlive.com/",
     "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Live24",
+    "url": "https://livelive24.com/",
+    "mirrors": [
+     "https://livelive24.st/"
+    ],
     "tags": [
      "TV",
      "Sports"
