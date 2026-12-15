@@ -19,22 +19,6 @@
     "index": false
    },
    {
-    "name": "Atlantic",
-    "url": "https://atlantic.bz/",
-    "mirrors": [
-     "https://fprime.at/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ShuttleTV",
     "url": "https://shuttletv.pk/",
     "mirrors": [
@@ -220,13 +204,16 @@
     "index": false
    },
    {
-    "name": "Sleepy",
-    "url": "https://sleepy.lat/",
-    "mirrors": [],
+    "name": "Atlantic",
+    "url": "https://atlantic.bz/",
+    "mirrors": [
+     "https://fprime.at/"
+    ],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
-     "Pop up + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -252,6 +239,8 @@
     "name": "Flixer",
     "url": "https://flixer.gd",
     "mirrors": [
+     "https://flixer.su",
+     "https://flixer.cx",
      "https://hexa.su/"
     ],
     "tags": [
@@ -397,6 +386,19 @@
     "index": false
    },
    {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Basement",
     "url": "https://basement.rest/",
     "mirrors": [],
@@ -494,6 +496,19 @@
      "Pop up + Redirect Free",
      "Invite Codes: mpgh or 1hack",
      "Requires Sign-Up"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "TungTube",
+    "url": "https://media.tung.download/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Pop up + Redirect Free"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -868,6 +883,19 @@
     "index": false
    },
    {
+    "name": "Reelby",
+    "url": "https://reelby.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Koddo",
     "url": "https://koddo.to/",
     "mirrors": [],
@@ -1001,19 +1029,6 @@
      "4K",
      "Dual Audio",
      "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Reelby",
-    "url": "https://reelby.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1270,6 +1285,19 @@
      "1080p",
      "Dual Audio",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Movi47",
+    "url": "https://movi47.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1578,7 +1606,9 @@
    {
     "name": "Play4u",
     "url": "https://play4u.org/",
-    "mirrors": [],
+    "mirrors": [
+     "https://hdplay4u.tv/"
+    ],
     "tags": [
      "1080p",
      "Dual Audio",
@@ -1854,7 +1884,7 @@
     "mirrors": [],
     "tags": [
      "12 Sources",
-     "Popup + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Multi-Server",
     "pick": false,
@@ -3150,22 +3180,6 @@
     "index": false
    },
    {
-    "name": "Atlantic",
-    "url": "https://atlantic.bz/",
-    "mirrors": [
-     "https://fprime.at/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ShuttleTV",
     "url": "https://shuttletv.pk/",
     "mirrors": [
@@ -3351,13 +3365,16 @@
     "index": false
    },
    {
-    "name": "Sleepy",
-    "url": "https://sleepy.lat/",
-    "mirrors": [],
+    "name": "Atlantic",
+    "url": "https://atlantic.bz/",
+    "mirrors": [
+     "https://fprime.at/"
+    ],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
-     "Pop up + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3383,6 +3400,8 @@
     "name": "Flixer",
     "url": "https://flixer.gd",
     "mirrors": [
+     "https://flixer.su",
+     "https://flixer.cx",
      "https://hexa.su/"
     ],
     "tags": [
@@ -3528,6 +3547,19 @@
     "index": false
    },
    {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Basement",
     "url": "https://basement.rest/",
     "mirrors": [],
@@ -3625,6 +3657,19 @@
      "Pop up + Redirect Free",
      "Invite Codes: mpgh or 1hack",
      "Requires Sign-Up"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "TungTube",
+    "url": "https://media.tung.download/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Pop up + Redirect Free"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -3902,6 +3947,19 @@
     "index": false
    },
    {
+    "name": "Reelby",
+    "url": "https://reelby.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Koddo",
     "url": "https://koddo.to/",
     "mirrors": [],
@@ -4035,19 +4093,6 @@
      "4K",
      "Dual Audio",
      "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Reelby",
-    "url": "https://reelby.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4304,6 +4349,19 @@
      "1080p",
      "Dual Audio",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Movi47",
+    "url": "https://movi47.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4612,7 +4670,9 @@
    {
     "name": "Play4u",
     "url": "https://play4u.org/",
-    "mirrors": [],
+    "mirrors": [
+     "https://hdplay4u.tv/"
+    ],
     "tags": [
      "1080p",
      "Dual Audio",
@@ -4888,7 +4948,7 @@
     "mirrors": [],
     "tags": [
      "12 Sources",
-     "Popup + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Multi-Server",
     "pick": false,
@@ -11128,7 +11188,7 @@
    },
    {
     "name": "stokourbeti",
-    "url": "https://stokourbeti.online/",
+    "url": "https://stokourbeti.top/",
     "mirrors": [],
     "tags": [
      "Live Sports"
