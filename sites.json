@@ -860,7 +860,9 @@
    {
     "name": "ThugTV",
     "url": "https://thugtv.cc",
-    "mirrors": [],
+    "mirrors": [
+     "https://imovies.st"
+    ],
     "tags": [
      "4K",
      "Dual Audio",
@@ -975,19 +977,6 @@
      "Dual Audio",
      "External Subtitles",
      "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Cinema (BZ)",
-    "url": "https://cinema.army/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3950,7 +3939,9 @@
    {
     "name": "ThugTV",
     "url": "https://thugtv.cc",
-    "mirrors": [],
+    "mirrors": [
+     "https://imovies.st"
+    ],
     "tags": [
      "4K",
      "Dual Audio",
@@ -4065,19 +4056,6 @@
      "Dual Audio",
      "External Subtitles",
      "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Cinema (BZ)",
-    "url": "https://cinema.army/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -6133,9 +6111,10 @@
    },
    {
     "name": "AuraSports",
-    "url": "https://aurasports.biz/",
+    "url": "https://aurasports.live/",
     "mirrors": [
-     "https://aurasports.xyz/"
+     "https://aurasports.xyz/",
+     "https://aurasports.biz/"
     ],
     "tags": [],
     "group": "Live Sports",
