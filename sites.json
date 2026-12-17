@@ -19,28 +19,9 @@
     "index": false
    },
    {
-    "name": "SweetFox",
-    "url": "https://sweetfox.st/",
-    "mirrors": [
-     "http://sweetfox.app/",
-     "https://111flix.net/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "FlyStream",
     "url": "https://flystream.net/",
-    "mirrors": [
-     "https://flystream.pk/"
-    ],
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
@@ -189,7 +170,7 @@
    },
    {
     "name": "Atlantic",
-    "url": "https://atlantic.bz/",
+    "url": "https://atlantic.st/",
     "mirrors": [
      "https://fprime.at/"
     ],
@@ -220,15 +201,16 @@
     "index": false
    },
    {
-    "name": "Flixer",
-    "url": "https://flixer.gd",
+    "name": "SweetFox",
+    "url": "https://sweetfox.st/",
     "mirrors": [
-     "https://flixer.su",
-     "https://flixer.cx",
-     "https://hexa.su/"
+     "http://sweetfox.app/",
+     "https://111flix.net/"
     ],
     "tags": [
-     "1080p",
+     "4K",
+     "Dual Audio",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -399,6 +381,22 @@
     "index": false
    },
    {
+    "name": "Flixer",
+    "url": "https://flixer.gd",
+    "mirrors": [
+     "https://flixer.su",
+     "https://flixer.cx",
+     "https://hexa.su/"
+    ],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Basement",
     "url": "https://basement.rest/",
     "mirrors": [],
@@ -465,7 +463,7 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "External Subtitles"
+     "External Subs"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -975,7 +973,7 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "External Subtitles",
+     "External Subs",
      "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -1070,7 +1068,7 @@
     "mirrors": [],
     "tags": [
      "4K",
-     "External Subtitles",
+     "External Subs",
      "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -1192,7 +1190,20 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "External Subtitles",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Nflix",
+    "url": "https://nflixtv.cc/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
      "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -1279,12 +1290,13 @@
     "index": false
    },
    {
-    "name": "Movi47",
-    "url": "https://movi47.site/",
+    "name": "Cyneva",
+    "url": "https://cyneva.space/",
     "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
      "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -1292,14 +1304,13 @@
     "index": false
    },
    {
-    "name": "Cyneva",
-    "url": "https://cyneva.space/",
+    "name": "Donkey",
+    "url": "https://www.donkey.to/",
     "mirrors": [],
     "tags": [
-     "4K",
+     "1080p",
      "Dual Audio",
-     "External Subtitles",
-     "Pop up + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1427,6 +1438,18 @@
     "mirrors": [],
     "tags": [
      "720p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Movi47",
+    "url": "https://movi47.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3195,28 +3218,9 @@
     "index": false
    },
    {
-    "name": "SweetFox",
-    "url": "https://sweetfox.st/",
-    "mirrors": [
-     "http://sweetfox.app/",
-     "https://111flix.net/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "FlyStream",
     "url": "https://flystream.net/",
-    "mirrors": [
-     "https://flystream.pk/"
-    ],
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
@@ -3365,7 +3369,7 @@
    },
    {
     "name": "Atlantic",
-    "url": "https://atlantic.bz/",
+    "url": "https://atlantic.st/",
     "mirrors": [
      "https://fprime.at/"
     ],
@@ -3396,15 +3400,16 @@
     "index": false
    },
    {
-    "name": "Flixer",
-    "url": "https://flixer.gd",
+    "name": "SweetFox",
+    "url": "https://sweetfox.st/",
     "mirrors": [
-     "https://flixer.su",
-     "https://flixer.cx",
-     "https://hexa.su/"
+     "http://sweetfox.app/",
+     "https://111flix.net/"
     ],
     "tags": [
-     "1080p",
+     "4K",
+     "Dual Audio",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -3575,6 +3580,22 @@
     "index": false
    },
    {
+    "name": "Flixer",
+    "url": "https://flixer.gd",
+    "mirrors": [
+     "https://flixer.su",
+     "https://flixer.cx",
+     "https://hexa.su/"
+    ],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Basement",
     "url": "https://basement.rest/",
     "mirrors": [],
@@ -3641,7 +3662,7 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "External Subtitles"
+     "External Subs"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -4054,7 +4075,7 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "External Subtitles",
+     "External Subs",
      "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -4149,7 +4170,7 @@
     "mirrors": [],
     "tags": [
      "4K",
-     "External Subtitles",
+     "External Subs",
      "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -4271,7 +4292,20 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "External Subtitles",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Nflix",
+    "url": "https://nflixtv.cc/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
      "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -4358,12 +4392,13 @@
     "index": false
    },
    {
-    "name": "Movi47",
-    "url": "https://movi47.site/",
+    "name": "Cyneva",
+    "url": "https://cyneva.space/",
     "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
      "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -4371,14 +4406,13 @@
     "index": false
    },
    {
-    "name": "Cyneva",
-    "url": "https://cyneva.space/",
+    "name": "Donkey",
+    "url": "https://www.donkey.to/",
     "mirrors": [],
     "tags": [
-     "4K",
+     "1080p",
      "Dual Audio",
-     "External Subtitles",
-     "Pop up + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4506,6 +4540,18 @@
     "mirrors": [],
     "tags": [
      "720p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Movi47",
+    "url": "https://movi47.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -6441,9 +6487,11 @@
     "index": false
    },
    {
-    "name": "offside(st)",
+    "name": "offside.",
     "url": "https://offside.st/",
-    "mirrors": [],
+    "mirrors": [
+     "https://discord.com/invite/pyw4vQNDXC"
+    ],
     "tags": [],
     "group": "Live Sports",
     "pick": false,
@@ -7302,8 +7350,8 @@
     "index": false
    },
    {
-    "name": "KotoPlay",
-    "url": "https://kotoplay.to/",
+    "name": "Aniyan",
+    "url": "https://aniyan.to/",
     "mirrors": [
      "https://animesuge.cz/"
     ],
@@ -7646,6 +7694,19 @@
     "mirrors": [],
     "tags": [
      "Sub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Aniraku",
+    "url": "https://www.aniraku.tech/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
      "Auto-Next"
     ],
     "group": "Anime Streaming",
