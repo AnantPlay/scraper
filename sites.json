@@ -19,20 +19,6 @@
     "index": false
    },
    {
-    "name": "FlyStream",
-    "url": "https://flystream.net/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "CineLite",
     "url": "https://cinelite.st/",
     "mirrors": [],
@@ -218,12 +204,14 @@
     "index": false
    },
    {
-    "name": "Nexa",
-    "url": "https://nexa.mov/",
+    "name": "FlyStream",
+    "url": "https://flystream.net/",
     "mirrors": [],
     "tags": [
      "4K",
-     "Popup + Redirect Free"
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -391,6 +379,18 @@
     "tags": [
      "1080p",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Nexa",
+    "url": "https://nexa.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3218,20 +3218,6 @@
     "index": false
    },
    {
-    "name": "FlyStream",
-    "url": "https://flystream.net/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "CineLite",
     "url": "https://cinelite.st/",
     "mirrors": [],
@@ -3417,12 +3403,14 @@
     "index": false
    },
    {
-    "name": "Nexa",
-    "url": "https://nexa.mov/",
+    "name": "FlyStream",
+    "url": "https://flystream.net/",
     "mirrors": [],
     "tags": [
      "4K",
-     "Popup + Redirect Free"
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3590,6 +3578,18 @@
     "tags": [
      "1080p",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Nexa",
+    "url": "https://nexa.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
