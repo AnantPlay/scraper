@@ -250,7 +250,9 @@
    {
     "name": "Spacedom",
     "url": "https://spacedom.live/",
-    "mirrors": [],
+    "mirrors": [
+     "https://spacedom.vip/"
+    ],
     "tags": [
      "4K",
      "Dual Audio",
@@ -359,7 +361,7 @@
      "https://flickystream.mov/"
     ],
     "tags": [
-     "1080p",
+     "4K",
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
@@ -502,12 +504,10 @@
    {
     "name": "TungTube",
     "url": "https://media.tung.download/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Pop up + Redirect Free"
+    "mirrors": [
+     "https://kinora.lol/"
     ],
+    "tags": [],
     "group": "Dedicated-Server",
     "pick": true,
     "index": false
@@ -826,20 +826,6 @@
     "index": false
    },
    {
-    "name": "Reeflix",
-    "url": "https://reeflix.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "M-Zone",
     "url": "https://m-zone.cc/",
     "mirrors": [
@@ -864,6 +850,20 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Reeflix",
+    "url": "https://reeflix.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -1317,6 +1317,22 @@
     "index": false
    },
    {
+    "name": "frameXTV",
+    "url": "https://framextv.fun/",
+    "mirrors": [
+     "https://framextv.xyz/",
+     "https://framextv.tech/",
+     "https://framextv.cc/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Mapple",
     "url": "https://mapple.fun/",
     "mirrors": [],
@@ -1388,18 +1404,6 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "External Subs"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "frameXTV",
-    "url": "https://framextv.fun/",
-    "mirrors": [],
-    "tags": [
-     "4K",
      "External Subs"
     ],
     "group": "Stream Aggregators",
@@ -3449,7 +3453,9 @@
    {
     "name": "Spacedom",
     "url": "https://spacedom.live/",
-    "mirrors": [],
+    "mirrors": [
+     "https://spacedom.vip/"
+    ],
     "tags": [
      "4K",
      "Dual Audio",
@@ -3558,7 +3564,7 @@
      "https://flickystream.mov/"
     ],
     "tags": [
-     "1080p",
+     "4K",
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
@@ -3701,12 +3707,10 @@
    {
     "name": "TungTube",
     "url": "https://media.tung.download/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Pop up + Redirect Free"
+    "mirrors": [
+     "https://kinora.lol/"
     ],
+    "tags": [],
     "group": "Dedicated-Server",
     "pick": true,
     "index": false
@@ -3928,20 +3932,6 @@
     "index": false
    },
    {
-    "name": "Reeflix",
-    "url": "https://reeflix.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "M-Zone",
     "url": "https://m-zone.cc/",
     "mirrors": [
@@ -3966,6 +3956,20 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Reeflix",
+    "url": "https://reeflix.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -4419,6 +4423,22 @@
     "index": false
    },
    {
+    "name": "frameXTV",
+    "url": "https://framextv.fun/",
+    "mirrors": [
+     "https://framextv.xyz/",
+     "https://framextv.tech/",
+     "https://framextv.cc/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Mapple",
     "url": "https://mapple.fun/",
     "mirrors": [],
@@ -4490,18 +4510,6 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "External Subs"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "frameXTV",
-    "url": "https://framextv.fun/",
-    "mirrors": [],
-    "tags": [
-     "4K",
      "External Subs"
     ],
     "group": "Stream Aggregators",
@@ -14429,23 +14437,6 @@
   ],
   "Spanish": [
    {
-    "name": "HDFull",
-    "url": "https://dominioshdfull.com/",
-    "mirrors": [],
-    "tags": [
-     "Movies",
-     "TV",
-     "Anime",
-     "1080p",
-     "Signup Required",
-     "Castilian",
-     "Latino"
-    ],
-    "group": "Spanish",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "PelisForte",
     "url": "https://pelisforte.se/",
     "mirrors": [],
@@ -15170,18 +15161,6 @@
     "mirrors": [],
     "tags": [
      "Anime"
-    ],
-    "group": "Spanish",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "animeonline",
-    "url": "https://ww3.animeonline.ninja/",
-    "mirrors": [],
-    "tags": [
-     "Anime",
-     "Sub"
     ],
     "group": "Spanish",
     "pick": false,
