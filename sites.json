@@ -19,19 +19,6 @@
     "index": false
    },
    {
-    "name": "CineLite",
-    "url": "https://cinelite.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Vivarium",
     "url": "https://vivarium.st/",
     "mirrors": [
@@ -218,16 +205,12 @@
     "index": false
    },
    {
-    "name": "Ghostflix",
-    "url": "https://ghostflix.st/",
-    "mirrors": [
-     "https://redflix.ac/",
-     "https://wolftv.st/"
-    ],
+    "name": "CineLite",
+    "url": "https://cinelite.st/",
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
-     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -393,6 +376,23 @@
     "tags": [
      "4K",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Ghostflix",
+    "url": "https://ghostflix.st/",
+    "mirrors": [
+     "https://redflix.ac/",
+     "https://wolftv.st/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3222,19 +3222,6 @@
     "index": false
    },
    {
-    "name": "CineLite",
-    "url": "https://cinelite.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Vivarium",
     "url": "https://vivarium.st/",
     "mirrors": [
@@ -3421,16 +3408,12 @@
     "index": false
    },
    {
-    "name": "Ghostflix",
-    "url": "https://ghostflix.st/",
-    "mirrors": [
-     "https://redflix.ac/",
-     "https://wolftv.st/"
-    ],
+    "name": "CineLite",
+    "url": "https://cinelite.st/",
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
-     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -3596,6 +3579,23 @@
     "tags": [
      "4K",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Ghostflix",
+    "url": "https://ghostflix.st/",
+    "mirrors": [
+     "https://redflix.ac/",
+     "https://wolftv.st/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
