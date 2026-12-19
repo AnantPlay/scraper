@@ -177,7 +177,6 @@
     "name": "SweetFox",
     "url": "https://sweetfox.st/",
     "mirrors": [
-     "http://sweetfox.app/",
      "https://111flix.net/"
     ],
     "tags": [
@@ -234,6 +233,7 @@
     "name": "Spacedom",
     "url": "https://spacedom.live/",
     "mirrors": [
+     "https://grand.spacedom.vip/",
      "https://spacedom.vip/"
     ],
     "tags": [
@@ -295,9 +295,9 @@
    },
    {
     "name": "moanatv.",
-    "url": "https://moanatv.lfmx.app/beta",
+    "url": "https://moanatv.live/",
     "mirrors": [
-     "https://moanatv.live/"
+     "https://moanatv.lfmx.app/beta"
     ],
     "tags": [
      "4K",
@@ -400,7 +400,7 @@
    },
    {
     "name": "Basement",
-    "url": "https://basement.rest/",
+    "url": "https://basementx.pro/",
     "mirrors": [],
     "tags": [
      "4K",
@@ -440,19 +440,6 @@
      "4K",
      "External Subs",
      "Pop up + Redirect Free"
-    ],
-    "group": "Dedicated-Server",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "LE MOVIE",
-    "url": "https://lemovie.site/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Ad-Toggle"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -508,6 +495,18 @@
      "https://kinora.lol/"
     ],
     "tags": [],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "LE MOVIE",
+    "url": "https://lemovie.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio"
+    ],
     "group": "Dedicated-Server",
     "pick": true,
     "index": false
@@ -810,6 +809,20 @@
     "index": false
    },
    {
+    "name": "Reeflix",
+    "url": "https://reeflix.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Lightflix",
     "url": "https://lightflix.app/",
     "mirrors": [
@@ -850,20 +863,6 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Reeflix",
-    "url": "https://reeflix.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -1761,19 +1760,6 @@
     "index": false
    },
    {
-    "name": "Q62",
-    "url": "https://q62flix.ws/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Popup + Redirect Free"
-    ],
-    "group": "Dedicated-Server",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "MovieBox",
     "url": "https://movieboxonline.net",
     "mirrors": [
@@ -1922,7 +1908,7 @@
    },
    {
     "name": "Heartive",
-    "url": "https://heartivewatch.pages.dev/",
+    "url": "https://heartives.pages.dev/",
     "mirrors": [],
     "tags": [
      "12 Sources",
@@ -3380,7 +3366,6 @@
     "name": "SweetFox",
     "url": "https://sweetfox.st/",
     "mirrors": [
-     "http://sweetfox.app/",
      "https://111flix.net/"
     ],
     "tags": [
@@ -3437,6 +3422,7 @@
     "name": "Spacedom",
     "url": "https://spacedom.live/",
     "mirrors": [
+     "https://grand.spacedom.vip/",
      "https://spacedom.vip/"
     ],
     "tags": [
@@ -3498,9 +3484,9 @@
    },
    {
     "name": "moanatv.",
-    "url": "https://moanatv.lfmx.app/beta",
+    "url": "https://moanatv.live/",
     "mirrors": [
-     "https://moanatv.live/"
+     "https://moanatv.lfmx.app/beta"
     ],
     "tags": [
      "4K",
@@ -3603,7 +3589,7 @@
    },
    {
     "name": "Basement",
-    "url": "https://basement.rest/",
+    "url": "https://basementx.pro/",
     "mirrors": [],
     "tags": [
      "4K",
@@ -3643,19 +3629,6 @@
      "4K",
      "External Subs",
      "Pop up + Redirect Free"
-    ],
-    "group": "Dedicated-Server",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "LE MOVIE",
-    "url": "https://lemovie.site/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Ad-Toggle"
     ],
     "group": "Dedicated-Server",
     "pick": true,
@@ -3711,6 +3684,18 @@
      "https://kinora.lol/"
     ],
     "tags": [],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "LE MOVIE",
+    "url": "https://lemovie.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio"
+    ],
     "group": "Dedicated-Server",
     "pick": true,
     "index": false
@@ -3916,6 +3901,20 @@
     "index": false
    },
    {
+    "name": "Reeflix",
+    "url": "https://reeflix.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Lightflix",
     "url": "https://lightflix.app/",
     "mirrors": [
@@ -3956,20 +3955,6 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Reeflix",
-    "url": "https://reeflix.st/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -4867,19 +4852,6 @@
     "index": false
    },
    {
-    "name": "Q62",
-    "url": "https://q62flix.ws/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Popup + Redirect Free"
-    ],
-    "group": "Dedicated-Server",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "MovieBox",
     "url": "https://movieboxonline.net",
     "mirrors": [
@@ -5028,7 +5000,7 @@
    },
    {
     "name": "Heartive",
-    "url": "https://heartivewatch.pages.dev/",
+    "url": "https://heartives.pages.dev/",
     "mirrors": [],
     "tags": [
      "12 Sources",
@@ -6748,15 +6720,6 @@
     "index": false
    },
    {
-    "name": "MainPortal66",
-    "url": "https://mainportal66.com/",
-    "mirrors": [],
-    "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "FCTV33",
     "url": "https://www.fctv33go.quest/",
     "mirrors": [],
@@ -8399,6 +8362,17 @@
     "tags": [
      "TV",
      "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "isLiberty",
+    "url": "https://isliberty.org/",
+    "mirrors": [],
+    "tags": [
+     "TV"
     ],
     "group": "Live TV",
     "pick": false,
@@ -10630,7 +10604,7 @@
    },
    {
     "name": "anime-sama",
-    "url": "https://anime-sama.to/",
+    "url": "https://anime-sama.tv/",
     "mirrors": [
      "https://anime-sama.pw/"
     ],
@@ -11449,6 +11423,18 @@
     "mirrors": [],
     "tags": [
      "Movies"
+    ],
+    "group": "Hungarian",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Videa",
+    "url": "https://videa.hu/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
     ],
     "group": "Hungarian",
     "pick": false,
