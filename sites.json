@@ -19,23 +19,6 @@
     "index": false
    },
    {
-    "name": "Vivarium",
-    "url": "https://vivarium.st/",
-    "mirrors": [
-     "https://vivarium.cx/",
-     "https://sinya.st/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ArrowTV",
     "url": "https://arrowtv.net/",
     "mirrors": [
@@ -217,11 +200,15 @@
     "index": false
    },
    {
-    "name": "dulo",
-    "url": "https://dulo.mov/",
-    "mirrors": [],
+    "name": "Vivarium",
+    "url": "https://vivarium.st/",
+    "mirrors": [
+     "https://vivarium.cx/",
+     "https://sinya.st/"
+    ],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -391,6 +378,19 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "dulo",
+    "url": "https://dulo.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3208,23 +3208,6 @@
     "index": false
    },
    {
-    "name": "Vivarium",
-    "url": "https://vivarium.st/",
-    "mirrors": [
-     "https://vivarium.cx/",
-     "https://sinya.st/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ArrowTV",
     "url": "https://arrowtv.net/",
     "mirrors": [
@@ -3406,11 +3389,15 @@
     "index": false
    },
    {
-    "name": "dulo",
-    "url": "https://dulo.mov/",
-    "mirrors": [],
+    "name": "Vivarium",
+    "url": "https://vivarium.st/",
+    "mirrors": [
+     "https://vivarium.cx/",
+     "https://sinya.st/"
+    ],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3580,6 +3567,19 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "dulo",
+    "url": "https://dulo.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
