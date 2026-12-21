@@ -19,24 +19,6 @@
     "index": false
    },
    {
-    "name": "ArrowTV",
-    "url": "https://arrowtv.net/",
-    "mirrors": [
-     "https://arrowtv.st/",
-     "https://www.cinezo.st/",
-     "https://www.flikhub.net/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Cinejoy",
     "url": "https://cinejoy.pk/",
     "mirrors": [],
@@ -217,16 +199,18 @@
     "index": false
    },
    {
-    "name": "Spacedom",
-    "url": "https://spacedom.live/",
+    "name": "ArrowTV",
+    "url": "https://arrowtv.net/",
     "mirrors": [
-     "https://grand.spacedom.vip/",
-     "https://spacedom.vip/"
+     "https://arrowtv.st/",
+     "https://www.cinezo.st/",
+     "https://www.flikhub.net/"
     ],
     "tags": [
      "4K",
      "Dual Audio",
-     "Popup + Redirect Free"
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -393,6 +377,22 @@
      "4K",
      "External Subs",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Spacedom",
+    "url": "https://spacedom.live/",
+    "mirrors": [
+     "https://grand.spacedom.vip/",
+     "https://spacedom.vip/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3208,24 +3208,6 @@
     "index": false
    },
    {
-    "name": "ArrowTV",
-    "url": "https://arrowtv.net/",
-    "mirrors": [
-     "https://arrowtv.st/",
-     "https://www.cinezo.st/",
-     "https://www.flikhub.net/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Cinejoy",
     "url": "https://cinejoy.pk/",
     "mirrors": [],
@@ -3406,16 +3388,18 @@
     "index": false
    },
    {
-    "name": "Spacedom",
-    "url": "https://spacedom.live/",
+    "name": "ArrowTV",
+    "url": "https://arrowtv.net/",
     "mirrors": [
-     "https://grand.spacedom.vip/",
-     "https://spacedom.vip/"
+     "https://arrowtv.st/",
+     "https://www.cinezo.st/",
+     "https://www.flikhub.net/"
     ],
     "tags": [
      "4K",
      "Dual Audio",
-     "Popup + Redirect Free"
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3582,6 +3566,22 @@
      "4K",
      "External Subs",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Spacedom",
+    "url": "https://spacedom.live/",
+    "mirrors": [
+     "https://grand.spacedom.vip/",
+     "https://spacedom.vip/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
