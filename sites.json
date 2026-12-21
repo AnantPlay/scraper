@@ -1410,18 +1410,6 @@
     "index": false
    },
    {
-    "name": "Nocturne",
-    "url": "https://nocturne.rip/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "NetPlay",
     "url": "https://netplayz.icu/",
     "mirrors": [
@@ -1846,18 +1834,6 @@
     "index": false
    },
    {
-    "name": "Notflix",
-    "url": "https://www.notflixtv.com/",
-    "mirrors": [],
-    "tags": [
-     "100+ Sources",
-     "Popup + Redirect Free"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "CandleStream",
     "url": "https://candlestream.xyz/#home",
     "mirrors": [],
@@ -2049,18 +2025,6 @@
     "tags": [
      "32 Sources",
      "Popup + Redirect Free"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Pawflix",
-    "url": "https://pawflix.foo.ng/",
-    "mirrors": [],
-    "tags": [
-     "41 Sources",
-     "Redirect + Popup Free"
     ],
     "group": "Multi-Server",
     "pick": false,
@@ -3055,17 +3019,6 @@
     "mirrors": [],
     "tags": [
      "Spanish Film Archives"
-    ],
-    "group": "Film Archives",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "CCLM",
-    "url": "https://www.cclm.cl/cineteca-online",
-    "mirrors": [],
-    "tags": [
-     "Chilean Film Archives"
     ],
     "group": "Film Archives",
     "pick": false,
@@ -4502,18 +4455,6 @@
     "index": false
    },
    {
-    "name": "Nocturne",
-    "url": "https://nocturne.rip/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "NetPlay",
     "url": "https://netplayz.icu/",
     "mirrors": [
@@ -4938,18 +4879,6 @@
     "index": false
    },
    {
-    "name": "Notflix",
-    "url": "https://www.notflixtv.com/",
-    "mirrors": [],
-    "tags": [
-     "100+ Sources",
-     "Popup + Redirect Free"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "CandleStream",
     "url": "https://candlestream.xyz/#home",
     "mirrors": [],
@@ -5141,18 +5070,6 @@
     "tags": [
      "32 Sources",
      "Popup + Redirect Free"
-    ],
-    "group": "Multi-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Pawflix",
-    "url": "https://pawflix.foo.ng/",
-    "mirrors": [],
-    "tags": [
-     "41 Sources",
-     "Redirect + Popup Free"
     ],
     "group": "Multi-Server",
     "pick": false,
@@ -7097,6 +7014,18 @@
     "mirrors": [],
     "tags": [
      "MMA Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MMAFull",
+    "url": "https://mmafull.com/",
+    "mirrors": [],
+    "tags": [
+     "MMA Replays",
+     "Highlights"
     ],
     "group": "Sports Replays",
     "pick": false,
@@ -9529,22 +9458,6 @@
     "index": false
    },
    {
-    "name": "xiaobaotv",
-    "url": "https://www.xiaobaotv.com/",
-    "mirrors": [],
-    "tags": [
-     "Movies",
-     "TV",
-     "Anime",
-     "Hard-Sub",
-     "Dub",
-     "1080p"
-    ],
-    "group": "Chinese",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "ztv.tw",
     "url": "https://ztv.tw",
     "mirrors": [],
@@ -11624,17 +11537,6 @@
      "TV",
      "Anime",
      "Auto-Next"
-    ],
-    "group": "Indian Languages",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "TamilCrow",
-    "url": "https://www.1tamilcrow.net/",
-    "mirrors": [],
-    "tags": [
-     "Tamil Movies"
     ],
     "group": "Indian Languages",
     "pick": false,
@@ -15008,17 +14910,6 @@
     "mirrors": [],
     "tags": [
      "Spanish Film Archives"
-    ],
-    "group": "Spanish",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "CCLM",
-    "url": "https://www.cclm.cl/cineteca-online",
-    "mirrors": [],
-    "tags": [
-     "Chilean Film Archives"
     ],
     "group": "Spanish",
     "pick": false,
