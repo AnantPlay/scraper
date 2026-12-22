@@ -822,6 +822,19 @@
     "index": false
    },
    {
+    "name": "Moonflix",
+    "url": "https://moonflix.website/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Reeflix",
     "url": "https://reeflix.st/",
     "mirrors": [],
@@ -944,19 +957,6 @@
      "4K",
      "External Subs",
      "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Moonflix",
-    "url": "https://moonflix.website/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1159,19 +1159,6 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "External Subs",
-     "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Nflix",
-    "url": "https://nflixtv.eu/",
-    "mirrors": [],
-    "tags": [
-     "4K",
      "External Subs",
      "Pop up + Redirect Free"
     ],
@@ -3818,6 +3805,19 @@
     "index": false
    },
    {
+    "name": "Moonflix",
+    "url": "https://moonflix.website/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Reeflix",
     "url": "https://reeflix.st/",
     "mirrors": [],
@@ -3940,19 +3940,6 @@
      "4K",
      "External Subs",
      "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Moonflix",
-    "url": "https://moonflix.website/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4155,19 +4142,6 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "External Subs",
-     "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Nflix",
-    "url": "https://nflixtv.eu/",
-    "mirrors": [],
-    "tags": [
-     "4K",
      "External Subs",
      "Pop up + Redirect Free"
     ],
@@ -6358,6 +6332,15 @@
    {
     "name": "ScoreZone TV",
     "url": "https://scorezonetv.cv/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cinevid",
+    "url": "https://cinevid.link/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
