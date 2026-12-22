@@ -19,22 +19,8 @@
     "index": false
    },
    {
-    "name": "Cinejoy",
-    "url": "https://cinejoy.pk/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Movy",
-    "url": "https://www.movy.sx/",
+    "url": "http://movy.sc/",
     "mirrors": [
      "http://www.racz.to"
     ],
@@ -217,11 +203,12 @@
     "index": false
    },
    {
-    "name": "BingeBang",
-    "url": "https://bingebang.sx/",
+    "name": "Cinejoy",
+    "url": "https://cinejoy.pk/",
     "mirrors": [],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -393,6 +380,19 @@
      "4K",
      "Dual Audio",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "BingeBang",
+    "url": "https://bingebang.sx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -795,6 +795,19 @@
     "index": false
    },
    {
+    "name": "RIVO",
+    "url": "https://rivo.st/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "watched",
     "url": "https://watched.cx/",
     "mirrors": [],
@@ -921,22 +934,6 @@
     "index": false
    },
    {
-    "name": "Tonitrus",
-    "url": "https://tonitrus.online/",
-    "mirrors": [
-     "https://tonitrus.live/",
-     "https://tonitrus.stream/"
-    ],
-    "tags": [
-     "4K",
-     "Popup + Redirect Free",
-     "External Subs"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "SvStream",
     "url": "https://svstream.cc/",
     "mirrors": [
@@ -993,19 +990,6 @@
     "index": false
    },
    {
-    "name": "RIVO",
-    "url": "https://rivo.st/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "TaroFlix",
     "url": "https://taroflix.net/",
     "mirrors": [
@@ -1028,20 +1012,6 @@
      "1080p",
      "Dual Audio",
      "External Subs"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Zenox",
-    "url": "https://zenox.lol/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1198,7 +1168,7 @@
    },
    {
     "name": "Nflix",
-    "url": "https://nflixtv.cc/",
+    "url": "https://nflixtv.eu/",
     "mirrors": [],
     "tags": [
      "4K",
@@ -1317,12 +1287,8 @@
    },
    {
     "name": "frameXTV",
-    "url": "https://framextv.fun/",
-    "mirrors": [
-     "https://framextv.xyz/",
-     "https://framextv.tech/",
-     "https://framextv.cc/"
-    ],
+    "url": "https://framextv.app/",
+    "mirrors": [],
     "tags": [
      "4K",
      "External Subs"
@@ -1576,19 +1542,6 @@
      "720p",
      "Dual Audio",
      "Ad-Toggle"
-    ],
-    "group": "Dedicated-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Abibli",
-    "url": "https://abibli.com/",
-    "mirrors": [],
-    "tags": [
-     "720p",
-     "Dual Audio",
-     "Popup + Redirect Free"
     ],
     "group": "Dedicated-Server",
     "pick": false,
@@ -2126,11 +2079,9 @@
     "index": false
    },
    {
-    "name": "Moviepire",
-    "url": "https://moviepire.ru/",
-    "mirrors": [
-     "https://phland.org/"
-    ],
+    "name": "Phland",
+    "url": "https://phland.org/",
+    "mirrors": [],
     "tags": [
      "38 Sources"
     ],
@@ -3161,22 +3112,8 @@
     "index": false
    },
    {
-    "name": "Cinejoy",
-    "url": "https://cinejoy.pk/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Movy",
-    "url": "https://www.movy.sx/",
+    "url": "http://movy.sc/",
     "mirrors": [
      "http://www.racz.to"
     ],
@@ -3359,11 +3296,12 @@
     "index": false
    },
    {
-    "name": "BingeBang",
-    "url": "https://bingebang.sx/",
+    "name": "Cinejoy",
+    "url": "https://cinejoy.pk/",
     "mirrors": [],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3535,6 +3473,19 @@
      "4K",
      "Dual Audio",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "BingeBang",
+    "url": "https://bingebang.sx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3840,6 +3791,19 @@
     "index": false
    },
    {
+    "name": "RIVO",
+    "url": "https://rivo.st/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "watched",
     "url": "https://watched.cx/",
     "mirrors": [],
@@ -3966,22 +3930,6 @@
     "index": false
    },
    {
-    "name": "Tonitrus",
-    "url": "https://tonitrus.online/",
-    "mirrors": [
-     "https://tonitrus.live/",
-     "https://tonitrus.stream/"
-    ],
-    "tags": [
-     "4K",
-     "Popup + Redirect Free",
-     "External Subs"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "SvStream",
     "url": "https://svstream.cc/",
     "mirrors": [
@@ -4038,19 +3986,6 @@
     "index": false
    },
    {
-    "name": "RIVO",
-    "url": "https://rivo.st/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "TaroFlix",
     "url": "https://taroflix.net/",
     "mirrors": [
@@ -4073,20 +4008,6 @@
      "1080p",
      "Dual Audio",
      "External Subs"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Zenox",
-    "url": "https://zenox.lol/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4243,7 +4164,7 @@
    },
    {
     "name": "Nflix",
-    "url": "https://nflixtv.cc/",
+    "url": "https://nflixtv.eu/",
     "mirrors": [],
     "tags": [
      "4K",
@@ -4362,12 +4283,8 @@
    },
    {
     "name": "frameXTV",
-    "url": "https://framextv.fun/",
-    "mirrors": [
-     "https://framextv.xyz/",
-     "https://framextv.tech/",
-     "https://framextv.cc/"
-    ],
+    "url": "https://framextv.app/",
+    "mirrors": [],
     "tags": [
      "4K",
      "External Subs"
@@ -4621,19 +4538,6 @@
      "720p",
      "Dual Audio",
      "Ad-Toggle"
-    ],
-    "group": "Dedicated-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Abibli",
-    "url": "https://abibli.com/",
-    "mirrors": [],
-    "tags": [
-     "720p",
-     "Dual Audio",
-     "Popup + Redirect Free"
     ],
     "group": "Dedicated-Server",
     "pick": false,
@@ -5171,11 +5075,9 @@
     "index": false
    },
    {
-    "name": "Moviepire",
-    "url": "https://moviepire.ru/",
-    "mirrors": [
-     "https://phland.org/"
-    ],
+    "name": "Phland",
+    "url": "https://phland.org/",
+    "mirrors": [],
     "tags": [
      "38 Sources"
     ],
@@ -6638,7 +6540,7 @@
    },
    {
     "name": "FCTV33",
-    "url": "https://www.fctv33go.quest/",
+    "url": "https://www.fctv33go.rest/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -7488,7 +7390,7 @@
    },
    {
     "name": "KickAssAnime",
-    "url": "https://kaa.lt/",
+    "url": "https://kaa.al/",
     "mirrors": [],
     "tags": [
      "Sub",
@@ -7628,7 +7530,7 @@
    },
    {
     "name": "Lunar",
-    "url": "https://lunarx.to/",
+    "url": "https://lunarx.cz/",
     "mirrors": [],
     "tags": [
      "Sub",
@@ -9295,21 +9197,6 @@
     "tags": [
      "Movies",
      "TV"
-    ],
-    "group": "Bangla",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "jadoocinema",
-    "url": "https://jadoocinema.net/",
-    "mirrors": [],
-    "tags": [
-     "Movies",
-     "TV",
-     "Sub",
-     "Dub",
-     "1080p"
     ],
     "group": "Bangla",
     "pick": false,
@@ -11615,18 +11502,6 @@
      "Movies",
      "TV",
      "Anime"
-    ],
-    "group": "Indian Languages",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Abibli",
-    "url": "https://abibli.com/",
-    "mirrors": [],
-    "tags": [
-     "Movies",
-     "TV"
     ],
     "group": "Indian Languages",
     "pick": false,
