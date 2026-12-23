@@ -799,9 +799,9 @@
     "url": "https://rivo.st/",
     "mirrors": [],
     "tags": [
-     "1080p",
+     "4K",
      "Dual Audio",
-     "Popup + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -828,7 +828,7 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "Popup + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -859,6 +859,19 @@
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NUUH",
+    "url": "https://nuuh.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -977,19 +990,6 @@
     "index": false
    },
    {
-    "name": "NUUH",
-    "url": "https://nuuh.lat/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "TaroFlix",
     "url": "https://taroflix.net/",
     "mirrors": [
@@ -1064,6 +1064,18 @@
     "tags": [
      "1080p",
      "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamlyFun",
+    "url": "https://streamlyfun.nl/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -2534,7 +2546,8 @@
     "mirrors": [
      "https://kisskh.id/",
      "https://kisskh.is/",
-     "https://kisskh.club/"
+     "https://kisskh.club/",
+     "https://kisskh.do/"
     ],
     "tags": [
      "TV",
@@ -2547,18 +2560,6 @@
    {
     "name": "KissBae",
     "url": "https://kissbae.com/",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Movies"
-    ],
-    "group": "Drama Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "DramaNice",
-    "url": "https://dramanice.boo/",
     "mirrors": [],
     "tags": [
      "TV",
@@ -3782,9 +3783,9 @@
     "url": "https://rivo.st/",
     "mirrors": [],
     "tags": [
-     "1080p",
+     "4K",
      "Dual Audio",
-     "Popup + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3811,7 +3812,7 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "Popup + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3842,6 +3843,19 @@
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NUUH",
+    "url": "https://nuuh.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3960,19 +3974,6 @@
     "index": false
    },
    {
-    "name": "NUUH",
-    "url": "https://nuuh.lat/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "TaroFlix",
     "url": "https://taroflix.net/",
     "mirrors": [
@@ -4047,6 +4048,18 @@
     "tags": [
      "1080p",
      "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamlyFun",
+    "url": "https://streamlyfun.nl/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
@@ -5647,7 +5660,8 @@
     "mirrors": [
      "https://kisskh.id/",
      "https://kisskh.is/",
-     "https://kisskh.club/"
+     "https://kisskh.club/",
+     "https://kisskh.do/"
     ],
     "tags": [
      "TV",
@@ -5660,18 +5674,6 @@
    {
     "name": "KissBae",
     "url": "https://kissbae.com/",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Movies"
-    ],
-    "group": "Drama Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "DramaNice",
-    "url": "https://dramanice.boo/",
     "mirrors": [],
     "tags": [
      "TV",
@@ -7437,6 +7439,21 @@
     "index": false
    },
    {
+    "name": "Aniraku",
+    "url": "https://www.aniraku.tech/",
+    "mirrors": [
+     "https://aniraku.runs-on.dev"
+    ],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "MeguAnimes",
     "url": "https://meguanime.com/",
     "mirrors": [],
@@ -7479,19 +7496,6 @@
     "mirrors": [],
     "tags": [
      "Sub",
-     "Auto-Next"
-    ],
-    "group": "Anime Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Aniraku",
-    "url": "https://www.aniraku.tech/",
-    "mirrors": [],
-    "tags": [
-     "Sub",
-     "Dub",
      "Auto-Next"
     ],
     "group": "Anime Streaming",
