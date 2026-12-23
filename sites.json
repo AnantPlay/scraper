@@ -19,22 +19,6 @@
     "index": false
    },
    {
-    "name": "Movy",
-    "url": "http://movy.sc/",
-    "mirrors": [
-     "http://www.racz.to"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Vumeto",
     "url": "https://vumeto.live/",
     "mirrors": [],
@@ -217,11 +201,10 @@
     "index": false
    },
    {
-    "name": "Chillflix",
-    "url": "https://chillflix.lol/",
+    "name": "Movy",
+    "url": "http://movy.sc/",
     "mirrors": [
-     "https://toflix.co/",
-     "https://vuflix.co/"
+     "http://www.racz.to"
     ],
     "tags": [
      "4K",
@@ -391,6 +374,23 @@
     "mirrors": [],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Chillflix",
+    "url": "https://chillflix.lol/",
+    "mirrors": [
+     "https://toflix.co/",
+     "https://vuflix.co/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3099,22 +3099,6 @@
     "index": false
    },
    {
-    "name": "Movy",
-    "url": "http://movy.sc/",
-    "mirrors": [
-     "http://www.racz.to"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Vumeto",
     "url": "https://vumeto.live/",
     "mirrors": [],
@@ -3297,11 +3281,10 @@
     "index": false
    },
    {
-    "name": "Chillflix",
-    "url": "https://chillflix.lol/",
+    "name": "Movy",
+    "url": "http://movy.sc/",
     "mirrors": [
-     "https://toflix.co/",
-     "https://vuflix.co/"
+     "http://www.racz.to"
     ],
     "tags": [
      "4K",
@@ -3471,6 +3454,23 @@
     "mirrors": [],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Chillflix",
+    "url": "https://chillflix.lol/",
+    "mirrors": [
+     "https://toflix.co/",
+     "https://vuflix.co/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
