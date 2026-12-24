@@ -22,7 +22,8 @@
     "name": "7Movies",
     "url": "https://7movies.mn/",
     "mirrors": [
-     "https://7shows.st/"
+     "https://7shows.st/",
+     "https://7movies.la/"
     ],
     "tags": [
      "4K",
@@ -323,7 +324,7 @@
    },
    {
     "name": "dulo",
-    "url": "https://dulo.mov/",
+    "url": "https://dulo.foo/",
     "mirrors": [],
     "tags": [
      "4K",
@@ -393,6 +394,20 @@
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Daoban",
+    "url": "https://daoban.lol/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -736,6 +751,18 @@
     "index": false
    },
    {
+    "name": "DramaHQ",
+    "url": "https://dramahq.tv/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "GoPlay",
     "url": "https://goplay.su/",
     "mirrors": [],
@@ -970,20 +997,6 @@
      "4K",
      "External Subs",
      "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Daoban",
-    "url": "https://daoban.lol/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1575,7 +1588,7 @@
     "name": "Play4u",
     "url": "https://play4u.org/",
     "mirrors": [
-     "https://hdplay4u.tv/",
+     "https://hdplay4u.net/",
      "https://vegaplay.im/"
     ],
     "tags": [
@@ -2529,18 +2542,6 @@
     "index": false
    },
    {
-    "name": "DramaHQ",
-    "url": "https://dramahq.tv/",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Movies"
-    ],
-    "group": "Drama Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "KissKH",
     "url": "https://kisskh.ovh/",
     "mirrors": [
@@ -3103,7 +3104,8 @@
     "name": "7Movies",
     "url": "https://7movies.mn/",
     "mirrors": [
-     "https://7shows.st/"
+     "https://7shows.st/",
+     "https://7movies.la/"
     ],
     "tags": [
      "4K",
@@ -3404,7 +3406,7 @@
    },
    {
     "name": "dulo",
-    "url": "https://dulo.mov/",
+    "url": "https://dulo.foo/",
     "mirrors": [],
     "tags": [
      "4K",
@@ -3474,6 +3476,20 @@
      "Dual Audio",
      "External Subs",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Daoban",
+    "url": "https://daoban.lol/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3767,6 +3783,18 @@
     "index": false
    },
    {
+    "name": "DramaHQ",
+    "url": "https://dramahq.tv/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "GoPlay",
     "url": "https://goplay.su/",
     "mirrors": [],
@@ -3954,20 +3982,6 @@
      "4K",
      "External Subs",
      "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Daoban",
-    "url": "https://daoban.lol/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Popup + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4559,7 +4573,7 @@
     "name": "Play4u",
     "url": "https://play4u.org/",
     "mirrors": [
-     "https://hdplay4u.tv/",
+     "https://hdplay4u.net/",
      "https://vegaplay.im/"
     ],
     "tags": [
@@ -5633,18 +5647,6 @@
    {
     "name": "KissAsian",
     "url": "https://kissasian.com.gr/",
-    "mirrors": [],
-    "tags": [
-     "TV",
-     "Movies"
-    ],
-    "group": "Drama Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "DramaHQ",
-    "url": "https://dramahq.tv/",
     "mirrors": [],
     "tags": [
      "TV",
@@ -9220,6 +9222,18 @@
     "index": false
    },
    {
+    "name": "FilmiZip",
+    "url": "https://filmizip.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Bulgarian",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "BGTVI",
     "url": "https://bgtvi.com/",
     "mirrors": [],
@@ -9683,17 +9697,6 @@
     "mirrors": [],
     "tags": [
      "Chinese Drama Sites Index"
-    ],
-    "group": "Chinese",
-    "pick": false,
-    "index": true
-   },
-   {
-    "name": "klyingshi",
-    "url": "https://www.klyingshi4.com/",
-    "mirrors": [],
-    "tags": [
-     "Chinese Streaming Sites Index"
     ],
     "group": "Chinese",
     "pick": false,
@@ -11289,7 +11292,7 @@
    },
    {
     "name": "MultiMovies",
-    "url": "https://multimovies.wtf/",
+    "url": "https://multimovies.help/",
     "mirrors": [],
     "tags": [
      "Movies",
@@ -11653,17 +11656,6 @@
    {
     "name": "Anime Sky",
     "url": "https://animesky.app/",
-    "mirrors": [],
-    "tags": [
-     "Anime"
-    ],
-    "group": "Indian Languages",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "1XAnime",
-    "url": "https://1xanimes.com/",
     "mirrors": [],
     "tags": [
      "Anime"
@@ -12244,20 +12236,6 @@
   ],
   "Persian": [
    {
-    "name": "Live Farsi",
-    "url": "https://www.diycraftsguide.com/safeasli",
-    "mirrors": [],
-    "tags": [
-     "Persian Movies",
-     "TV",
-     "Live",
-     "1080p"
-    ],
-    "group": "Persian",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "Nostalgik",
     "url": "https://nostalgiktv.org/",
     "mirrors": [],
@@ -12363,7 +12341,6 @@
     "name": "Strumyk",
     "url": "https://strumyk.pk/",
     "mirrors": [
-     "https://strims24.pl/",
      "https://strims24.st/"
     ],
     "tags": [
@@ -13314,17 +13291,6 @@
      "Movies",
      "TV",
      "Sub"
-    ],
-    "group": "Romanian",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "xfilme",
-    "url": "https://xfilme.ro/",
-    "mirrors": [],
-    "tags": [
-     "Movies"
     ],
     "group": "Romanian",
     "pick": false,
@@ -15139,6 +15105,19 @@
      "Sub",
      "Dub",
      "1080p"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Dizibox (live)",
+    "url": "https://ddizibox.live/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Use Adblock"
     ],
     "group": "Turkish",
     "pick": false,
