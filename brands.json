@@ -208,6 +208,51 @@
        "with_networks": "56"
       }
      ]
+    },
+    {
+     "id": "sonyanimation",
+     "name": "Sony Animation",
+     "color": "#5AC8FA",
+     "queries": [
+      {
+       "kind": "movie",
+       "with_companies": "2251"
+      },
+      {
+       "kind": "tv",
+       "with_companies": "2251"
+      }
+     ]
+    },
+    {
+     "id": "bluesky",
+     "name": "Blue Sky",
+     "color": "#7EC8FF",
+     "queries": [
+      {
+       "kind": "movie",
+       "with_companies": "9383"
+      },
+      {
+       "kind": "tv",
+       "with_companies": "9383"
+      }
+     ]
+    },
+    {
+     "id": "aardman",
+     "name": "Aardman",
+     "color": "#FFB56B",
+     "queries": [
+      {
+       "kind": "movie",
+       "with_companies": "297"
+      },
+      {
+       "kind": "tv",
+       "with_companies": "297"
+      }
+     ]
     }
    ]
   },
@@ -463,6 +508,1221 @@
        "kind": "tv",
        "with_networks": "7893",
        "vote_count.gte": "0"
+      }
+     ]
+    }
+   ]
+  },
+  "kidseries": {
+   "brands": [
+    {
+     "id": "minions",
+     "name": "Minions",
+     "color": "#FFD93B",
+     "min": 2,
+     "collections": [544669, 86066]
+    },
+    {
+     "id": "kungfupanda",
+     "name": "Kung Fu Panda",
+     "color": "#FF6B3D",
+     "min": 2,
+     "collections": [77816],
+     "shows": [39898, 82747, 129959]
+    },
+    {
+     "id": "toystory",
+     "name": "Toy Story",
+     "color": "#5BC0FF",
+     "min": 2,
+     "collections": [10194]
+    },
+    {
+     "id": "frozen",
+     "name": "Frozen",
+     "color": "#9ADCFF",
+     "min": 2,
+     "collections": [386382]
+    },
+    {
+     "id": "shrek",
+     "name": "Shrek",
+     "color": "#8CD147",
+     "min": 2,
+     "collections": [2150, 94602],
+     "shows": [61886]
+    },
+    {
+     "id": "httyd",
+     "name": "How to Train Your Dragon",
+     "color": "#6FA8FF",
+     "min": 2,
+     "collections": [89137, 1458864],
+     "shows": [44305, 78173, 136322]
+    },
+    {
+     "id": "cars",
+     "name": "Cars",
+     "color": "#FF4B4B",
+     "min": 2,
+     "collections": [87118],
+     "shows": [114502]
+    },
+    {
+     "id": "madagascar",
+     "name": "Madagascar",
+     "color": "#FFA630",
+     "min": 2,
+     "collections": [14740],
+     "shows": [7869]
+    },
+    {
+     "id": "iceage",
+     "name": "Ice Age",
+     "color": "#8FD3FF",
+     "min": 2,
+     "collections": [8354]
+    },
+    {
+     "id": "incredibles",
+     "name": "The Incredibles",
+     "color": "#FF5A3C",
+     "min": 2,
+     "collections": [468222]
+    },
+    {
+     "id": "insideout",
+     "name": "Inside Out",
+     "color": "#FFE066",
+     "min": 2,
+     "collections": [1022790]
+    },
+    {
+     "id": "moana",
+     "name": "Moana",
+     "color": "#36D1C4",
+     "min": 2,
+     "collections": [1241984]
+    },
+    {
+     "id": "zootopia",
+     "name": "Zootopia",
+     "color": "#FF9F5A",
+     "min": 2,
+     "collections": [1084247],
+     "shows": [114463]
+    },
+    {
+     "id": "lionking",
+     "name": "The Lion King",
+     "color": "#FFB52E",
+     "min": 2,
+     "collections": [94032, 762512]
+    },
+    {
+     "id": "nemo",
+     "name": "Finding Nemo",
+     "color": "#FF8A3D",
+     "min": 2,
+     "collections": [137697]
+    },
+    {
+     "id": "monstersinc",
+     "name": "Monsters, Inc.",
+     "color": "#7DE0A6",
+     "min": 2,
+     "collections": [137696],
+     "shows": [90461]
+    },
+    {
+     "id": "hoteltransylvania",
+     "name": "Hotel Transylvania",
+     "color": "#B78CFF",
+     "min": 2,
+     "collections": [185103],
+     "shows": [72442]
+    },
+    {
+     "id": "sonic",
+     "name": "Sonic the Hedgehog",
+     "color": "#4F8DFF",
+     "min": 2,
+     "collections": [720879],
+     "shows": [115577]
+    },
+    {
+     "id": "spongebob",
+     "name": "SpongeBob",
+     "color": "#FFE14D",
+     "min": 2,
+     "collections": [275402],
+     "shows": [387, 99588]
+    },
+    {
+     "id": "scoobydoo",
+     "name": "Scooby-Doo",
+     "color": "#A6E05A",
+     "min": 2,
+     "collections": [86860],
+     "shows": [926, 652, 18123, 64228, 88367, 418]
+    },
+    {
+     "id": "tomandjerry",
+     "name": "Tom and Jerry",
+     "color": "#C9A7FF",
+     "min": 2,
+     "collections": [],
+     "shows": [7842, 47480, 676, 127445, 4274]
+    },
+    {
+     "id": "pokemon",
+     "name": "Pokémon",
+     "color": "#FFCB05",
+     "min": 2,
+     "collections": [34055],
+     "shows": [60572, 220150, 61295, 221301]
+    },
+    {
+     "id": "doraemon",
+     "name": "Doraemon",
+     "color": "#4DB8FF",
+     "min": 2,
+     "collections": [148065, 728776],
+     "shows": [65733, 57911]
+    },
+    {
+     "id": "bossbaby",
+     "name": "The Boss Baby",
+     "color": "#FFC78A",
+     "min": 2,
+     "collections": [519457],
+     "shows": [77606, 197429]
+    },
+    {
+     "id": "croods",
+     "name": "The Croods",
+     "color": "#E8A05A",
+     "min": 2,
+     "collections": [464577],
+     "shows": [64783, 132559]
+    },
+    {
+     "id": "trolls",
+     "name": "Trolls",
+     "color": "#FF7AC6",
+     "min": 2,
+     "collections": [489724],
+     "shows": [113378, 76205]
+    },
+    {
+     "id": "sing",
+     "name": "Sing",
+     "color": "#FF8FB1",
+     "min": 2,
+     "collections": [544670]
+    },
+    {
+     "id": "pets",
+     "name": "The Secret Life of Pets",
+     "color": "#9AD0A0",
+     "min": 2,
+     "collections": [427084]
+    },
+    {
+     "id": "legomovie",
+     "name": "The Lego Movie",
+     "color": "#FFD500",
+     "min": 2,
+     "collections": [325470]
+    },
+    {
+     "id": "wreckitralph",
+     "name": "Wreck-It Ralph",
+     "color": "#FF7043",
+     "min": 2,
+     "collections": [404825]
+    },
+    {
+     "id": "badguys",
+     "name": "The Bad Guys",
+     "color": "#FF6060",
+     "min": 2,
+     "collections": [1231053],
+     "shows": [302540]
+    },
+    {
+     "id": "smurfs",
+     "name": "The Smurfs",
+     "color": "#6FB7FF",
+     "min": 2,
+     "collections": [134897],
+     "shows": [5687, 123591]
+    },
+    {
+     "id": "tinkerbell",
+     "name": "Tinker Bell",
+     "color": "#B8F05A",
+     "min": 2,
+     "collections": [315595]
+    },
+    {
+     "id": "paddington",
+     "name": "Paddington",
+     "color": "#FF7A6B",
+     "min": 2,
+     "collections": [488924],
+     "shows": [96650]
+    },
+    {
+     "id": "rio",
+     "name": "Rio",
+     "color": "#3CC8F0",
+     "min": 2,
+     "collections": [229932]
+    },
+    {
+     "id": "meatballs",
+     "name": "Cloudy with a Chance of Meatballs",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [177467]
+    },
+    {
+     "id": "homealone",
+     "name": "Home Alone",
+     "color": "#FF6B6B",
+     "min": 2,
+     "collections": [9888]
+    },
+    {
+     "id": "wimpykid",
+     "name": "Diary of a Wimpy Kid",
+     "color": "#F0F0F0",
+     "min": 2,
+     "collections": [86110]
+    }
+   ]
+  },
+  "filmseries": {
+   "brands": [
+    {
+     "id": "mcu",
+     "name": "MCU",
+     "color": "#E62429",
+     "genre": "Superheroes",
+     "min": 2,
+     "queries": [
+      {
+       "kind": "movie",
+       "with_keywords": "180547",
+       "without_genres": "99"
+      },
+      {
+       "kind": "tv",
+       "with_keywords": "180547",
+       "without_genres": "99"
+      }
+     ]
+    },
+    {
+     "id": "harrypotter",
+     "name": "Harry Potter",
+     "color": "#E0B84C",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [1241, 435259]
+    },
+    {
+     "id": "spidermanfilms",
+     "name": "Spider-Man",
+     "color": "#FF4646",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [531241, 556, 125574, 573436],
+     "shows": [138503, 72705, 34391, 3854, 888]
+    },
+    {
+     "id": "xmen",
+     "name": "X-Men",
+     "color": "#FFD23F",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [748, 453993],
+     "movies": [340102],
+     "shows": [138502, 4574, 668, 6549]
+    },
+    {
+     "id": "deadpool",
+     "name": "Deadpool",
+     "color": "#E5484D",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [448150]
+    },
+    {
+     "id": "jurassic",
+     "name": "Jurassic Park",
+     "color": "#FFC93C",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [328],
+     "shows": [93741, 237512]
+    },
+    {
+     "id": "jumanji",
+     "name": "Jumanji",
+     "color": "#8FD16A",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [495527]
+    },
+    {
+     "id": "godzilla",
+     "name": "Godzilla",
+     "color": "#7FD4A8",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [535313, 374512, 374511, 374509, 535790],
+     "movies": [293167, 399566, 823464, 940721, 315011, 929],
+     "shows": [202411]
+    },
+    {
+     "id": "fastfurious",
+     "name": "Fast & Furious",
+     "color": "#FF5A36",
+     "genre": "Action",
+     "min": 2,
+     "collections": [9485]
+    },
+    {
+     "id": "saw",
+     "name": "Saw",
+     "color": "#E06C6C",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [656]
+    },
+    {
+     "id": "avengers",
+     "name": "The Avengers",
+     "color": "#C77DFF",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [86311]
+    },
+    {
+     "id": "lotr",
+     "name": "The Lord of the Rings",
+     "color": "#E6C36A",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [119, 121938],
+     "shows": [84773]
+    },
+    {
+     "id": "starwarsfilms",
+     "name": "Star Wars",
+     "color": "#FFE81F",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [10],
+     "movies": [330459, 348350],
+     "shows": [82856, 83867, 114461, 92830, 115036, 114479, 202879, 4194, 105971, 60554]
+    },
+    {
+     "id": "missionimpossible",
+     "name": "Mission: Impossible",
+     "color": "#FF6A3D",
+     "genre": "Action",
+     "min": 2,
+     "collections": [87359]
+    },
+    {
+     "id": "johnwick",
+     "name": "John Wick",
+     "color": "#8FA8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [404609],
+     "shows": [72710]
+    },
+    {
+     "id": "batman",
+     "name": "Batman",
+     "color": "#FFE04A",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [263, 948485, 120794]
+    },
+    {
+     "id": "bond",
+     "name": "James Bond",
+     "color": "#E5E5E5",
+     "genre": "Action",
+     "min": 2,
+     "collections": [645]
+    },
+    {
+     "id": "transformers",
+     "name": "Transformers",
+     "color": "#7FB2FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [8650]
+    },
+    {
+     "id": "pirates",
+     "name": "Pirates of the Caribbean",
+     "color": "#E3A857",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [295]
+    },
+    {
+     "id": "baahubali",
+     "name": "Baahubali",
+     "color": "#FFB347",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [350309]
+    },
+    {
+     "id": "stree",
+     "name": "Stree",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1639816]
+    },
+    {
+     "id": "drishyam",
+     "name": "Drishyam",
+     "color": "#9CC9E8",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1029834, 787649]
+    },
+    {
+     "id": "kgf",
+     "name": "K.G.F",
+     "color": "#E8C15A",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [657153]
+    },
+    {
+     "id": "pushpa",
+     "name": "Pushpa",
+     "color": "#FF7B54",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [921781]
+    },
+    {
+     "id": "dhoom",
+     "name": "Dhoom",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [44976]
+    },
+    {
+     "id": "golmaal",
+     "name": "Golmaal",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [483464]
+    },
+    {
+     "id": "housefull",
+     "name": "Housefull",
+     "color": "#FF8AC2",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [142015]
+    },
+    {
+     "id": "tiger",
+     "name": "Tiger",
+     "color": "#FFA24A",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [485645]
+    },
+    {
+     "id": "krrish",
+     "name": "Krrish",
+     "color": "#8E9BFF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [246091]
+    },
+    {
+     "id": "singham",
+     "name": "Singham",
+     "color": "#FF9148",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1793488]
+    },
+    {
+     "id": "herapheri",
+     "name": "Hera Pheri",
+     "color": "#A8E05F",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [142022]
+    },
+    {
+     "id": "avatar",
+     "name": "Avatar",
+     "color": "#4DD0FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [87096]
+    },
+    {
+     "id": "dune",
+     "name": "Dune",
+     "color": "#E8B07A",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [726871],
+     "shows": [90228]
+    },
+    {
+     "id": "matrix",
+     "name": "The Matrix",
+     "color": "#5CFF8F",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [2344]
+    },
+    {
+     "id": "superman",
+     "name": "Superman",
+     "color": "#5C9DFF",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [1540907, 8537]
+    },
+    {
+     "id": "indianajones",
+     "name": "Indiana Jones",
+     "color": "#E2B06B",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [84]
+    },
+    {
+     "id": "terminator",
+     "name": "Terminator",
+     "color": "#FF5C5C",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [528]
+    },
+    {
+     "id": "alienpredator",
+     "name": "Alien & Predator",
+     "color": "#9BE36B",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [8091, 399, 115762],
+     "shows": [157239]
+    },
+    {
+     "id": "planetapes",
+     "name": "Planet of the Apes",
+     "color": "#D9B48F",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [173710, 1709]
+    },
+    {
+     "id": "hungergames",
+     "name": "The Hunger Games",
+     "color": "#FFB13D",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [131635, 1701563]
+    },
+    {
+     "id": "twilight",
+     "name": "Twilight",
+     "color": "#D0D5E8",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [33514]
+    },
+    {
+     "id": "conjuring",
+     "name": "The Conjuring",
+     "color": "#C9B8A0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [313086]
+    },
+    {
+     "id": "rocky",
+     "name": "Rocky & Creed",
+     "color": "#FFCF6B",
+     "genre": "Drama & Comedy",
+     "min": 2,
+     "collections": [1575, 553717]
+    },
+    {
+     "id": "bourne",
+     "name": "Bourne",
+     "color": "#A5C4E0",
+     "genre": "Action",
+     "min": 2,
+     "collections": [31562]
+    },
+    {
+     "id": "diehard",
+     "name": "Die Hard",
+     "color": "#FF8552",
+     "genre": "Action",
+     "min": 2,
+     "collections": [1570]
+    },
+    {
+     "id": "rambo",
+     "name": "Rambo",
+     "color": "#B6C96A",
+     "genre": "Action",
+     "min": 2,
+     "collections": [5039]
+    },
+    {
+     "id": "madmax",
+     "name": "Mad Max",
+     "color": "#FFA04A",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [8945]
+    },
+    {
+     "id": "backtothefuture",
+     "name": "Back to the Future",
+     "color": "#FFB02E",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [264]
+    },
+    {
+     "id": "godfather",
+     "name": "The Godfather",
+     "color": "#F0E6D2",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [230]
+    },
+    {
+     "id": "mib",
+     "name": "Men in Black",
+     "color": "#DADFE6",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [86055]
+    },
+    {
+     "id": "rushhour",
+     "name": "Rush Hour",
+     "color": "#FFC55A",
+     "genre": "Action",
+     "min": 2,
+     "collections": [90863]
+    },
+    {
+     "id": "hangover",
+     "name": "The Hangover",
+     "color": "#FFE08A",
+     "genre": "Drama & Comedy",
+     "min": 2,
+     "collections": [86119]
+    },
+    {
+     "id": "oceans",
+     "name": "Ocean's",
+     "color": "#8FC7FF",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [304]
+    },
+    {
+     "id": "kingsman",
+     "name": "Kingsman",
+     "color": "#E9C46A",
+     "genre": "Action",
+     "min": 2,
+     "collections": [391860]
+    },
+    {
+     "id": "nowyouseeme",
+     "name": "Now You See Me",
+     "color": "#B79CFF",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [382685]
+    },
+    {
+     "id": "residentevil",
+     "name": "Resident Evil",
+     "color": "#FF6464",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [17255]
+    },
+    {
+     "id": "scream",
+     "name": "Scream",
+     "color": "#F2F2F2",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [2602]
+    },
+    {
+     "id": "insidious",
+     "name": "Insidious",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [228446]
+    },
+    {
+     "id": "finaldestination",
+     "name": "Final Destination",
+     "color": "#A9B8C9",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [8864]
+    },
+    {
+     "id": "quietplace",
+     "name": "A Quiet Place",
+     "color": "#C7D3B8",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [521226]
+    },
+    {
+     "id": "nightmuseum",
+     "name": "Night at the Museum",
+     "color": "#FFCF8A",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [85943]
+    },
+    {
+     "id": "ironman",
+     "name": "Iron Man",
+     "color": "#FFB02E",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [131292]
+    },
+    {
+     "id": "captainamerica",
+     "name": "Captain America",
+     "color": "#6FA8FF",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [131295]
+    },
+    {
+     "id": "thor",
+     "name": "Thor",
+     "color": "#9CC9FF",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [131296]
+    },
+    {
+     "id": "guardians",
+     "name": "Guardians of the Galaxy",
+     "color": "#C79BFF",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [284433]
+    },
+    {
+     "id": "antman",
+     "name": "Ant-Man",
+     "color": "#FF7676",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [422834]
+    },
+    {
+     "id": "venom",
+     "name": "Venom",
+     "color": "#D5DDE5",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [558216]
+    },
+    {
+     "id": "fantasticfour",
+     "name": "Fantastic Four",
+     "color": "#6FA8FF",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [9744]
+    },
+    {
+     "id": "aquaman",
+     "name": "Aquaman",
+     "color": "#5CD0C8",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [573693]
+    },
+    {
+     "id": "wonderwoman",
+     "name": "Wonder Woman",
+     "color": "#FFCF5C",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [468552]
+    },
+    {
+     "id": "joker",
+     "name": "Joker",
+     "color": "#8FD16A",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [987044]
+    },
+    {
+     "id": "bhoolbhulaiyaa",
+     "name": "Bhool Bhulaiyaa",
+     "color": "#FFA45C",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [977824]
+    },
+    {
+     "id": "race",
+     "name": "Race",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [259256]
+    },
+    {
+     "id": "munnabhai",
+     "name": "Munna Bhai",
+     "color": "#FFCF8A",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [44722]
+    },
+    {
+     "id": "don",
+     "name": "Don",
+     "color": "#E06C6C",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [44724]
+    },
+    {
+     "id": "welcome",
+     "name": "Welcome",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [401655]
+    },
+    {
+     "id": "baaghi",
+     "name": "Baaghi",
+     "color": "#FF9F6B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [506940]
+    },
+    {
+     "id": "dabangg",
+     "name": "Dabangg",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [256433]
+    },
+    {
+     "id": "fukrey",
+     "name": "Fukrey",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [489399]
+    },
+    {
+     "id": "narnia",
+     "name": "Narnia",
+     "color": "#CFE3FF",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [420]
+    },
+    {
+     "id": "percyjackson",
+     "name": "Percy Jackson",
+     "color": "#7CC4FF",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [179919],
+     "shows": [103540]
+    },
+    {
+     "id": "mummy",
+     "name": "The Mummy",
+     "color": "#E8C27A",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [1733]
+    },
+    {
+     "id": "karatekid",
+     "name": "Karate Kid & Cobra Kai",
+     "color": "#FFD23F",
+     "genre": "Drama & Comedy",
+     "min": 2,
+     "collections": [8580],
+     "shows": [77169]
+    },
+    {
+     "id": "topgun",
+     "name": "Top Gun",
+     "color": "#FFB86B",
+     "genre": "Drama & Comedy",
+     "min": 2,
+     "collections": [531330]
+    },
+    {
+     "id": "gladiator",
+     "name": "Gladiator",
+     "color": "#E0B070",
+     "genre": "Drama & Comedy",
+     "min": 2,
+     "collections": [1069584]
+    },
+    {
+     "id": "tron",
+     "name": "Tron",
+     "color": "#6FE3FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [63043]
+    },
+    {
+     "id": "ghostbusters",
+     "name": "Ghostbusters",
+     "color": "#A5E887",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [2980]
+    },
+    {
+     "id": "mazerunner",
+     "name": "The Maze Runner",
+     "color": "#B7CBA5",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [295130]
+    },
+    {
+     "id": "divergent",
+     "name": "Divergent",
+     "color": "#FFA45C",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [283579]
+    },
+    {
+     "id": "sherlock",
+     "name": "Sherlock Holmes",
+     "color": "#D9C39A",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [102322]
+    },
+    {
+     "id": "enolaholmes",
+     "name": "Enola Holmes",
+     "color": "#FFB3C7",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [829314]
+    },
+    {
+     "id": "knivesout",
+     "name": "Knives Out",
+     "color": "#F2D9A0",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [722971]
+    },
+    {
+     "id": "expendables",
+     "name": "The Expendables",
+     "color": "#D0D6DD",
+     "genre": "Action",
+     "min": 2,
+     "collections": [126125]
+    },
+    {
+     "id": "equalizer",
+     "name": "The Equalizer",
+     "color": "#C9D3DE",
+     "genre": "Action",
+     "min": 2,
+     "collections": [523855]
+    },
+    {
+     "id": "taken",
+     "name": "Taken",
+     "color": "#B8C4D0",
+     "genre": "Action",
+     "min": 2,
+     "collections": [135483]
+    },
+    {
+     "id": "badboys",
+     "name": "Bad Boys",
+     "color": "#7CC4FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [14890]
+    },
+    {
+     "id": "extraction",
+     "name": "Extraction",
+     "color": "#FFC46B",
+     "genre": "Action",
+     "min": 2,
+     "collections": [735127]
+    },
+    {
+     "id": "beverlyhillscop",
+     "name": "Beverly Hills Cop",
+     "color": "#FFCF5C",
+     "genre": "Action",
+     "min": 2,
+     "collections": [85861]
+    },
+    {
+     "id": "lethalweapon",
+     "name": "Lethal Weapon",
+     "color": "#D9B38C",
+     "genre": "Action",
+     "min": 2,
+     "collections": [945]
+    },
+    {
+     "id": "mortalkombat",
+     "name": "Mortal Kombat",
+     "color": "#FFB02E",
+     "genre": "Action",
+     "min": 2,
+     "collections": [931431, 9818]
+    },
+    {
+     "id": "tombraider",
+     "name": "Tomb Raider",
+     "color": "#8FD1B5",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [2467]
+    },
+    {
+     "id": "gijoe",
+     "name": "G.I. Joe",
+     "color": "#A9BF8F",
+     "genre": "Action",
+     "min": 2,
+     "collections": [135468]
+    },
+    {
+     "id": "underworld",
+     "name": "Underworld",
+     "color": "#8FB4FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [2326]
+    },
+    {
+     "id": "purge",
+     "name": "The Purge",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [256322],
+     "shows": [80213]
+    },
+    {
+     "id": "it",
+     "name": "IT",
+     "color": "#FF6B6B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [477962],
+     "shows": [200875]
+    },
+    {
+     "id": "halloween",
+     "name": "Halloween",
+     "color": "#FF9F45",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [91361]
+    },
+    {
+     "id": "elmstreet",
+     "name": "A Nightmare on Elm Street",
+     "color": "#E06C6C",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [8581]
+    },
+    {
+     "id": "friday13",
+     "name": "Friday the 13th",
+     "color": "#C9D3DE",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [9735]
+    },
+    {
+     "id": "fiftyshades",
+     "name": "Fifty Shades",
+     "color": "#C4CAD1",
+     "genre": "Drama & Comedy",
+     "min": 2,
+     "collections": [344830]
+    }
+   ]
+  },
+  "kidstab": {
+   "brands": [
+    {
+     "id": "kidstitles",
+     "name": "Kids",
+     "color": "#FFD166",
+     "queries": [
+      {
+       "kind": "movie",
+       "with_genres": "10751",
+       "without_genres": "27,53,10749",
+       "certification_country": "US",
+       "certification.lte": "PG"
+      },
+      {
+       "kind": "tv",
+       "with_genres": "10762"
       }
      ]
     }

@@ -1,7 +1,7 @@
 // node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { toTitle, finish, groupsOf, tagsOf, pagesOf } from './brands.mjs';
+import { toTitle, finish, groupsOf, tagsOf, pagesOf, series } from './brands.mjs';
 
 test('toTitle: shape, and what is left out', () => {
   const t = toTitle('tv', { id: 85271, name: 'WandaVision', first_air_date: '2021-01-15', poster_path: '/a.jpg' }, 'tt9140560', '2026-11-14');
@@ -55,4 +55,21 @@ test('pagesOf: a whole list in files, each title once, most popular first, no wo
   assert.equal(pages[0][0].name, 'T249');
   assert.equal('date' in pages[0][0], false);
   assert.deepEqual(pagesOf([]), []);
+});
+
+test('series: a film series is its collections and its shows, with the first picture; a short one passes its own minimum', async () => {
+  const get = async path => ({
+    '/collection/1': { backdrop_path: '/wide.jpg', parts: [{ id: 10, title: 'Panda', release_date: '2008-06-04' }, { id: 11, title: 'Panda 2', release_date: '2011-05-25' }] },
+    '/tv/5': { id: 5, name: 'Panda: the show', first_air_date: '2018-11-16', genres: [{ id: 16, name: 'Animation' }] },
+  })[path];
+  const { found, image } = await series({ collections: [1], shows: [5] }, get);
+  assert.deepEqual(found.map(f => f.kind + f.item.id), ['movie10', 'movie11', 'tv5']);
+  assert.equal(image, 'https://image.tmdb.org/t/p/w300/wide.jpg');
+  const titles = found.map(({ kind, item }) => toTitle(kind, item, 'tt' + item.id, '2026-12-25'));
+  assert.deepEqual(finish('panda', titles, 2).map(t => t.name), ['Panda: the show', 'Panda 2', 'Panda']);
+  assert.deepEqual(titles[2].tags, ['animation']);
+  const more = await series({ movies: [7], queries: [{ kind: 'movie', with_keywords: '9' }] }, async p => ({ '/movie/7': { id: 7, title: 'On its own', genres: [] } })[p],
+    async function* (kind, q) { yield { id: +q.with_keywords, title: 'Found', backdrop_path: '/found.jpg' }; });
+  assert.deepEqual([more.found.map(f => f.kind + f.item.id), more.image], [['movie7', 'movie9'], 'https://image.tmdb.org/t/p/w300/found.jpg']);
+  assert.throws(() => finish('panda', titles.slice(0, 1), 2), /only 1 titles/);
 });

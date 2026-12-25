@@ -3,7 +3,7 @@
 //        TMDB_KEY=... node brands.mjs --check                        prints the names behind brands.json's company / network ids
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 
-const API = 'https://api.themoviedb.org/3', IMG = 'https://image.tmdb.org/t/p/w342';
+const API = 'https://api.themoviedb.org/3', IMG = 'https://image.tmdb.org/t/p/w342', WIDE = 'https://image.tmdb.org/t/p/w300';
 const MIN = 10;      // fewer titles for a brand means a wrong id or a TMDB change: fail, keep the old file
 const PAGES = 10;    // per query: the 200 most popular (a brand's `pages` in brands.json says otherwise: a big studio keeps its top 100)
 const MIN_GROUP = 5;
@@ -88,10 +88,10 @@ export function groupsOf(own, titles) {
 }
 
 /** A brand's titles: each once, newest first, without the working `date`. Throws when there are too few. */
-export function finish(brand, titles) {
+export function finish(brand, titles, min = MIN) {
   const seen = new Set();
   const out = titles.filter(t => t && t.name && !seen.has(t.id) && seen.add(t.id)).sort((a, b) => b.date.localeCompare(a.date));
-  if (out.length < MIN) throw new Error(`${brand}: only ${out.length} titles, keeping the old file`);
+  if (out.length < min) throw new Error(`${brand}: only ${out.length} titles, keeping the old file`);
   return out.map(({ date, ...t }) => t);
 }
 
@@ -113,6 +113,31 @@ export async function* discover(kind, query, pages = PAGES) {
   }
 }
 
+/**
+ * A film series' titles as {kind, item}, and its picture: every film of its TMDB collections (brands.json "collections"), the
+ * films and shows named by id ("movies", "shows"), and what its "queries" find (MCU: a keyword). Shaped as discover's results,
+ * so toTitle takes them.
+ */
+export async function series(b, get = tmdb, find = discover) {
+  const found = [];
+  let image = '';
+  for (const id of b.collections || []) {
+    const c = await get(`/collection/${id}`);
+    image = image || c.backdrop_path || (c.parts || []).map(p => p.backdrop_path).find(Boolean) || '';
+    for (const item of c.parts || []) found.push({ kind: 'movie', item });
+  }
+  for (const [kind, ids] of [['movie', b.movies || []], ['tv', b.shows || []]]) for (const id of ids) {
+    const d = await get(`/${kind}/${id}`);
+    image = image || d.backdrop_path || '';
+    found.push({ kind, item: { ...d, genre_ids: (d.genres || []).map(g => g.id) } });
+  }
+  for (const { kind, ...query } of b.queries || []) for await (const item of find(kind, query, DEEP)) {
+    image = image || item.backdrop_path || '';
+    found.push({ kind, item });
+  }
+  return { found, image: image && WIDE + image };
+}
+
 async function build(config, old, deep) {
   // IMDb ids found before are kept: one TMDB call per new title only (also those of the whole lists, in their files)
   const known = new Map();
@@ -131,6 +156,20 @@ async function build(config, old, deep) {
           for await (const item of discover(kind, { ...query, ...extra }, b.pages)) inGroup.set(kind + item.id, [...(inGroup.get(kind + item.id) || []), id]);
       const titles = [];
       whole[b.id] = [];
+      const imdbOf = async (kind, id) => {
+        const k = (kind === 'tv' ? 'series' : 'movie') + id;
+        if (!known.get(k)) known.set(k, (await tmdb(`/${kind}/${id}/external_ids`)).imdb_id || '');
+        return known.get(k);
+      };
+      if (pid.endsWith('series')) {   // a film series: the whole of it is one short list
+        const { found, image } = await series(b);
+        for (const { kind, item } of found) titles.push(toTitle(kind, item, await imdbOf(kind, item.id), today));
+        const done = finish(b.id, titles, b.min);
+        whole[b.id] = titles;
+        console.log(`${pid} ${b.id}: ${done.length} titles`);
+        out.platforms[pid].brands.push({ id: b.id, name: b.name, color: b.color, ...(b.genre ? { genre: b.genre } : {}), ...(image ? { image } : {}), titles: done });
+        continue;
+      }
       // `match`: only titles whose name fits (a studio that makes more than the brand: Lucasfilm also made Indiana Jones)
       // The first `pages` pages are the brand's list in collections.json (as before); DEEP pages are its whole list
       for (const { kind, match, ...query } of b.queries) {
@@ -139,8 +178,7 @@ async function build(config, old, deep) {
         for await (const item of discover(kind, query, DEEP)) {
           const top = n++ < (b.pages || PAGES) * 20;
           if (fits && !fits.test(item.title || item.name || '')) continue;
-          let imdb = known.get((kind === 'tv' ? 'series' : 'movie') + item.id);
-          if (!imdb) { imdb = (await tmdb(`/${kind}/${item.id}/external_ids`)).imdb_id || ''; known.set((kind === 'tv' ? 'series' : 'movie') + item.id, imdb); }
+          const imdb = await imdbOf(kind, item.id);
           const about = { name: item.title || item.name || '', kind, year: +(item.release_date || item.first_air_date || '').slice(0, 4) };
           const t = toTitle(kind, item, imdb, today, tagsOf(b.groups, about, inGroup.get(kind + item.id)));
           if (top) titles.push(t);
@@ -185,7 +223,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (!key) { console.error('TMDB_KEY is not set'); process.exit(1); }
   const config = JSON.parse(readFileSync('brands.json', 'utf8'));
   if (process.argv[2] === '--check') {
-    for (const p of Object.values(config.platforms)) for (const b of p.brands) for (const q of b.queries) {
+    for (const p of Object.values(config.platforms)) for (const b of p.brands) for (const id of b.collections || []) console.log(b.id, 'collection', id, (await tmdb(`/collection/${id}`)).name);
+    for (const p of Object.values(config.platforms)) for (const b of p.brands) for (const q of b.queries || []) {
       for (const id of (q.with_companies || '').split('|').filter(Boolean)) console.log(b.id, 'company', id, (await tmdb(`/company/${id}`)).name);
       for (const id of (q.with_networks || '').split('|').filter(Boolean)) console.log(b.id, 'network', id, (await tmdb(`/network/${id}`)).name);
     }
