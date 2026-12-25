@@ -800,6 +800,860 @@
      "color": "#F0F0F0",
      "min": 2,
      "collections": [86110]
+    },
+    {
+     "id": "asterixandobelix",
+     "name": "Asterix & Obelix",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [2396, 94039]
+    },
+    {
+     "id": "aladdin",
+     "name": "Aladdin",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [86027]
+    },
+    {
+     "id": "supermariobros",
+     "name": "The Super Mario Bros.",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [1434561]
+    },
+    {
+     "id": "101dalmatians",
+     "name": "101 Dalmatians",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [100693, 124916]
+    },
+    {
+     "id": "mulan",
+     "name": "Mulan",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [87236]
+    },
+    {
+     "id": "tangled",
+     "name": "Tangled",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [1268789]
+    },
+    {
+     "id": "liloandstitch",
+     "name": "Lilo & Stitch",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [97461, 1504372]
+    },
+    {
+     "id": "beautyandthebeast",
+     "name": "Beauty and the Beast",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [153010]
+    },
+    {
+     "id": "highschoolmusical",
+     "name": "High School Musical",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [87253]
+    },
+    {
+     "id": "alvinandthechipmunks",
+     "name": "Alvin and the Chipmunks",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [167613]
+    },
+    {
+     "id": "littlemermaid",
+     "name": "The Little Mermaid",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [33085]
+    },
+    {
+     "id": "spacejam",
+     "name": "Space Jam",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [722961]
+    },
+    {
+     "id": "cinderella",
+     "name": "Cinderella",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [55419]
+    },
+    {
+     "id": "spykids",
+     "name": "Spy Kids",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [86486]
+    },
+    {
+     "id": "tarzan",
+     "name": "Tarzan",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [106768]
+    },
+    {
+     "id": "atlantis",
+     "name": "Atlantis",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [100965]
+    },
+    {
+     "id": "emperorsnewgroove",
+     "name": "The Emperor's New Groove",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [178117]
+    },
+    {
+     "id": "princessdiaries",
+     "name": "The Princess Diaries",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [107674]
+    },
+    {
+     "id": "marypoppins",
+     "name": "Mary Poppins",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [527439]
+    },
+    {
+     "id": "peterpan",
+     "name": "Peter Pan",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [55422]
+    },
+    {
+     "id": "garfield",
+     "name": "Garfield",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [86115, 1510620]
+    },
+    {
+     "id": "junglebook",
+     "name": "The Jungle Book",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [97459]
+    },
+    {
+     "id": "stuartlittle",
+     "name": "Stuart Little",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [99727]
+    },
+    {
+     "id": "pocahontas",
+     "name": "Pocahontas",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [136214]
+    },
+    {
+     "id": "brotherbear",
+     "name": "Brother Bear",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [96472]
+    },
+    {
+     "id": "happyfeet",
+     "name": "Happy Feet",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [92012]
+    },
+    {
+     "id": "bambi",
+     "name": "Bambi",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [87250]
+    },
+    {
+     "id": "ladyandthetramp",
+     "name": "Lady and the Tramp",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [97460]
+    },
+    {
+     "id": "enchanted",
+     "name": "Enchanted",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [531799]
+    },
+    {
+     "id": "descendants",
+     "name": "Descendants",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [466463]
+    },
+    {
+     "id": "landbeforetime",
+     "name": "The Land Before Time",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [19163]
+    },
+    {
+     "id": "chickenrun",
+     "name": "Chicken Run",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [718551]
+    },
+    {
+     "id": "angrybirds",
+     "name": "Angry Birds",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [531315]
+    },
+    {
+     "id": "drdolittle",
+     "name": "Dr. Dolittle",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [3169]
+    },
+    {
+     "id": "casper",
+     "name": "Casper",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [8819]
+    },
+    {
+     "id": "goosebumps",
+     "name": "Goosebumps",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [508783]
+    },
+    {
+     "id": "spirit",
+     "name": "Spirit",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [806483]
+    },
+    {
+     "id": "honeyishrunkthekids",
+     "name": "Honey, I Shrunk the Kids",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [72119]
+    },
+    {
+     "id": "openseason",
+     "name": "Open Season",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [66761]
+    },
+    {
+     "id": "hocuspocus",
+     "name": "Hocus Pocus",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [751156]
+    },
+    {
+     "id": "nannymcphee",
+     "name": "Nanny McPhee",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [35792]
+    },
+    {
+     "id": "adogspurpose",
+     "name": "A Dog's Purpose",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [591028]
+    },
+    {
+     "id": "freakyfriday",
+     "name": "Freaky Friday",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [1125292]
+    },
+    {
+     "id": "cheaperbythedozen",
+     "name": "Cheaper by the Dozen",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [114783]
+    },
+    {
+     "id": "santaclause",
+     "name": "The Santa Clause",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [53159]
+    },
+    {
+     "id": "fantasia",
+     "name": "Fantasia",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [55427]
+    },
+    {
+     "id": "beethoven",
+     "name": "Beethoven",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [168880]
+    },
+    {
+     "id": "babe",
+     "name": "Babe",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [9435]
+    },
+    {
+     "id": "herbie",
+     "name": "Herbie",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [12087]
+    },
+    {
+     "id": "foxandthehound",
+     "name": "The Fox and the Hound",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [100970]
+    },
+    {
+     "id": "barbie",
+     "name": "Barbie",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [411859, 422361, 447622]
+    },
+    {
+     "id": "rescuers",
+     "name": "The Rescuers",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [57971]
+    },
+    {
+     "id": "camprock",
+     "name": "Camp Rock",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [148055]
+    },
+    {
+     "id": "wallaceandgromit",
+     "name": "Wallace & Gromit",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [529]
+    },
+    {
+     "id": "miraculous",
+     "name": "Miraculous",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [822306, 1241422]
+    },
+    {
+     "id": "christmaschronicles",
+     "name": "The Christmas Chronicles",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [743824]
+    },
+    {
+     "id": "teentitansgo",
+     "name": "Teen Titans Go!",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [689974, 466894]
+    },
+    {
+     "id": "peanuts",
+     "name": "Peanuts",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [1890013]
+    },
+    {
+     "id": "wizardsofwaverlyplace",
+     "name": "Wizards of Waverly Place",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [413935]
+    },
+    {
+     "id": "balto",
+     "name": "Balto",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [117693]
+    },
+    {
+     "id": "surfsup",
+     "name": "Surf's Up",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [436295]
+    },
+    {
+     "id": "freewilly",
+     "name": "Free Willy",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [9328]
+    },
+    {
+     "id": "peterrabbit",
+     "name": "Peter Rabbit",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [595693]
+    },
+    {
+     "id": "gnomeoandjuliet",
+     "name": "Gnomeo & Juliet",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [493668]
+    },
+    {
+     "id": "planes",
+     "name": "Planes",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [270252]
+    },
+    {
+     "id": "catsanddogs",
+     "name": "Cats & Dogs",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [87014]
+    },
+    {
+     "id": "muppets",
+     "name": "The Muppets",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [256377]
+    },
+    {
+     "id": "anamericantail",
+     "name": "An American Tail",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [8783]
+    },
+    {
+     "id": "richierich",
+     "name": "Richie Rich",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [167985]
+    },
+    {
+     "id": "hoodwinked",
+     "name": "Hoodwinked!",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [87255]
+    },
+    {
+     "id": "sharkboyandlavagirl",
+     "name": "Sharkboy and Lavagirl",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [727089]
+    },
+    {
+     "id": "shaunthesheep",
+     "name": "Shaun the Sheep",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [899158]
+    },
+    {
+     "id": "mightyducks",
+     "name": "The Mighty Ducks",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [10709]
+    },
+    {
+     "id": "pawpatrol",
+     "name": "PAW Patrol",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [893731]
+    },
+    {
+     "id": "dennisthemenace",
+     "name": "Dennis the Menace",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [195441]
+    },
+    {
+     "id": "halloweentown",
+     "name": "Halloweentown",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [87252]
+    },
+    {
+     "id": "swanprincess",
+     "name": "The Swan Princess",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [144200]
+    },
+    {
+     "id": "monsterhigh",
+     "name": "Monster High",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [224026]
+    },
+    {
+     "id": "agentcodybanks",
+     "name": "Agent Cody Banks",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [91427]
+    },
+    {
+     "id": "legodcsuperheroes",
+     "name": "LEGO DC Super Heroes",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [386162, 557495]
+    },
+    {
+     "id": "inspectorgadget",
+     "name": "Inspector Gadget",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [237445, 348374]
+    },
+    {
+     "id": "beverlyhillschihuahua",
+     "name": "Beverly Hills Chihuahua",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [87256]
+    },
+    {
+     "id": "homewardbound",
+     "name": "Homeward Bound",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [43058]
+    },
+    {
+     "id": "littlenicholas",
+     "name": "Little Nicholas",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [303872]
+    },
+    {
+     "id": "kirikou",
+     "name": "Kirikou",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [338416]
+    },
+    {
+     "id": "sandlot",
+     "name": "The Sandlot",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [87214]
+    },
+    {
+     "id": "alldogsgotoheaven",
+     "name": "All Dogs Go to Heaven",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [140910]
+    },
+    {
+     "id": "teenbeach",
+     "name": "Teen Beach",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [408196]
+    },
+    {
+     "id": "nutjob",
+     "name": "The Nut Job",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [464308]
+    },
+    {
+     "id": "rugrats",
+     "name": "Rugrats",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [57129]
+    },
+    {
+     "id": "captainunderpants",
+     "name": "Captain Underpants",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [732397]
+    },
+    {
+     "id": "shinchan",
+     "name": "Shin Chan",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [117354]
+    },
+    {
+     "id": "ben10",
+     "name": "Ben 10",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [1596417, 781195]
+    },
+    {
+     "id": "airbud",
+     "name": "Air Bud",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [97445]
+    },
+    {
+     "id": "legostarwars",
+     "name": "LEGO Star Wars",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [1004630, 302331]
+    },
+    {
+     "id": "curiousgeorge",
+     "name": "Curious George",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [55428]
+    },
+    {
+     "id": "mylittlepony",
+     "name": "My Little Pony",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [343297]
+    },
+    {
+     "id": "dolphintale",
+     "name": "Dolphin Tale",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [288491]
+    },
+    {
+     "id": "twitches",
+     "name": "Twitches",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [263106]
+    },
+    {
+     "id": "alphaandomega",
+     "name": "Alpha and Omega",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [241729]
+    },
+    {
+     "id": "benji",
+     "name": "Benji",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [424830]
+    },
+    {
+     "id": "ernestandcelestine",
+     "name": "Ernest & Celestine",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [989657]
+    },
+    {
+     "id": "parenttrap",
+     "name": "The Parent Trap",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [1822315]
+    },
+    {
+     "id": "pippilongstocking",
+     "name": "Pippi Longstocking",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [11875]
+    },
+    {
+     "id": "wildsoccerbunch",
+     "name": "The Wild Soccer Bunch",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [11173]
+    },
+    {
+     "id": "monsterfamily",
+     "name": "Monster Family",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [878240]
+    },
+    {
+     "id": "normofthenorth",
+     "name": "Norm of the North",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [571845]
+    },
+    {
+     "id": "kimpossible",
+     "name": "Kim Possible",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [761546]
+    },
+    {
+     "id": "100wolf",
+     "name": "100% Wolf",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [1311628]
+    },
+    {
+     "id": "zenon",
+     "name": "Zenon",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [321148]
+    },
+    {
+     "id": "mayathebee",
+     "name": "Maya the Bee",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [522250]
+    },
+    {
+     "id": "reef",
+     "name": "The Reef",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [205029]
+    },
+    {
+     "id": "bratz",
+     "name": "Bratz",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [87103]
+    },
+    {
+     "id": "lassie",
+     "name": "Lassie",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [943645]
+    },
+    {
+     "id": "thomasandfriends",
+     "name": "Thomas & Friends",
+     "color": "#6FD3FF",
+     "min": 2,
+     "collections": [1117735]
+    },
+    {
+     "id": "booniebears",
+     "name": "Boonie Bears",
+     "color": "#A5E887",
+     "min": 2,
+     "collections": [814181]
+    },
+    {
+     "id": "flipper",
+     "name": "Flipper",
+     "color": "#FFB86B",
+     "min": 2,
+     "collections": [1205405]
+    },
+    {
+     "id": "hanuman",
+     "name": "Hanuman",
+     "color": "#C9B8FF",
+     "min": 2,
+     "collections": [1141913]
+    },
+    {
+     "id": "chhotabheem",
+     "name": "Chhota Bheem",
+     "color": "#FF7676",
+     "min": 2,
+     "collections": [1573972]
+    },
+    {
+     "id": "motupatlu",
+     "name": "Motu Patlu",
+     "color": "#9BE3D0",
+     "min": 2,
+     "collections": [1632008]
+    },
+    {
+     "id": "mashaandthebear",
+     "name": "Masha and the Bear",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [1412932]
+    },
+    {
+     "id": "krishnabalram",
+     "name": "Krishna Balram",
+     "color": "#FF8FA3",
+     "min": 2,
+     "collections": [1275725]
     }
    ]
   },
@@ -969,6 +1823,55 @@
      "genre": "Sci-Fi",
      "min": 2,
      "collections": [8650]
+    },
+    {
+     "id": "americanpie",
+     "name": "American Pie",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [2806, 298820]
+    },
+    {
+     "id": "scarymovie",
+     "name": "Scary Movie",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [4246]
+    },
+    {
+     "id": "300",
+     "name": "300",
+     "color": "#6FD3FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [125570]
+    },
+    {
+     "id": "wrongturn",
+     "name": "Wrong Turn",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [52985]
+    },
+    {
+     "id": "sexandthecity",
+     "name": "Sex and the City",
+     "color": "#FFB86B",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [50457],
+     "shows": [105, 116450]
+    },
+    {
+     "id": "charliesangels",
+     "name": "Charlie's Angels",
+     "color": "#C9B8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [86029]
     },
     {
      "id": "pirates",
@@ -1168,7 +2071,7 @@
      "id": "rocky",
      "name": "Rocky & Creed",
      "color": "#FFCF6B",
-     "genre": "Drama & Comedy",
+     "genre": "Drama & Sports",
      "min": 2,
      "collections": [1575, 553717]
     },
@@ -1240,7 +2143,7 @@
      "id": "hangover",
      "name": "The Hangover",
      "color": "#FFE08A",
-     "genre": "Drama & Comedy",
+     "genre": "Comedy",
      "min": 2,
      "collections": [86119]
     },
@@ -1489,7 +2392,7 @@
      "id": "karatekid",
      "name": "Karate Kid & Cobra Kai",
      "color": "#FFD23F",
-     "genre": "Drama & Comedy",
+     "genre": "Drama & Sports",
      "min": 2,
      "collections": [8580],
      "shows": [77169]
@@ -1498,7 +2401,7 @@
      "id": "topgun",
      "name": "Top Gun",
      "color": "#FFB86B",
-     "genre": "Drama & Comedy",
+     "genre": "Action",
      "min": 2,
      "collections": [531330]
     },
@@ -1506,7 +2409,7 @@
      "id": "gladiator",
      "name": "Gladiator",
      "color": "#E0B070",
-     "genre": "Drama & Comedy",
+     "genre": "War & History",
      "min": 2,
      "collections": [1069584]
     },
@@ -1700,9 +2603,3845 @@
      "id": "fiftyshades",
      "name": "Fifty Shades",
      "color": "#C4CAD1",
-     "genre": "Drama & Comedy",
+     "genre": "Romance",
      "min": 2,
      "collections": [344830]
+    },
+    {
+     "id": "startrek",
+     "name": "Star Trek",
+     "color": "#FF7676",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [115575, 151, 115570]
+    },
+    {
+     "id": "unbreakable",
+     "name": "Unbreakable",
+     "color": "#9BE3D0",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [1890034]
+    },
+    {
+     "id": "doctorstrange",
+     "name": "Doctor Strange",
+     "color": "#FFD166",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [618529]
+    },
+    {
+     "id": "killbill",
+     "name": "Kill Bill",
+     "color": "#FF8FA3",
+     "genre": "Action",
+     "min": 2,
+     "collections": [2883]
+    },
+    {
+     "id": "suicidesquad",
+     "name": "Suicide Squad",
+     "color": "#6FD3FF",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [531242]
+    },
+    {
+     "id": "hanniballecter",
+     "name": "Hannibal Lecter",
+     "color": "#A5E887",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [9743],
+     "shows": [40008]
+    },
+    {
+     "id": "blackpanther",
+     "name": "Black Panther",
+     "color": "#FFB86B",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [529892]
+    },
+    {
+     "id": "bladerunner",
+     "name": "Blade Runner",
+     "color": "#C9B8FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [422837]
+    },
+    {
+     "id": "spoofmovies",
+     "name": "Spoof Movies",
+     "color": "#FF7676",
+     "genre": "Comedy",
+     "min": 2,
+     "movies": [9760, 10073, 13805, 7278, 40264, 11918, 11397, 21724, 351819, 225703, 957, 8764, 9644, 10607, 325358, 23988, 11891, 24804, 46838, 273477]
+    },
+    {
+     "id": "guyritchiesgangsters",
+     "name": "Guy Ritchie's Gangsters",
+     "color": "#9BE3D0",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "movies": [100, 107, 522627, 13809]
+    },
+    {
+     "id": "evildead",
+     "name": "Evil Dead",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1960, 1826734],
+     "shows": [62264]
+    },
+    {
+     "id": "davincicode",
+     "name": "The Da Vinci Code",
+     "color": "#FF8FA3",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [115776]
+    },
+    {
+     "id": "shining",
+     "name": "The Shining",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [530064]
+    },
+    {
+     "id": "threeflavourscornetto",
+     "name": "Three Flavours Cornetto",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "movies": [747, 4638, 107985]
+    },
+    {
+     "id": "kingkong",
+     "name": "King Kong",
+     "color": "#FFB86B",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [135495, 135498],
+     "movies": [293167, 254]
+    },
+    {
+     "id": "ted",
+     "name": "Ted",
+     "color": "#C9B8FF",
+     "genre": "Comedy",
+     "min": 2,
+     "movies": [72105, 214756],
+     "shows": [201834]
+    },
+    {
+     "id": "aliceinwonderland",
+     "name": "Alice in Wonderland",
+     "color": "#FF7676",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [261307]
+    },
+    {
+     "id": "captainmarvel",
+     "name": "Captain Marvel",
+     "color": "#9BE3D0",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [623911]
+    },
+    {
+     "id": "cloverfield",
+     "name": "Cloverfield",
+     "color": "#FFD166",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "movies": [7191, 333371, 384521]
+    },
+    {
+     "id": "maleficent",
+     "name": "Maleficent",
+     "color": "#FF8FA3",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [531331]
+    },
+    {
+     "id": "28dayslater",
+     "name": "28 Days Later",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1565]
+    },
+    {
+     "id": "herculepoirot",
+     "name": "Hercule Poirot",
+     "color": "#A5E887",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [735384, 752992]
+    },
+    {
+     "id": "jumpstreet",
+     "name": "Jump Street",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [212562]
+    },
+    {
+     "id": "zombieland",
+     "name": "Zombieland",
+     "color": "#C9B8FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [537982]
+    },
+    {
+     "id": "dragonball",
+     "name": "Dragon Ball",
+     "color": "#FF7676",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [425164, 620873]
+    },
+    {
+     "id": "dollarstrilogy",
+     "name": "Dollars Trilogy",
+     "color": "#9BE3D0",
+     "genre": "Action",
+     "min": 2,
+     "movies": [391, 938, 429]
+    },
+    {
+     "id": "kickass",
+     "name": "Kick-Ass",
+     "color": "#FFD166",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [179892]
+    },
+    {
+     "id": "pacificrim",
+     "name": "Pacific Rim",
+     "color": "#FF8FA3",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [363369]
+    },
+    {
+     "id": "after",
+     "name": "After",
+     "color": "#6FD3FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [702624]
+    },
+    {
+     "id": "chucky",
+     "name": "Chucky",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [10455],
+     "shows": [90462]
+    },
+    {
+     "id": "independenceday",
+     "name": "Independence Day",
+     "color": "#FFB86B",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [304378]
+    },
+    {
+     "id": "teenagemutantninjaturtles",
+     "name": "Teenage Mutant Ninja Turtles",
+     "color": "#C9B8FF",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [401562, 1582, 1156855]
+    },
+    {
+     "id": "blade",
+     "name": "Blade",
+     "color": "#FF7676",
+     "genre": "Superheroes",
+     "min": 2,
+     "movies": [36647, 36586, 36648],
+     "shows": [4619]
+    },
+    {
+     "id": "devilwearsprada",
+     "name": "The Devil Wears Prada",
+     "color": "#9BE3D0",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [1314623]
+    },
+    {
+     "id": "jaws",
+     "name": "Jaws",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [2366]
+    },
+    {
+     "id": "texaschainsawmassacre",
+     "name": "The Texas Chainsaw Massacre",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [111751, 425175]
+    },
+    {
+     "id": "paranormalactivity",
+     "name": "Paranormal Activity",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [41437]
+    },
+    {
+     "id": "olympushasfallen",
+     "name": "Olympus Has Fallen",
+     "color": "#A5E887",
+     "genre": "Action",
+     "min": 2,
+     "collections": [386534]
+    },
+    {
+     "id": "xxx",
+     "name": "xXx",
+     "color": "#FFB86B",
+     "genre": "Action",
+     "min": 2,
+     "collections": [52785]
+    },
+    {
+     "id": "millennium",
+     "name": "Millennium",
+     "color": "#C9B8FF",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [575987, 24761]
+    },
+    {
+     "id": "pitchperfect",
+     "name": "Pitch Perfect",
+     "color": "#FF7676",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [306031]
+    },
+    {
+     "id": "meettheparents",
+     "name": "Meet the Parents",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [51509]
+    },
+    {
+     "id": "ring",
+     "name": "The Ring",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [14563, 93369]
+    },
+    {
+     "id": "psycho",
+     "name": "Psycho",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [119674],
+     "shows": [46786]
+    },
+    {
+     "id": "melbrooks",
+     "name": "Mel Brooks",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "movies": [3034, 8005, 12110, 11072, 10156, 10970, 12535, 957]
+    },
+    {
+     "id": "kissingbooth",
+     "name": "The Kissing Booth",
+     "color": "#A5E887",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [726619]
+    },
+    {
+     "id": "shazam",
+     "name": "Shazam!",
+     "color": "#FFB86B",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [724848]
+    },
+    {
+     "id": "sicario",
+     "name": "Sicario",
+     "color": "#C9B8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [496796]
+    },
+    {
+     "id": "riddick",
+     "name": "Riddick",
+     "color": "#FF7676",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [2794]
+    },
+    {
+     "id": "trainspotting",
+     "name": "Trainspotting",
+     "color": "#9BE3D0",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [424202]
+    },
+    {
+     "id": "2001aspaceodyssey",
+     "name": "2001: A Space Odyssey",
+     "color": "#FFD166",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "movies": [62, 4437]
+    },
+    {
+     "id": "montypython",
+     "name": "Monty Python",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "movies": [762, 583, 4543]
+    },
+    {
+     "id": "transporter",
+     "name": "The Transporter",
+     "color": "#6FD3FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [9518]
+    },
+    {
+     "id": "mask",
+     "name": "The Mask",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [43072]
+    },
+    {
+     "id": "jackreacher",
+     "name": "Jack Reacher",
+     "color": "#FFB86B",
+     "genre": "Action",
+     "min": 2,
+     "collections": [403374]
+    },
+    {
+     "id": "sincity",
+     "name": "Sin City",
+     "color": "#C9B8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [135179]
+    },
+    {
+     "id": "toalltheboys",
+     "name": "To All the Boys",
+     "color": "#FF7676",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [569738]
+    },
+    {
+     "id": "exorcist",
+     "name": "The Exorcist",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [12263]
+    },
+    {
+     "id": "hellboy",
+     "name": "Hellboy",
+     "color": "#FFD166",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [17235]
+    },
+    {
+     "id": "americanpsycho",
+     "name": "American Psycho",
+     "color": "#FF8FA3",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [86105]
+    },
+    {
+     "id": "snowwhiteandthehuntsman",
+     "name": "Snow White and the Huntsman",
+     "color": "#6FD3FF",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [393379]
+    },
+    {
+     "id": "livingdead",
+     "name": "Living Dead",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [261590, 101471]
+    },
+    {
+     "id": "nationaltreasure",
+     "name": "National Treasure",
+     "color": "#FFB86B",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [52984]
+    },
+    {
+     "id": "addamsfamily",
+     "name": "The Addams Family",
+     "color": "#C9B8FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [11716, 750822]
+    },
+    {
+     "id": "365days",
+     "name": "365 Days",
+     "color": "#FF7676",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [829561]
+    },
+    {
+     "id": "themeg",
+     "name": "The Meg",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [742536]
+    },
+    {
+     "id": "stepup",
+     "name": "Step Up",
+     "color": "#FFD166",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [86092]
+    },
+    {
+     "id": "nakedgun",
+     "name": "The Naked Gun",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [37139]
+    },
+    {
+     "id": "bridgetjones",
+     "name": "Bridget Jones",
+     "color": "#6FD3FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [8936]
+    },
+    {
+     "id": "beetlejuice",
+     "name": "Beetlejuice",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [945475]
+    },
+    {
+     "id": "neighbors",
+     "name": "Neighbors",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [400700]
+    },
+    {
+     "id": "red",
+     "name": "Red",
+     "color": "#C9B8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [163902]
+    },
+    {
+     "id": "beforesunrise",
+     "name": "Before Sunrise",
+     "color": "#FF7676",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [123800]
+    },
+    {
+     "id": "birdbox",
+     "name": "Bird Box",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [731067]
+    },
+    {
+     "id": "grownups",
+     "name": "Grown Ups",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [180546]
+    },
+    {
+     "id": "braveheart",
+     "name": "Braveheart",
+     "color": "#FF8FA3",
+     "genre": "War & History",
+     "min": 2,
+     "collections": [1432360]
+    },
+    {
+     "id": "aceventura",
+     "name": "Ace Ventura",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [3167]
+    },
+    {
+     "id": "traintobusan",
+     "name": "Train to Busan",
+     "color": "#A5E887",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [619537]
+    },
+    {
+     "id": "horriblebosses",
+     "name": "Horrible Bosses",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [280588]
+    },
+    {
+     "id": "clashofthetitans",
+     "name": "Clash of the Titans",
+     "color": "#C9B8FF",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [86780]
+    },
+    {
+     "id": "dumbanddumber",
+     "name": "Dumb and Dumber",
+     "color": "#FF7676",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [96665]
+    },
+    {
+     "id": "austinpowers",
+     "name": "Austin Powers",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [1006]
+    },
+    {
+     "id": "dontbreathe",
+     "name": "Don't Breathe",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [748919]
+    },
+    {
+     "id": "ipman",
+     "name": "Ip Man",
+     "color": "#FF8FA3",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [70068]
+    },
+    {
+     "id": "meangirls",
+     "name": "Mean Girls",
+     "color": "#6FD3FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [99606]
+    },
+    {
+     "id": "nobody",
+     "name": "Nobody",
+     "color": "#A5E887",
+     "genre": "Action",
+     "min": 2,
+     "collections": [1129084]
+    },
+    {
+     "id": "ghostrider",
+     "name": "Ghost Rider",
+     "color": "#FFB86B",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [90306]
+    },
+    {
+     "id": "mammamia",
+     "name": "Mamma Mia!",
+     "color": "#C9B8FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [458558]
+    },
+    {
+     "id": "policeacademy",
+     "name": "Police Academy",
+     "color": "#FF7676",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [9338]
+    },
+    {
+     "id": "johnnyenglish",
+     "name": "Johnny English",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [86117]
+    },
+    {
+     "id": "happydeathday",
+     "name": "Happy Death Day",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [526380]
+    },
+    {
+     "id": "butterflyeffect",
+     "name": "The Butterfly Effect",
+     "color": "#FF8FA3",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [52749]
+    },
+    {
+     "id": "rec",
+     "name": "[REC]",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [74508]
+    },
+    {
+     "id": "gremlins",
+     "name": "Gremlins",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [89151]
+    },
+    {
+     "id": "jackass",
+     "name": "Jackass",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [17178, 989621]
+    },
+    {
+     "id": "robocop",
+     "name": "RoboCop",
+     "color": "#C9B8FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [5547]
+    },
+    {
+     "id": "accountant",
+     "name": "The Accountant",
+     "color": "#FF7676",
+     "genre": "Action",
+     "min": 2,
+     "collections": [870339]
+    },
+    {
+     "id": "platform",
+     "name": "The Platform",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1126392]
+    },
+    {
+     "id": "hitmansbodyguard",
+     "name": "The Hitman's Bodyguard",
+     "color": "#FFD166",
+     "genre": "Action",
+     "min": 2,
+     "collections": [608101]
+    },
+    {
+     "id": "borat",
+     "name": "Borat",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [747168]
+    },
+    {
+     "id": "taxi",
+     "name": "Taxi",
+     "color": "#6FD3FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [211721]
+    },
+    {
+     "id": "speed",
+     "name": "Speed",
+     "color": "#A5E887",
+     "genre": "Action",
+     "min": 2,
+     "collections": [43064]
+    },
+    {
+     "id": "x",
+     "name": "X",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [950289]
+    },
+    {
+     "id": "sinister",
+     "name": "Sinister",
+     "color": "#C9B8FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [357173]
+    },
+    {
+     "id": "grease",
+     "name": "Grease",
+     "color": "#FF7676",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [86083]
+    },
+    {
+     "id": "hellraiser",
+     "name": "Hellraiser",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [8917]
+    },
+    {
+     "id": "escapeplan",
+     "name": "Escape Plan",
+     "color": "#FFD166",
+     "genre": "Action",
+     "min": 2,
+     "collections": [525891]
+    },
+    {
+     "id": "cube",
+     "name": "Cube",
+     "color": "#FF8FA3",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [432]
+    },
+    {
+     "id": "acinderellastory",
+     "name": "A Cinderella Story",
+     "color": "#6FD3FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [437451]
+    },
+    {
+     "id": "pinkpanther",
+     "name": "The Pink Panther",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [130440, 937]
+    },
+    {
+     "id": "orphan",
+     "name": "Orphan",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [760193]
+    },
+    {
+     "id": "fromdusktilldawn",
+     "name": "From Dusk Till Dawn",
+     "color": "#C9B8FF",
+     "genre": "Horror",
+     "min": 2,
+     "movies": [755, 12095, 10213],
+     "shows": [60626]
+    },
+    {
+     "id": "silenthill",
+     "name": "Silent Hill",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [64748]
+    },
+    {
+     "id": "starshiptroopers",
+     "name": "Starship Troopers",
+     "color": "#9BE3D0",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [10522]
+    },
+    {
+     "id": "readyornot",
+     "name": "Ready or Not",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1267164]
+    },
+    {
+     "id": "terrifier",
+     "name": "Terrifier",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [727761]
+    },
+    {
+     "id": "hostel",
+     "name": "Hostel",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [86578]
+    },
+    {
+     "id": "crank",
+     "name": "Crank",
+     "color": "#A5E887",
+     "genre": "Action",
+     "min": 2,
+     "collections": [64751]
+    },
+    {
+     "id": "anchorman",
+     "name": "Anchorman",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [93791]
+    },
+    {
+     "id": "zorro",
+     "name": "Zorro",
+     "color": "#C9B8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [1657]
+    },
+    {
+     "id": "blackphone",
+     "name": "The Black Phone",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1197140]
+    },
+    {
+     "id": "zoolander",
+     "name": "Zoolander",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [352789]
+    },
+    {
+     "id": "escaperoom",
+     "name": "Escape Room",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [769423]
+    },
+    {
+     "id": "mechanic",
+     "name": "The Mechanic",
+     "color": "#FF8FA3",
+     "genre": "Action",
+     "min": 2,
+     "collections": [280504]
+    },
+    {
+     "id": "jackryan",
+     "name": "Jack Ryan",
+     "color": "#6FD3FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [192492]
+    },
+    {
+     "id": "tremors",
+     "name": "Tremors",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [91799]
+    },
+    {
+     "id": "myfault",
+     "name": "My Fault",
+     "color": "#FFB86B",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [1156666, 1477387]
+    },
+    {
+     "id": "dirtydancing",
+     "name": "Dirty Dancing",
+     "color": "#C9B8FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [86058]
+    },
+    {
+     "id": "comingtoamerica",
+     "name": "Coming to America",
+     "color": "#FF7676",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [647077]
+    },
+    {
+     "id": "twisters",
+     "name": "Twisters",
+     "color": "#9BE3D0",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [1062948]
+    },
+    {
+     "id": "dirtyharry",
+     "name": "Dirty Harry",
+     "color": "#FFD166",
+     "genre": "Action",
+     "min": 2,
+     "collections": [10456]
+    },
+    {
+     "id": "fearstreet",
+     "name": "Fear Street",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [790370]
+    },
+    {
+     "id": "greenland",
+     "name": "Greenland",
+     "color": "#6FD3FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [840465]
+    },
+    {
+     "id": "jarhead",
+     "name": "Jarhead",
+     "color": "#A5E887",
+     "genre": "Action",
+     "min": 2,
+     "collections": [285564]
+    },
+    {
+     "id": "hitman",
+     "name": "Hitman",
+     "color": "#FFB86B",
+     "genre": "Action",
+     "min": 2,
+     "collections": [737031]
+    },
+    {
+     "id": "petsematary",
+     "name": "Pet Sematary",
+     "color": "#C9B8FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [830781, 10789]
+    },
+    {
+     "id": "grudge",
+     "name": "The Grudge",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1974, 1972]
+    },
+    {
+     "id": "desperado",
+     "name": "Desperado",
+     "color": "#9BE3D0",
+     "genre": "Action",
+     "min": 2,
+     "movies": [9367, 8068, 1428]
+    },
+    {
+     "id": "demonslayer",
+     "name": "Demon Slayer",
+     "color": "#FFD166",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [925155]
+    },
+    {
+     "id": "insideman",
+     "name": "Inside Man",
+     "color": "#FF8FA3",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [631194]
+    },
+    {
+     "id": "murdermystery",
+     "name": "Murder Mystery",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [929336]
+    },
+    {
+     "id": "thefly",
+     "name": "The Fly",
+     "color": "#A5E887",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [109609, 123213]
+    },
+    {
+     "id": "evangelion",
+     "name": "Evangelion",
+     "color": "#FFB86B",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [210303, 96850]
+    },
+    {
+     "id": "legallyblonde",
+     "name": "Legally Blonde",
+     "color": "#C9B8FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [86024]
+    },
+    {
+     "id": "naruto",
+     "name": "Naruto",
+     "color": "#FF7676",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [23616]
+    },
+    {
+     "id": "smile",
+     "name": "Smile",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1100788]
+    },
+    {
+     "id": "raid",
+     "name": "The Raid",
+     "color": "#FFD166",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [257960]
+    },
+    {
+     "id": "iknowwhatyoudidlastsummer",
+     "name": "I Know What You Did Last Summer",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [3601]
+    },
+    {
+     "id": "airplane",
+     "name": "Airplane!",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [91663]
+    },
+    {
+     "id": "m3gan",
+     "name": "M3GAN",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1071588]
+    },
+    {
+     "id": "hillshaveeyes",
+     "name": "The Hills Have Eyes",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [8918, 267922]
+    },
+    {
+     "id": "badmoms",
+     "name": "Bad Moms",
+     "color": "#C9B8FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [487376]
+    },
+    {
+     "id": "nationallampoonsvacation",
+     "name": "National Lampoon's Vacation",
+     "color": "#FF7676",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [108693]
+    },
+    {
+     "id": "fivenightsatfreddys",
+     "name": "Five Nights at Freddy's",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1240438]
+    },
+    {
+     "id": "jeeperscreepers",
+     "name": "Jeepers Creepers",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [94899]
+    },
+    {
+     "id": "misscongeniality",
+     "name": "Miss Congeniality",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [93220]
+    },
+    {
+     "id": "daddyshome",
+     "name": "Daddy's Home",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [473971]
+    },
+    {
+     "id": "crow",
+     "name": "The Crow",
+     "color": "#A5E887",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [9436]
+    },
+    {
+     "id": "descent",
+     "name": "The Descent",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [87258]
+    },
+    {
+     "id": "amityville",
+     "name": "Amityville",
+     "color": "#C9B8FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [397842]
+    },
+    {
+     "id": "strangers",
+     "name": "The Strangers",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [487765, 1172926]
+    },
+    {
+     "id": "babysitter",
+     "name": "The Babysitter",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [737382]
+    },
+    {
+     "id": "mrbean",
+     "name": "Mr. Bean",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [103372]
+    },
+    {
+     "id": "neverendingstory",
+     "name": "The NeverEnding Story",
+     "color": "#FF8FA3",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [91430]
+    },
+    {
+     "id": "omen",
+     "name": "The Omen",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [10919]
+    },
+    {
+     "id": "machete",
+     "name": "Machete",
+     "color": "#A5E887",
+     "genre": "Action",
+     "min": 2,
+     "collections": [210006]
+    },
+    {
+     "id": "vhs",
+     "name": "V/H/S",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [207621]
+    },
+    {
+     "id": "magicmike",
+     "name": "Magic Mike",
+     "color": "#C9B8FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [328247]
+    },
+    {
+     "id": "onepiece",
+     "name": "One Piece",
+     "color": "#FF7676",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [23456]
+    },
+    {
+     "id": "bigmommashouse",
+     "name": "Big Momma's House",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [44979]
+    },
+    {
+     "id": "sisteract",
+     "name": "Sister Act",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [103573]
+    },
+    {
+     "id": "ouija",
+     "name": "Ouija",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [426103]
+    },
+    {
+     "id": "basicinstinct",
+     "name": "Basic Instinct",
+     "color": "#6FD3FF",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [86336]
+    },
+    {
+     "id": "escapefromnewyork",
+     "name": "Escape from New York",
+     "color": "#A5E887",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "movies": [1103, 10061]
+    },
+    {
+     "id": "shanghainoon",
+     "name": "Shanghai Noon",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [59567]
+    },
+    {
+     "id": "highlander",
+     "name": "Highlander",
+     "color": "#C9B8FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [8050]
+    },
+    {
+     "id": "theboy",
+     "name": "The Boy",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [666337]
+    },
+    {
+     "id": "unfriended",
+     "name": "Unfriended",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [506355]
+    },
+    {
+     "id": "serialbadweddings",
+     "name": "Serial (Bad) Weddings",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [579870]
+    },
+    {
+     "id": "asimplefavor",
+     "name": "A Simple Favor",
+     "color": "#FF8FA3",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [975201]
+    },
+    {
+     "id": "haroldandkumar",
+     "name": "Harold & Kumar",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [30663]
+    },
+    {
+     "id": "lookwhostalking",
+     "name": "Look Who's Talking",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [9521]
+    },
+    {
+     "id": "threestepsaboveheaven",
+     "name": "Three Steps Above Heaven",
+     "color": "#FFB86B",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [141649]
+    },
+    {
+     "id": "ghostintheshell",
+     "name": "Ghost in the Shell",
+     "color": "#C9B8FF",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [23026]
+    },
+    {
+     "id": "carrie",
+     "name": "Carrie",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [257053]
+    },
+    {
+     "id": "scorpionking",
+     "name": "The Scorpion King",
+     "color": "#9BE3D0",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [116669]
+    },
+    {
+     "id": "threecolors",
+     "name": "Three Colors",
+     "color": "#FFD166",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [131]
+    },
+    {
+     "id": "throughmywindow",
+     "name": "Through My Window",
+     "color": "#FF8FA3",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [1130226]
+    },
+    {
+     "id": "elitesquad",
+     "name": "Elite Squad",
+     "color": "#6FD3FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [119581]
+    },
+    {
+     "id": "poltergeist",
+     "name": "Poltergeist",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [10453]
+    },
+    {
+     "id": "humancentipede",
+     "name": "The Human Centipede",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [96671]
+    },
+    {
+     "id": "bringiton",
+     "name": "Bring It On",
+     "color": "#C9B8FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [430186]
+    },
+    {
+     "id": "anaconda",
+     "name": "Anaconda",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [105995]
+    },
+    {
+     "id": "womaninblack",
+     "name": "The Woman in Black",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [315560]
+    },
+    {
+     "id": "clerks",
+     "name": "Clerks",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [182813]
+    },
+    {
+     "id": "piranha",
+     "name": "Piranha",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [104830, 212279]
+    },
+    {
+     "id": "hotshots",
+     "name": "Hot Shots!",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [52988]
+    },
+    {
+     "id": "billandted",
+     "name": "Bill & Ted",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [91746]
+    },
+    {
+     "id": "fantozzi",
+     "name": "Fantozzi",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [41658]
+    },
+    {
+     "id": "conanthebarbarian",
+     "name": "Conan the Barbarian",
+     "color": "#C9B8FF",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [43055]
+    },
+    {
+     "id": "punisher",
+     "name": "The Punisher",
+     "color": "#FF7676",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [635362]
+    },
+    {
+     "id": "detectiveconan",
+     "name": "Detective Conan",
+     "color": "#9BE3D0",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [39199]
+    },
+    {
+     "id": "nuttyprofessor",
+     "name": "The Nutty Professor",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [86028]
+    },
+    {
+     "id": "happygilmore",
+     "name": "Happy Gilmore",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [1263259]
+    },
+    {
+     "id": "frightnight",
+     "name": "Fright Night",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [230161, 98168]
+    },
+    {
+     "id": "wicked",
+     "name": "Wicked",
+     "color": "#A5E887",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [968080]
+    },
+    {
+     "id": "universalsoldier",
+     "name": "Universal Soldier",
+     "color": "#FFB86B",
+     "genre": "Action",
+     "min": 2,
+     "collections": [10713]
+    },
+    {
+     "id": "battleroyale",
+     "name": "Battle Royale",
+     "color": "#C9B8FF",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [16302]
+    },
+    {
+     "id": "crouchingtigerhiddendragon",
+     "name": "Crouching Tiger, Hidden Dragon",
+     "color": "#FF7676",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [290973]
+    },
+    {
+     "id": "residentevilanimated",
+     "name": "Resident Evil (Animated)",
+     "color": "#9BE3D0",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [133352]
+    },
+    {
+     "id": "mallcop",
+     "name": "Mall Cop",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [328372]
+    },
+    {
+     "id": "candyman",
+     "name": "Candyman",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [98580]
+    },
+    {
+     "id": "cruelintentions",
+     "name": "Cruel Intentions",
+     "color": "#6FD3FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [52789]
+    },
+    {
+     "id": "47metersdown",
+     "name": "47 Meters Down",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [635922]
+    },
+    {
+     "id": "undisputed",
+     "name": "Undisputed",
+     "color": "#FFB86B",
+     "genre": "Action",
+     "min": 2,
+     "collections": [117777]
+    },
+    {
+     "id": "denofthieves",
+     "name": "Den of Thieves",
+     "color": "#C9B8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [933989]
+    },
+    {
+     "id": "rebelmoon",
+     "name": "Rebel Moon",
+     "color": "#FF7676",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [934765]
+    },
+    {
+     "id": "oss117",
+     "name": "OSS 117",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [1413999]
+    },
+    {
+     "id": "ridealong",
+     "name": "Ride Along",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [376650]
+    },
+    {
+     "id": "policestory",
+     "name": "Police Story",
+     "color": "#FF8FA3",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [269098]
+    },
+    {
+     "id": "crocodiledundee",
+     "name": "Crocodile Dundee",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [9332]
+    },
+    {
+     "id": "madea",
+     "name": "Madea",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [534673, 501909]
+    },
+    {
+     "id": "alexcross",
+     "name": "Alex Cross",
+     "color": "#FFB86B",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [142680]
+    },
+    {
+     "id": "wallstreet",
+     "name": "Wall Street",
+     "color": "#C9B8FF",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [52783]
+    },
+    {
+     "id": "sharknado",
+     "name": "Sharknado",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [286023]
+    },
+    {
+     "id": "shaft",
+     "name": "Shaft",
+     "color": "#9BE3D0",
+     "genre": "Action",
+     "min": 2,
+     "collections": [608103, 495]
+    },
+    {
+     "id": "houseof1000corpses",
+     "name": "House of 1000 Corpses",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "movies": [2662, 1696, 489064]
+    },
+    {
+     "id": "sisu",
+     "name": "Sisu",
+     "color": "#FF8FA3",
+     "genre": "Action",
+     "min": 2,
+     "collections": [1262937]
+    },
+    {
+     "id": "visitors",
+     "name": "The Visitors",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [52888]
+    },
+    {
+     "id": "neverbackdown",
+     "name": "Never Back Down",
+     "color": "#A5E887",
+     "genre": "Action",
+     "min": 2,
+     "collections": [96676]
+    },
+    {
+     "id": "hottubtimemachine",
+     "name": "Hot Tub Time Machine",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [313576]
+    },
+    {
+     "id": "finalfantasy",
+     "name": "Final Fantasy",
+     "color": "#C9B8FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [1786729, 140760]
+    },
+    {
+     "id": "batmananimated",
+     "name": "Batman (Animated)",
+     "color": "#FF7676",
+     "genre": "Superheroes",
+     "min": 2,
+     "collections": [421904, 290933]
+    },
+    {
+     "id": "waynesworld",
+     "name": "Wayne's World",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [8979]
+    },
+    {
+     "id": "boondocksaints",
+     "name": "The Boondock Saints",
+     "color": "#FFD166",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [87186]
+    },
+    {
+     "id": "ahauntedhouse",
+     "name": "A Haunted House",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [251937]
+    },
+    {
+     "id": "antoinedoinel",
+     "name": "Antoine Doinel",
+     "color": "#6FD3FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [185682]
+    },
+    {
+     "id": "carlitosway",
+     "name": "Carlito's Way",
+     "color": "#A5E887",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [625861]
+    },
+    {
+     "id": "deepbluesea",
+     "name": "Deep Blue Sea",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [518165]
+    },
+    {
+     "id": "mybigfatgreekwedding",
+     "name": "My Big Fat Greek Wedding",
+     "color": "#C9B8FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [389767]
+    },
+    {
+     "id": "frankensteinuniversal",
+     "name": "Frankenstein (Universal)",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [218406]
+    },
+    {
+     "id": "princessswitch",
+     "name": "The Princess Switch",
+     "color": "#9BE3D0",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [713330]
+    },
+    {
+     "id": "analyzethis",
+     "name": "Analyze This",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [110127]
+    },
+    {
+     "id": "anamericanwerewolf",
+     "name": "An American Werewolf",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [9380]
+    },
+    {
+     "id": "species",
+     "name": "Species",
+     "color": "#6FD3FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [9887]
+    },
+    {
+     "id": "swat",
+     "name": "S.W.A.T.",
+     "color": "#A5E887",
+     "genre": "Action",
+     "min": 2,
+     "collections": [221111]
+    },
+    {
+     "id": "romancingthestone",
+     "name": "Romancing the Stone",
+     "color": "#FFB86B",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [89264]
+    },
+    {
+     "id": "badsanta",
+     "name": "Bad Santa",
+     "color": "#C9B8FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [423173]
+    },
+    {
+     "id": "district13",
+     "name": "District 13",
+     "color": "#FF7676",
+     "genre": "Action",
+     "min": 2,
+     "collections": [85946]
+    },
+    {
+     "id": "rurounikenshin",
+     "name": "Rurouni Kenshin",
+     "color": "#9BE3D0",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [247028]
+    },
+    {
+     "id": "myheroacademia",
+     "name": "My Hero Academia",
+     "color": "#FFD166",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [1189668]
+    },
+    {
+     "id": "friday",
+     "name": "Friday",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [43563]
+    },
+    {
+     "id": "ongbak",
+     "name": "Ong Bak",
+     "color": "#6FD3FF",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [94589]
+    },
+    {
+     "id": "wholenineyards",
+     "name": "The Whole Nine Yards",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [103577]
+    },
+    {
+     "id": "lupinthethird",
+     "name": "Lupin the Third",
+     "color": "#FFB86B",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [1185967]
+    },
+    {
+     "id": "kindergartencop",
+     "name": "Kindergarten Cop",
+     "color": "#C9B8FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [397444]
+    },
+    {
+     "id": "craft",
+     "name": "The Craft",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [758369]
+    },
+    {
+     "id": "leprechaun",
+     "name": "Leprechaun",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [19285]
+    },
+    {
+     "id": "doom",
+     "name": "Doom",
+     "color": "#FFD166",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [634390]
+    },
+    {
+     "id": "departmentq",
+     "name": "Department Q",
+     "color": "#FF8FA3",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [319850]
+    },
+    {
+     "id": "vanwilder",
+     "name": "Van Wilder",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [43220]
+    },
+    {
+     "id": "kickboxer",
+     "name": "Kickboxer",
+     "color": "#A5E887",
+     "genre": "Action",
+     "min": 2,
+     "collections": [105322, 522871]
+    },
+    {
+     "id": "achristmasprince",
+     "name": "A Christmas Prince",
+     "color": "#FFB86B",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [526203]
+    },
+    {
+     "id": "sniper",
+     "name": "Sniper",
+     "color": "#C9B8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [14246]
+    },
+    {
+     "id": "collector",
+     "name": "The Collector",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [165369]
+    },
+    {
+     "id": "undersiege",
+     "name": "Under Siege",
+     "color": "#9BE3D0",
+     "genre": "Action",
+     "min": 2,
+     "collections": [112399]
+    },
+    {
+     "id": "elizabeth",
+     "name": "Elizabeth",
+     "color": "#FFD166",
+     "genre": "War & History",
+     "min": 2,
+     "collections": [100286]
+    },
+    {
+     "id": "infernalaffairs",
+     "name": "Infernal Affairs",
+     "color": "#FF8FA3",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [58588]
+    },
+    {
+     "id": "graveencounters",
+     "name": "Grave Encounters",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [135466]
+    },
+    {
+     "id": "lostboys",
+     "name": "The Lost Boys",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [109076]
+    },
+    {
+     "id": "spanishapartment",
+     "name": "Spanish Apartment",
+     "color": "#FFB86B",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [239766]
+    },
+    {
+     "id": "deathwish",
+     "name": "Death Wish",
+     "color": "#C9B8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [14377]
+    },
+    {
+     "id": "creep",
+     "name": "Creep",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [488990]
+    },
+    {
+     "id": "critters",
+     "name": "Critters",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [10893]
+    },
+    {
+     "id": "childrenofthecorn",
+     "name": "Children of the Corn",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [115225]
+    },
+    {
+     "id": "saturdaynightfever",
+     "name": "Saturday Night Fever",
+     "color": "#FF8FA3",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [288280]
+    },
+    {
+     "id": "troll",
+     "name": "Troll",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1180834]
+    },
+    {
+     "id": "deucebigalow",
+     "name": "Deuce Bigalow",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [95664]
+    },
+    {
+     "id": "bloodsport",
+     "name": "Bloodsport",
+     "color": "#FFB86B",
+     "genre": "Action",
+     "min": 2,
+     "collections": [36694]
+    },
+    {
+     "id": "magnificentseven",
+     "name": "The Magnificent Seven",
+     "color": "#C9B8FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [110021]
+    },
+    {
+     "id": "crimsonrivers",
+     "name": "The Crimson Rivers",
+     "color": "#FF7676",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [3963]
+    },
+    {
+     "id": "wildthings",
+     "name": "Wild Things",
+     "color": "#9BE3D0",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [33059]
+    },
+    {
+     "id": "practicalmagic",
+     "name": "Practical Magic",
+     "color": "#FFD166",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [1354706]
+    },
+    {
+     "id": "urbanlegend",
+     "name": "Urban Legend",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [52760]
+    },
+    {
+     "id": "roadtrip",
+     "name": "Road Trip",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [96679]
+    },
+    {
+     "id": "lakeplacid",
+     "name": "Lake Placid",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [97768]
+    },
+    {
+     "id": "cocoon",
+     "name": "Cocoon",
+     "color": "#FFB86B",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [86307]
+    },
+    {
+     "id": "draculahammer",
+     "name": "Dracula (Hammer)",
+     "color": "#C9B8FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [123724]
+    },
+    {
+     "id": "creepshow",
+     "name": "Creepshow",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [107725],
+     "shows": [86686]
+    },
+    {
+     "id": "fatherofthebride",
+     "name": "Father of the Bride",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [96871]
+    },
+    {
+     "id": "shortcircuit",
+     "name": "Short Circuit",
+     "color": "#FFD166",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [86347]
+    },
+    {
+     "id": "tallgirl",
+     "name": "Tall Girl",
+     "color": "#FF8FA3",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [928789]
+    },
+    {
+     "id": "ironsky",
+     "name": "Iron Sky",
+     "color": "#6FD3FF",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [312977]
+    },
+    {
+     "id": "threemusketeers",
+     "name": "The Three Musketeers",
+     "color": "#A5E887",
+     "genre": "War & History",
+     "min": 2,
+     "collections": [913258]
+    },
+    {
+     "id": "drunkenmaster",
+     "name": "Drunken Master",
+     "color": "#FFB86B",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [12203]
+    },
+    {
+     "id": "wave",
+     "name": "The Wave",
+     "color": "#C9B8FF",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [535748]
+    },
+    {
+     "id": "cabinfever",
+     "name": "Cabin Fever",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [201576]
+    },
+    {
+     "id": "bestexoticmarigoldhotel",
+     "name": "The Best Exotic Marigold Hotel",
+     "color": "#9BE3D0",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [306937]
+    },
+    {
+     "id": "monsters",
+     "name": "Monsters",
+     "color": "#FFD166",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [306926]
+    },
+    {
+     "id": "downtonabbey",
+     "name": "Downton Abbey",
+     "color": "#FF8FA3",
+     "genre": "War & History",
+     "min": 2,
+     "collections": [925006]
+    },
+    {
+     "id": "behindenemylines",
+     "name": "Behind Enemy Lines",
+     "color": "#6FD3FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [98513]
+    },
+    {
+     "id": "carryon",
+     "name": "Carry On",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [918027]
+    },
+    {
+     "id": "goal",
+     "name": "Goal!",
+     "color": "#FFB86B",
+     "genre": "Drama & Sports",
+     "min": 2,
+     "collections": [110177]
+    },
+    {
+     "id": "sisterhoodofthetravelingpants",
+     "name": "The Sisterhood of the Traveling Pants",
+     "color": "#C9B8FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [17368]
+    },
+    {
+     "id": "jujutsukaisen",
+     "name": "Jujutsu Kaisen",
+     "color": "#FF7676",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [1529614]
+    },
+    {
+     "id": "winniethepoohbloodandhoney",
+     "name": "Winnie-the-Pooh: Blood and Honey",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [1079486]
+    },
+    {
+     "id": "sevendeadlysins",
+     "name": "The Seven Deadly Sins",
+     "color": "#FFD166",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [703485]
+    },
+    {
+     "id": "alongwiththegods",
+     "name": "Along with the Gods",
+     "color": "#FF8FA3",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [531566]
+    },
+    {
+     "id": "deadsnow",
+     "name": "Dead Snow",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [286038]
+    },
+    {
+     "id": "vacancy",
+     "name": "Vacancy",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [86112]
+    },
+    {
+     "id": "wanderingearth",
+     "name": "The Wandering Earth",
+     "color": "#FFB86B",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [1073029]
+    },
+    {
+     "id": "mesrine",
+     "name": "Mesrine",
+     "color": "#C9B8FF",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [85945]
+    },
+    {
+     "id": "honey",
+     "name": "Honey",
+     "color": "#FF7676",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [144689]
+    },
+    {
+     "id": "joyride",
+     "name": "Joy Ride",
+     "color": "#9BE3D0",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [166378]
+    },
+    {
+     "id": "pusher",
+     "name": "Pusher",
+     "color": "#FFD166",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [203910]
+    },
+    {
+     "id": "godsmustbecrazy",
+     "name": "The Gods Must Be Crazy",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [87805]
+    },
+    {
+     "id": "lokeshcinematicuniverse",
+     "name": "Lokesh Cinematic Universe",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1539122],
+     "movies": [1075794]
+    },
+    {
+     "id": "draculauniversal",
+     "name": "Dracula (Universal)",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [221539]
+    },
+    {
+     "id": "phantasm",
+     "name": "Phantasm",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [47770]
+    },
+    {
+     "id": "myspy",
+     "name": "My Spy",
+     "color": "#C9B8FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [1090373]
+    },
+    {
+     "id": "supertroopers",
+     "name": "Super Troopers",
+     "color": "#FF7676",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [449462]
+    },
+    {
+     "id": "roundup",
+     "name": "The Roundup",
+     "color": "#9BE3D0",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [619802]
+    },
+    {
+     "id": "westworld",
+     "name": "Westworld",
+     "color": "#FFD166",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [166698]
+    },
+    {
+     "id": "howling",
+     "name": "The Howling",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [174218]
+    },
+    {
+     "id": "problemchild",
+     "name": "Problem Child",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [180854]
+    },
+    {
+     "id": "deathnote",
+     "name": "Death Note",
+     "color": "#A5E887",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [102019]
+    },
+    {
+     "id": "sleepawaycamp",
+     "name": "Sleepaway Camp",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [47391]
+    },
+    {
+     "id": "attackontitan",
+     "name": "Attack on Titan",
+     "color": "#C9B8FF",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [383987]
+    },
+    {
+     "id": "gingersnaps",
+     "name": "Ginger Snaps",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [11794]
+    },
+    {
+     "id": "achristmasstory",
+     "name": "A Christmas Story",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [201873]
+    },
+    {
+     "id": "lastexorcism",
+     "name": "The Last Exorcism",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [177675]
+    },
+    {
+     "id": "porkys",
+     "name": "Porky's",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [109592]
+    },
+    {
+     "id": "youngguns",
+     "name": "Young Guns",
+     "color": "#6FD3FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [9329]
+    },
+    {
+     "id": "savethelastdance",
+     "name": "Save the Last Dance",
+     "color": "#A5E887",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [107469]
+    },
+    {
+     "id": "inbetweeners",
+     "name": "The Inbetweeners",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [279959]
+    },
+    {
+     "id": "caddyshack",
+     "name": "Caddyshack",
+     "color": "#C9B8FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [104847]
+    },
+    {
+     "id": "che",
+     "name": "Che",
+     "color": "#FF7676",
+     "genre": "War & History",
+     "min": 2,
+     "collections": [86774]
+    },
+    {
+     "id": "teenwolf",
+     "name": "Teen Wolf",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [43066]
+    },
+    {
+     "id": "weekendatbernies",
+     "name": "Weekend at Bernie's",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [118221]
+    },
+    {
+     "id": "wishmaster",
+     "name": "Wishmaster",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [135489]
+    },
+    {
+     "id": "thinklikeaman",
+     "name": "Think Like a Man",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [239430]
+    },
+    {
+     "id": "zatoichi",
+     "name": "Zatoichi",
+     "color": "#A5E887",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [96887]
+    },
+    {
+     "id": "hellhousellc",
+     "name": "Hell House LLC",
+     "color": "#FFB86B",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [607112]
+    },
+    {
+     "id": "berserk",
+     "name": "Berserk",
+     "color": "#C9B8FF",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [118415]
+    },
+    {
+     "id": "majorleague",
+     "name": "Major League",
+     "color": "#FF7676",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [97771]
+    },
+    {
+     "id": "redcliff",
+     "name": "Red Cliff",
+     "color": "#9BE3D0",
+     "genre": "War & History",
+     "min": 2,
+     "collections": [96677]
+    },
+    {
+     "id": "revengeofthenerds",
+     "name": "Revenge of the Nerds",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [48190]
+    },
+    {
+     "id": "chainsawman",
+     "name": "Chainsaw Man",
+     "color": "#FF8FA3",
+     "genre": "Anime",
+     "min": 1,
+     "collections": [1544712]
+    },
+    {
+     "id": "cheechandchong",
+     "name": "Cheech & Chong",
+     "color": "#6FD3FF",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [33071]
+    },
+    {
+     "id": "barbershop",
+     "name": "Barbershop",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [176097]
+    },
+    {
+     "id": "smokeyandthebandit",
+     "name": "Smokey and the Bandit",
+     "color": "#FFB86B",
+     "genre": "Action",
+     "min": 2,
+     "collections": [87220]
+    },
+    {
+     "id": "attackontitanliveaction",
+     "name": "Attack on Titan (Live Action)",
+     "color": "#C9B8FF",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [370411]
+    },
+    {
+     "id": "onceuponatimeinchina",
+     "name": "Once Upon a Time in China",
+     "color": "#FF7676",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [10457]
+    },
+    {
+     "id": "cityslickers",
+     "name": "City Slickers",
+     "color": "#9BE3D0",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [150156]
+    },
+    {
+     "id": "protector",
+     "name": "The Protector",
+     "color": "#FFD166",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [251970]
+    },
+    {
+     "id": "yrfspyuniverse",
+     "name": "YRF Spy Universe",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [485645, 1717785],
+     "movies": [864692]
+    },
+    {
+     "id": "missinginaction",
+     "name": "Missing in Action",
+     "color": "#6FD3FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [46512]
+    },
+    {
+     "id": "grumpyoldmen",
+     "name": "Grumpy Old Men",
+     "color": "#A5E887",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [119050]
+    },
+    {
+     "id": "toxicavenger",
+     "name": "The Toxic Avenger",
+     "color": "#FFB86B",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [32135]
+    },
+    {
+     "id": "beautifuldisaster",
+     "name": "Beautiful Disaster",
+     "color": "#C9B8FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [1123192]
+    },
+    {
+     "id": "appleseed",
+     "name": "Appleseed",
+     "color": "#FF7676",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [87800]
+    },
+    {
+     "id": "abettertomorrow",
+     "name": "A Better Tomorrow",
+     "color": "#9BE3D0",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [99635]
+    },
+    {
+     "id": "fletch",
+     "name": "Fletch",
+     "color": "#FFD166",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [104833]
+    },
+    {
+     "id": "frankensteinhammer",
+     "name": "Frankenstein (Hammer)",
+     "color": "#FF8FA3",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [123720]
+    },
+    {
+     "id": "kingdom",
+     "name": "Kingdom",
+     "color": "#6FD3FF",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [982641]
+    },
+    {
+     "id": "dracula2000",
+     "name": "Dracula 2000",
+     "color": "#A5E887",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [115822]
+    },
+    {
+     "id": "django",
+     "name": "Django",
+     "color": "#FFB86B",
+     "genre": "Action",
+     "min": 2,
+     "collections": [386818]
+    },
+    {
+     "id": "lonewolfandcub",
+     "name": "Lone Wolf and Cub",
+     "color": "#C9B8FF",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [102128]
+    },
+    {
+     "id": "digimon",
+     "name": "Digimon",
+     "color": "#FF7676",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [39244, 357402]
+    },
+    {
+     "id": "fullmetalalchemistliveaction",
+     "name": "Fullmetal Alchemist (Live Action)",
+     "color": "#9BE3D0",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [1010712]
+    },
+    {
+     "id": "maniaccop",
+     "name": "Maniac Cop",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [254636]
+    },
+    {
+     "id": "joedirt",
+     "name": "Joe Dirt",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [353325]
+    },
+    {
+     "id": "pumpkinhead",
+     "name": "Pumpkinhead",
+     "color": "#6FD3FF",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [123256]
+    },
+    {
+     "id": "yugioh",
+     "name": "Yu-Gi-Oh!",
+     "color": "#A5E887",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [600207]
+    },
+    {
+     "id": "sailormoon",
+     "name": "Sailor Moon",
+     "color": "#FFB86B",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [263101, 824215, 968880]
+    },
+    {
+     "id": "detectivedee",
+     "name": "Detective Dee",
+     "color": "#C9B8FF",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [222639]
+    },
+    {
+     "id": "silentnightdeadlynight",
+     "name": "Silent Night, Deadly Night",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [256296]
+    },
+    {
+     "id": "ironclad",
+     "name": "Ironclad",
+     "color": "#9BE3D0",
+     "genre": "War & History",
+     "min": 2,
+     "collections": [259085]
+    },
+    {
+     "id": "promnight",
+     "name": "Prom Night",
+     "color": "#FFD166",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [123255]
+    },
+    {
+     "id": "bleach",
+     "name": "Bleach",
+     "color": "#FF8FA3",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [23497]
+    },
+    {
+     "id": "tekken",
+     "name": "Tekken",
+     "color": "#6FD3FF",
+     "genre": "Action",
+     "min": 2,
+     "collections": [294172]
+    },
+    {
+     "id": "allanquatermain",
+     "name": "Allan Quatermain",
+     "color": "#A5E887",
+     "genre": "Adventure",
+     "min": 2,
+     "collections": [135502]
+    },
+    {
+     "id": "deathrace2000",
+     "name": "Death Race 2000",
+     "color": "#FFB86B",
+     "genre": "Sci-Fi",
+     "min": 2,
+     "collections": [434533]
+    },
+    {
+     "id": "kizumonogatari",
+     "name": "Kizumonogatari",
+     "color": "#C9B8FF",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [374202]
+    },
+    {
+     "id": "warlock",
+     "name": "Warlock",
+     "color": "#FF7676",
+     "genre": "Horror",
+     "min": 2,
+     "collections": [87536]
+    },
+    {
+     "id": "missmarple",
+     "name": "Miss Marple",
+     "color": "#9BE3D0",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [696110]
+    },
+    {
+     "id": "fatestaynight",
+     "name": "Fate/stay night",
+     "color": "#FFD166",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [390636]
+    },
+    {
+     "id": "trip",
+     "name": "The Trip",
+     "color": "#FF8FA3",
+     "genre": "Comedy",
+     "min": 2,
+     "collections": [309300]
+    },
+    {
+     "id": "fullmetalalchemist",
+     "name": "Fullmetal Alchemist",
+     "color": "#6FD3FF",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [140612]
+    },
+    {
+     "id": "zulu",
+     "name": "Zulu",
+     "color": "#A5E887",
+     "genre": "War & History",
+     "min": 2,
+     "collections": [869982]
+    },
+    {
+     "id": "psychopass",
+     "name": "Psycho-Pass",
+     "color": "#FFB86B",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [1564492, 559564]
+    },
+    {
+     "id": "fairytail",
+     "name": "Fairy Tail",
+     "color": "#C9B8FF",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [524143]
+    },
+    {
+     "id": "gantz",
+     "name": "Gantz",
+     "color": "#FF7676",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [99321]
+    },
+    {
+     "id": "creationofthegods",
+     "name": "Creation of the Gods",
+     "color": "#9BE3D0",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [1211317]
+    },
+    {
+     "id": "wolfwarrior",
+     "name": "Wolf Warrior",
+     "color": "#FFD166",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [471435]
+    },
+    {
+     "id": "centerstage",
+     "name": "Center Stage",
+     "color": "#FF8FA3",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [246839]
+    },
+    {
+     "id": "swordartonline",
+     "name": "Sword Art Online",
+     "color": "#6FD3FF",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [893713]
+    },
+    {
+     "id": "gangsofwasseypur",
+     "name": "Gangs of Wasseypur",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 1,
+     "collections": [244500]
+    },
+    {
+     "id": "whisperingcorridors",
+     "name": "Whispering Corridors",
+     "color": "#FFB86B",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [131780]
+    },
+    {
+     "id": "detectivechinatown",
+     "name": "Detective Chinatown",
+     "color": "#C9B8FF",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [525451]
+    },
+    {
+     "id": "maddockhorrorcomedy",
+     "name": "Maddock Horror Comedy",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1639816],
+     "movies": [799177, 1187058, 1196364]
+    },
+    {
+     "id": "debtcollector",
+     "name": "The Debt Collector",
+     "color": "#9BE3D0",
+     "genre": "Action",
+     "min": 2,
+     "collections": [709271]
+    },
+    {
+     "id": "madokamagica",
+     "name": "Madoka Magica",
+     "color": "#FFD166",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [212166]
+    },
+    {
+     "id": "enthiranrobot",
+     "name": "Enthiran (Robot)",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [572498]
+    },
+    {
+     "id": "amanandawoman",
+     "name": "A Man and a Woman",
+     "color": "#6FD3FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [702159]
+    },
+    {
+     "id": "hunterxhunter",
+     "name": "Hunter x Hunter",
+     "color": "#A5E887",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [571270]
+    },
+    {
+     "id": "kahaani",
+     "name": "Kahaani",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [499115]
+    },
+    {
+     "id": "bestman",
+     "name": "The Best Man",
+     "color": "#C9B8FF",
+     "genre": "Romance",
+     "min": 2,
+     "collections": [243598]
+    },
+    {
+     "id": "omgohmygod",
+     "name": "OMG: Oh My God!",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1150797]
+    },
+    {
+     "id": "patlabor",
+     "name": "Patlabor",
+     "color": "#9BE3D0",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [98435]
+    },
+    {
+     "id": "jollyllb",
+     "name": "Jolly LLB",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [557748]
+    },
+    {
+     "id": "gintama",
+     "name": "Gintama",
+     "color": "#FF8FA3",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [713969]
+    },
+    {
+     "id": "cardcaptorsakura",
+     "name": "Cardcaptor Sakura",
+     "color": "#6FD3FF",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [141252]
+    },
+    {
+     "id": "studentoftheyear",
+     "name": "Student of the Year",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1165242]
+    },
+    {
+     "id": "tanuwedsmanu",
+     "name": "Tanu Weds Manu",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [341455]
+    },
+    {
+     "id": "tokyorevengers",
+     "name": "Tokyo Revengers",
+     "color": "#C9B8FF",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [1057876]
+    },
+    {
+     "id": "dhamaal",
+     "name": "Dhamaal",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [142021]
+    },
+    {
+     "id": "kantara",
+     "name": "Kantara",
+     "color": "#9BE3D0",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1516488]
+    },
+    {
+     "id": "1920",
+     "name": "1920",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [298778]
+    },
+    {
+     "id": "streetfighter",
+     "name": "Street Fighter",
+     "color": "#FF8FA3",
+     "genre": "Action",
+     "min": 2,
+     "collections": [48829]
+    },
+    {
+     "id": "khiladi",
+     "name": "Khiladi",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1304422]
+    },
+    {
+     "id": "mobilesuitgundam",
+     "name": "Mobile Suit Gundam",
+     "color": "#A5E887",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [143302]
+    },
+    {
+     "id": "mardaani",
+     "name": "Mardaani",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [736592]
+    },
+    {
+     "id": "aashiqui",
+     "name": "Aashiqui",
+     "color": "#C9B8FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [282971]
+    },
+    {
+     "id": "bhoothnath",
+     "name": "Bhoothnath",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [264317]
+    },
+    {
+     "id": "luststories",
+     "name": "Lust Stories",
+     "color": "#9BE3D0",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1136734]
+    },
+    {
+     "id": "initiald",
+     "name": "Initial D",
+     "color": "#FFD166",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [442646]
+    },
+    {
+     "id": "abcd",
+     "name": "ABCD",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [337957]
+    },
+    {
+     "id": "raidfilms",
+     "name": "Raid",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "movies": [503838, 1227128]
+    },
+    {
+     "id": "pyaarkapunchnama",
+     "name": "Pyaar Ka Punchnama",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [505479]
+    },
+    {
+     "id": "singamtamil",
+     "name": "Singam (Tamil)",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [343944]
+    },
+    {
+     "id": "haikyu",
+     "name": "Haikyu!!",
+     "color": "#C9B8FF",
+     "genre": "Anime",
+     "min": 2,
+     "collections": [540583]
+    },
+    {
+     "id": "haseendillruba",
+     "name": "Haseen Dillruba",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1312785]
+    },
+    {
+     "id": "hit",
+     "name": "HIT",
+     "color": "#9BE3D0",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [918344]
+    },
+    {
+     "id": "raaz",
+     "name": "Raaz",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [20725]
+    },
+    {
+     "id": "masti",
+     "name": "Masti",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [419784]
+    },
+    {
+     "id": "ponniyinselvan",
+     "name": "Ponniyin Selvan",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [858086]
+    },
+    {
+     "id": "sarkar",
+     "name": "Sarkar",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [20970]
+    },
+    {
+     "id": "kesari",
+     "name": "Kesari",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1462446]
+    },
+    {
+     "id": "judwaa",
+     "name": "Judwaa",
+     "color": "#C9B8FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [557749]
+    },
+    {
+     "id": "commando",
+     "name": "Commando",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [606601]
+    },
+    {
+     "id": "onceuponatimeinmumbaai",
+     "name": "Once Upon a Time in Mumbaai",
+     "color": "#9BE3D0",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [605068]
+    },
+    {
+     "id": "gadar",
+     "name": "Gadar",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1158789]
+    },
+    {
+     "id": "jigarthanda",
+     "name": "Jigarthanda",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1060119]
+    },
+    {
+     "id": "vishwaroopam",
+     "name": "Vishwaroopam",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [654203]
+    },
+    {
+     "id": "murder",
+     "name": "Murder",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [484529]
+    },
+    {
+     "id": "rockon",
+     "name": "Rock On!!",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [557687]
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "color": "#C9B8FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1370659]
+    },
+    {
+     "id": "hatestory",
+     "name": "Hate Story",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [401261]
+    },
+    {
+     "id": "dreamgirl",
+     "name": "Dream Girl",
+     "color": "#9BE3D0",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1025120]
+    },
+    {
+     "id": "lucifer",
+     "name": "Lucifer",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [935951]
+    },
+    {
+     "id": "billa",
+     "name": "Billa",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [122489]
+    },
+    {
+     "id": "pizza",
+     "name": "Pizza",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [935280]
+    },
+    {
+     "id": "buntyaurbabli",
+     "name": "Bunty Aur Babli",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [920712]
+    },
+    {
+     "id": "kanchana",
+     "name": "Kanchana",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [498578]
+    },
+    {
+     "id": "force",
+     "name": "Force",
+     "color": "#C9B8FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [429409]
+    },
+    {
+     "id": "maari",
+     "name": "Maari",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [579967]
+    },
+    {
+     "id": "heropanti",
+     "name": "Heropanti",
+     "color": "#9BE3D0",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [980665]
+    },
+    {
+     "id": "dedepyaarde",
+     "name": "De De Pyaar De",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1511685]
+    },
+    {
+     "id": "bhejafry",
+     "name": "Bheja Fry",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [744684]
+    },
+    {
+     "id": "sonofsardaar",
+     "name": "Son of Sardaar",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1511682]
+    },
+    {
+     "id": "khudahaafiz",
+     "name": "Khuda Haafiz",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1020946]
+    },
+    {
+     "id": "jannat",
+     "name": "Jannat",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [557746]
+    },
+    {
+     "id": "chandramukhi",
+     "name": "Chandramukhi",
+     "color": "#C9B8FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1091000]
+    },
+    {
+     "id": "raginimms",
+     "name": "Ragini MMS",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [457364]
+    },
+    {
+     "id": "yamlapagladeewana",
+     "name": "Yamla Pagla Deewana",
+     "color": "#9BE3D0",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [362878]
+    },
+    {
+     "id": "aranmanai",
+     "name": "Aranmanai",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [654188]
+    },
+    {
+     "id": "aadu",
+     "name": "Aadu",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [495185]
+    },
+    {
+     "id": "karthikeya",
+     "name": "Karthikeya",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1012724]
+    },
+    {
+     "id": "demontecolony",
+     "name": "Demonte Colony",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [979255]
+    },
+    {
+     "id": "gabbarsingh",
+     "name": "Gabbar Singh",
+     "color": "#FFB86B",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [899618]
+    },
+    {
+     "id": "happybhagjayegi",
+     "name": "Happy Bhag Jayegi",
+     "color": "#C9B8FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [538262]
+    },
+    {
+     "id": "ghayal",
+     "name": "Ghayal",
+     "color": "#FF7676",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [912964]
+    },
+    {
+     "id": "saamy",
+     "name": "Saamy",
+     "color": "#9BE3D0",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [541989]
+    },
+    {
+     "id": "akhanda",
+     "name": "Akhanda",
+     "color": "#FFD166",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1495868]
+    },
+    {
+     "id": "djtillu",
+     "name": "DJ Tillu",
+     "color": "#FF8FA3",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1040129]
+    },
+    {
+     "id": "carryonjatta",
+     "name": "Carry On Jatta",
+     "color": "#6FD3FF",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [972902]
+    },
+    {
+     "id": "nagina",
+     "name": "Nagina",
+     "color": "#A5E887",
+     "genre": "Indian",
+     "min": 2,
+     "collections": [1071059]
     }
    ]
   },
