@@ -19,23 +19,6 @@
     "index": false
    },
    {
-    "name": "7Movies",
-    "url": "https://7movies.mn/",
-    "mirrors": [
-     "https://7shows.st/",
-     "https://7movies.la/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Catflix",
     "url": "https://catflix.mov/",
     "mirrors": [],
@@ -218,10 +201,11 @@
     "index": false
    },
    {
-    "name": "moanatv.",
-    "url": "https://moanatv.live/",
+    "name": "7Movies",
+    "url": "https://7movies.mn/",
     "mirrors": [
-     "https://moanatv.lfmx.app/beta"
+     "https://7shows.st/",
+     "https://7movies.la/"
     ],
     "tags": [
      "4K",
@@ -414,6 +398,37 @@
     "index": false
    },
    {
+    "name": "moanatv.",
+    "url": "https://moanatv.live/",
+    "mirrors": [
+     "https://moanatv.lfmx.app/beta"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "ThugTV",
+    "url": "https://thugtv.cc",
+    "mirrors": [
+     "https://imovies.st"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Basement",
     "url": "https://basementx.pro/",
     "mirrors": [],
@@ -449,7 +464,7 @@
     "url": "https://cno.to/",
     "mirrors": [
      "https://beta.cno.to/",
-     "https://fli.cx/"
+     "https://movy.pw/"
     ],
     "tags": [
      "4K",
@@ -921,15 +936,14 @@
     "index": false
    },
    {
-    "name": "ThugTV",
-    "url": "https://thugtv.cc",
-    "mirrors": [
-     "https://imovies.st"
-    ],
+    "name": "4Movie",
+    "url": "https://4movie.in/",
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
-     "Ad-Toggle"
+     "Ad-Toggle",
+     "External Subs"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1024,20 +1038,6 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "External Subs"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "4Movie",
-    "url": "https://4movie.in/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Ad-Toggle",
      "External Subs"
     ],
     "group": "Stream Aggregators",
@@ -3101,23 +3101,6 @@
     "index": false
    },
    {
-    "name": "7Movies",
-    "url": "https://7movies.mn/",
-    "mirrors": [
-     "https://7shows.st/",
-     "https://7movies.la/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Catflix",
     "url": "https://catflix.mov/",
     "mirrors": [],
@@ -3300,10 +3283,11 @@
     "index": false
    },
    {
-    "name": "moanatv.",
-    "url": "https://moanatv.live/",
+    "name": "7Movies",
+    "url": "https://7movies.mn/",
     "mirrors": [
-     "https://moanatv.lfmx.app/beta"
+     "https://7shows.st/",
+     "https://7movies.la/"
     ],
     "tags": [
      "4K",
@@ -3496,6 +3480,37 @@
     "index": false
    },
    {
+    "name": "moanatv.",
+    "url": "https://moanatv.live/",
+    "mirrors": [
+     "https://moanatv.lfmx.app/beta"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "ThugTV",
+    "url": "https://thugtv.cc",
+    "mirrors": [
+     "https://imovies.st"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Basement",
     "url": "https://basementx.pro/",
     "mirrors": [],
@@ -3531,7 +3546,7 @@
     "url": "https://cno.to/",
     "mirrors": [
      "https://beta.cno.to/",
-     "https://fli.cx/"
+     "https://movy.pw/"
     ],
     "tags": [
      "4K",
@@ -3906,15 +3921,14 @@
     "index": false
    },
    {
-    "name": "ThugTV",
-    "url": "https://thugtv.cc",
-    "mirrors": [
-     "https://imovies.st"
-    ],
+    "name": "4Movie",
+    "url": "https://4movie.in/",
+    "mirrors": [],
     "tags": [
      "4K",
      "Dual Audio",
-     "Ad-Toggle"
+     "Ad-Toggle",
+     "External Subs"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4009,20 +4023,6 @@
     "tags": [
      "1080p",
      "Dual Audio",
-     "External Subs"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "4Movie",
-    "url": "https://4movie.in/",
-    "mirrors": [],
-    "tags": [
-     "1080p",
-     "Dual Audio",
-     "Ad-Toggle",
      "External Subs"
     ],
     "group": "Stream Aggregators",
@@ -5813,7 +5813,7 @@
     "name": "NTV",
     "url": "https://ntv.st/",
     "mirrors": [
-     "https://ntvs.cx/"
+     "https://ntvstream.top/"
     ],
     "tags": [
      "TV",
@@ -6246,6 +6246,15 @@
     "mirrors": [
      "https://discord.com/invite/fp3EQjFAJQ"
     ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "xyzstreams",
+    "url": "https://xyzstreams.space/",
+    "mirrors": [],
     "tags": [],
     "group": "Live Sports",
     "pick": false,
@@ -7286,6 +7295,19 @@
     "index": false
    },
    {
+    "name": "MeguAnimes",
+    "url": "https://meguanime.com/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "AniXo",
     "url": "https://anixo.live/",
     "mirrors": [
@@ -7456,19 +7478,6 @@
     "index": false
    },
    {
-    "name": "MeguAnimes",
-    "url": "https://meguanime.com/",
-    "mirrors": [],
-    "tags": [
-     "Sub",
-     "Dub",
-     "Auto-Next"
-    ],
-    "group": "Anime Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "animeY",
     "url": "https://animey.to/",
     "mirrors": [],
@@ -7562,6 +7571,17 @@
      "Sub",
      "Dub",
      "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AnimeHeaven",
+    "url": "https://animeheaven.me/",
+    "mirrors": [],
+    "tags": [
+     "Sub"
     ],
     "group": "Anime Streaming",
     "pick": false,
@@ -8094,7 +8114,7 @@
     "name": "NTV",
     "url": "https://ntv.st/",
     "mirrors": [
-     "https://ntvs.cx/"
+     "https://ntvstream.top/"
     ],
     "tags": [
      "TV",
@@ -10019,7 +10039,9 @@
    {
     "name": "yablom",
     "url": "https://pirvab.com/",
-    "mirrors": [],
+    "mirrors": [
+     "https://dadfoz.com/"
+    ],
     "tags": [
      "Movies",
      "TV",
