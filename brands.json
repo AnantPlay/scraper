@@ -513,6 +513,131 @@
     }
    ]
   },
+  "matureseries": {
+   "brands": [
+    {
+     "id": "scorpionights",
+     "name": "Scorpio Nights",
+     "color": "#E31E24",
+     "min": 2,
+     "movies": [179917, 111653, 990485, 1658214]
+    },
+    {
+     "id": "forbiddenaffairs",
+     "name": "Forbidden Affairs",
+     "color": "#FF7A00",
+     "min": 2,
+     "movies": [990485, 931599, 759297, 893694, 1188808, 1041896, 1015333, 923787, 1388874, 1103856, 1022929, 911126, 949977, 1414272, 1205025, 1312863, 1301988, 1075523, 1064551, 1053630, 957691, 1219185, 1076607, 1075515, 1060057, 1047622, 1719326, 1014840, 1221451, 1280468, 1029446, 1370711]
+    },
+    {
+     "id": "tarzanx",
+     "name": "Tarzan X & Parodies",
+     "color": "#A5E887",
+     "min": 2,
+     "movies": [198638, 633400, 290568, 365584, 245814, 1164385, 346097, 39612, 264492, 236740, 225147, 597994, 365547]
+    },
+    {
+     "id": "piratesxxx",
+     "name": "Pirates",
+     "color": "#5BC0FF",
+     "min": 2,
+     "movies": [13860, 14312]
+    },
+    {
+     "id": "eroticdracula",
+     "name": "Erotic Dracula",
+     "color": "#C8102E",
+     "min": 2,
+     "movies": [17343, 215746, 28549, 46175, 31952, 39043, 11654, 28802, 30885, 29129, 22480, 29128, 29562, 40365, 90084, 18392, 62986, 139933]
+    },
+    {
+     "id": "taboolove",
+     "name": "Taboo Love",
+     "color": "#FF4F9A",
+     "min": 2,
+     "movies": [1278, 11012, 53896, 21626, 201085, 884, 26648, 1791, 11013, 10497, 5879, 649, 22536, 17609]
+    },
+    {
+     "id": "americanpie",
+     "name": "American Pie",
+     "color": "#FFD166",
+     "min": 2,
+     "collections": [2806, 298820]
+    },
+    {
+     "id": "goldenage",
+     "name": "Golden Age Classics",
+     "color": "#FFD93B",
+     "min": 2,
+     "movies": [36804, 284109, 30824, 3687, 3688, 53897, 67018, 36446, 70422, 29553, 85629, 59234]
+    },
+    {
+     "id": "pinoyclassics",
+     "name": "Pinoy Classics",
+     "color": "#FFD166",
+     "min": 2,
+     "movies": [113402, 111653, 215310, 253611, 273217, 288024, 353319, 474616, 112012, 208592, 70707, 8904, 295131, 370021, 305377, 394288, 255888, 111973, 496869, 106865, 217424, 253081, 179387, 179917]
+    },
+    {
+     "id": "koreanaffairs",
+     "name": "Korean Affairs",
+     "color": "#5AC8FA",
+     "min": 2,
+     "movies": [45202, 122126, 50476, 27154, 17903, 269955, 333167, 338803, 50727, 133336, 60192, 115134, 103750, 390845, 64222, 142093, 351523, 554447, 853033, 387844, 302945]
+    },
+    {
+     "id": "tintobrass",
+     "name": "Tinto Brass",
+     "color": "#FF4F9A",
+     "min": 2,
+     "movies": [9453, 50270, 28468, 37265, 27066, 22705, 50124, 40394, 27063, 55580, 52212, 30287, 30301, 50268, 291860, 50269, 98008]
+    },
+    {
+     "id": "nymphomaniac",
+     "name": "Nymphomaniac & More",
+     "color": "#E0B84C",
+     "min": 2,
+     "movies": [258216, 249397, 17609, 76025, 27, 11845, 26338, 5879, 1643, 11013, 250225, 1378, 10497, 649, 26648, 1791, 1364, 4588, 290098, 14174, 2003, 48231, 17993, 38867, 12703, 197082, 370978, 302, 345, 1097549, 64586, 86331, 2469, 8047, 884, 46957, 11986, 7452]
+    },
+    {
+     "id": "latenight",
+     "name": "Late Night Classics",
+     "color": "#F5A623",
+     "min": 2,
+     "collections": [121195, 5202],
+     "movies": [10068, 5203, 5241, 38867, 5234, 35685, 70903, 4561, 19400, 18215, 10802, 9879, 20712, 40814, 14365, 2057],
+     "shows": [1082]
+    },
+    {
+     "id": "emmanuelle",
+     "name": "Emmanuelle",
+     "color": "#FFFFFF",
+     "min": 2,
+     "collections": [661152]
+    },
+    {
+     "id": "storyofo",
+     "name": "Story of O",
+     "color": "#C8102E",
+     "min": 2,
+     "collections": [1110078]
+    },
+    {
+     "id": "ninetiesthrillers",
+     "name": "90s Video Thrillers",
+     "color": "#5AC8FA",
+     "min": 2,
+     "collections": [398707, 760826, 592173, 983382]
+    },
+    {
+     "id": "sexandzen",
+     "name": "Sex and Zen",
+     "color": "#FFD93B",
+     "min": 2,
+     "collections": [395591]
+    }
+   ]
+  },
   "kidseries": {
    "brands": [
     {
@@ -1801,6 +1926,217 @@
      "shows": [72710]
     },
     {
+     "id": "eroticthrillers",
+     "name": "Erotic Thrillers",
+     "color": "#FF4646",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [402, 3093, 10998, 2251, 11507, 2149, 867, 2124, 11863, 9303, 9280, 884, 345, 10944, 14365, 619979, 645710, 11033, 14412, 25284, 8984, 28211, 451955, 337674, 475930, 48781, 10802, 9605, 27958, 53404, 109099, 4588, 290098]
+    },
+    {
+     "id": "femmefatales",
+     "name": "Femme Fatales",
+     "color": "#FF7AB6",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [402, 10998, 210577, 25284, 14412, 19345, 12235, 12150, 2246, 11092, 14864, 577, 4823, 9280, 9303, 996, 11027, 11087, 9605, 37753, 8999, 116, 910571, 1965, 17335, 346685, 109421, 705996]
+    },
+    {
+     "id": "draculanosferatu",
+     "name": "Dracula & Nosferatu",
+     "color": "#FF4646",
+     "genre": "Horror",
+     "min": 2,
+     "movies": [6114, 33521, 6404, 426063, 653, 5620]
+    },
+    {
+     "id": "killerpsychiatrists",
+     "name": "Sinister Psychiatrists",
+     "color": "#A5E887",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [274, 9740, 9533, 11033, 2124, 3093, 109421, 11324, 4174, 20481, 234, 13937, 4970, 340837, 467660, 68727, 4823, 207933, 88174, 11096, 381288, 1592, 12103, 36095, 24461],
+     "shows": [40008]
+    },
+    {
+     "id": "serialkillers",
+     "name": "Serial Killers",
+     "color": "#FF4646",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [807, 1949, 11423, 49797, 13855, 10692, 504, 573, 11167, 11454, 398173, 3432, 1710, 9481, 8843, 1226578, 1427, 67748, 9299, 8740, 103620, 505706, 18912, 68341, 832, 241, 10909, 3133, 10279, 457799],
+     "shows": [67744, 49010]
+    },
+    {
+     "id": "mindgames",
+     "name": "Mind Games",
+     "color": "#C9B8FF",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [550, 629, 77, 2832, 1592, 210577, 670, 1124, 11324, 1586, 4553, 2291, 1018, 10494, 63311, 46738, 1933, 745, 181886, 44214, 2649, 26466, 12149, 340666, 411088, 206487, 220289, 10972, 10226]
+    },
+    {
+     "id": "comicnoir",
+     "name": "Comic-Book Noir",
+     "color": "#FFFFFF",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [187, 189, 8285, 13183, 8592, 9389, 752, 49049, 59, 4147, 13051, 9495, 768, 483906, 341013, 2666, 670, 8909, 1271, 475557, 70074, 561]
+    },
+    {
+     "id": "neonoir",
+     "name": "Neo-Noir",
+     "color": "#5AC8FA",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [64690, 793, 2118, 829, 11368, 14412, 242582, 9270, 638, 77987, 1538, 949, 9303, 25284, 6977, 635, 10427, 10155, 103, 5236, 186, 429200, 398181, 1018, 9280, 18129, 2088, 2112, 9676, 12143, 1847, 171274, 396461]
+    },
+    {
+     "id": "tarantino",
+     "name": "Quentin Tarantino",
+     "color": "#FFD93B",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [680, 68718, 16869, 24, 500, 273248, 393, 466272, 184, 1991]
+    },
+    {
+     "id": "larsvontrier",
+     "name": "Lars von Trier",
+     "color": "#E0B84C",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [258216, 249397, 62215, 398173, 17609, 553, 16, 145, 452, 1951, 9065, 9063]
+    },
+    {
+     "id": "gasparnoe",
+     "name": "Gaspar Noé",
+     "color": "#FF6B3D",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [979, 34647, 507076, 1567, 807070, 599377]
+    },
+    {
+     "id": "vengeancetrilogy",
+     "name": "The Vengeance Trilogy",
+     "color": "#FF7676",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [4689, 670, 4550]
+    },
+    {
+     "id": "dexter",
+     "name": "Dexter",
+     "color": "#E62429",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "shows": [1405, 259909, 219937]
+    },
+    {
+     "id": "twinpeaks",
+     "name": "Twin Peaks",
+     "color": "#C8102E",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "movies": [1923, 284457],
+     "shows": [1920]
+    },
+    {
+     "id": "ispitonyourgrave",
+     "name": "I Spit on Your Grave",
+     "color": "#FF6B6B",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "collections": [219691, 296429]
+    },
+    {
+     "id": "henryserialkiller",
+     "name": "Henry: Portrait of a Serial Killer",
+     "color": "#F5A623",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "collections": [143755]
+    },
+    {
+     "id": "stepfather",
+     "name": "The Stepfather",
+     "color": "#5BC0FF",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "collections": [138706]
+    },
+    {
+     "id": "wolfcreek",
+     "name": "Wolf Creek",
+     "color": "#FFB347",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "collections": [268098]
+    },
+    {
+     "id": "drphibes",
+     "name": "Dr. Phibes",
+     "color": "#B48CFF",
+     "genre": "Dark & Twisted",
+     "min": 2,
+     "collections": [116847]
+    },
+    {
+     "id": "frenchconnection",
+     "name": "The French Connection",
+     "color": "#5BC0FF",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [155474]
+    },
+    {
+     "id": "redriding",
+     "name": "Red Riding",
+     "color": "#FF4646",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [291090]
+    },
+    {
+     "id": "nightwatch",
+     "name": "Nightwatch",
+     "color": "#A5E887",
+     "genre": "Crime & Mystery",
+     "min": 2,
+     "collections": [1172371]
+    },
+    {
+     "id": "ladysnowblood",
+     "name": "Lady Snowblood",
+     "color": "#FFFFFF",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [149191]
+    },
+    {
+     "id": "femaleprisonerscorpion",
+     "name": "Female Prisoner Scorpion",
+     "color": "#FF7676",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [103190]
+    },
+    {
+     "id": "outragefilms",
+     "name": "Outrage",
+     "color": "#E0B84C",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [385528]
+    },
+    {
+     "id": "onemissedcall",
+     "name": "One Missed Call",
+     "color": "#5AC8FA",
+     "genre": "Asian",
+     "min": 2,
+     "collections": [126580]
+    },
+    {
      "id": "batman",
      "name": "Batman",
      "color": "#FFE04A",
@@ -1823,14 +2159,6 @@
      "genre": "Sci-Fi",
      "min": 2,
      "collections": [8650]
-    },
-    {
-     "id": "americanpie",
-     "name": "American Pie",
-     "color": "#FFD166",
-     "genre": "Comedy",
-     "min": 2,
-     "collections": [2806, 298820]
     },
     {
      "id": "scarymovie",
