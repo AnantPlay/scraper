@@ -5,6 +5,7 @@
     "name": "Bingr",
     "url": "https://bingr.st/home",
     "mirrors": [
+     "https://bingr.ac/home",
      "https://snugtv.one/",
      "https://bingr.ac/"
     ],
@@ -218,6 +219,19 @@
     "index": false
    },
    {
+    "name": "dulo",
+    "url": "https://dulo.foo/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Sleepy",
     "url": "https://sleepy.lat/",
     "mirrors": [],
@@ -284,19 +298,6 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "dulo",
-    "url": "https://dulo.foo/",
-    "mirrors": [],
-    "tags": [
-     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -464,7 +465,7 @@
     "url": "https://cno.to/",
     "mirrors": [
      "https://beta.cno.to/",
-     "https://movy.pw/"
+     "https://fli.cx/"
     ],
     "tags": [
      "4K",
@@ -920,6 +921,24 @@
     "index": false
    },
    {
+    "name": "CinemaOS",
+    "url": "https://cinemaos.live/",
+    "mirrors": [
+     "https://cinemaos.tech/",
+     "https://cinemaos.me",
+     "https://cinemaos.in"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "M-Zone",
     "url": "https://m-zone.cc/",
     "mirrors": [
@@ -1103,24 +1122,6 @@
      "1080p",
      "Dual Audio",
      "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "CinemaOS",
-    "url": "https://cinemaos.live/",
-    "mirrors": [
-     "https://cinemaos.tech/",
-     "https://cinemaos.me",
-     "https://cinemaos.in"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1602,7 +1603,7 @@
    },
    {
     "name": "OnionPlay",
-    "url": "https://onionplay.ae/",
+    "url": "https://onionplay.media/",
     "mirrors": [],
     "tags": [
      "1080p",
@@ -1849,7 +1850,7 @@
    },
    {
     "name": "Heartive",
-    "url": "https://heartives.pages.dev/",
+    "url": "https://heartive.watch/",
     "mirrors": [],
     "tags": [
      "12 Sources",
@@ -3087,6 +3088,7 @@
     "name": "Bingr",
     "url": "https://bingr.st/home",
     "mirrors": [
+     "https://bingr.ac/home",
      "https://snugtv.one/",
      "https://bingr.ac/"
     ],
@@ -3300,6 +3302,19 @@
     "index": false
    },
    {
+    "name": "dulo",
+    "url": "https://dulo.foo/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Sleepy",
     "url": "https://sleepy.lat/",
     "mirrors": [],
@@ -3366,19 +3381,6 @@
     "tags": [
      "4K",
      "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "dulo",
-    "url": "https://dulo.foo/",
-    "mirrors": [],
-    "tags": [
-     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3546,7 +3548,7 @@
     "url": "https://cno.to/",
     "mirrors": [
      "https://beta.cno.to/",
-     "https://movy.pw/"
+     "https://fli.cx/"
     ],
     "tags": [
      "4K",
@@ -3905,6 +3907,24 @@
     "index": false
    },
    {
+    "name": "CinemaOS",
+    "url": "https://cinemaos.live/",
+    "mirrors": [
+     "https://cinemaos.tech/",
+     "https://cinemaos.me",
+     "https://cinemaos.in"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "M-Zone",
     "url": "https://m-zone.cc/",
     "mirrors": [
@@ -4088,24 +4108,6 @@
      "1080p",
      "Dual Audio",
      "Pop up + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "CinemaOS",
-    "url": "https://cinemaos.live/",
-    "mirrors": [
-     "https://cinemaos.tech/",
-     "https://cinemaos.me",
-     "https://cinemaos.in"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4587,7 +4589,7 @@
    },
    {
     "name": "OnionPlay",
-    "url": "https://onionplay.ae/",
+    "url": "https://onionplay.media/",
     "mirrors": [],
     "tags": [
      "1080p",
@@ -4834,7 +4836,7 @@
    },
    {
     "name": "Heartive",
-    "url": "https://heartives.pages.dev/",
+    "url": "https://heartive.watch/",
     "mirrors": [],
     "tags": [
      "12 Sources",
@@ -5884,7 +5886,6 @@
     "mirrors": [
      "https://streamcorner.foo/",
      "https://streamcorner.cloud/",
-     "https://streamcorner.fun/",
      "https://beacons.ai/streamcorner"
     ],
     "tags": [],
@@ -6068,6 +6069,20 @@
     "index": false
    },
    {
+    "name": "Live24",
+    "url": "https://livelive24.com/",
+    "mirrors": [
+     "https://livelive24.st/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "TVNow",
     "url": "https://tvnow.st/",
     "mirrors": [],
@@ -6171,20 +6186,6 @@
     "index": false
    },
    {
-    "name": "Live24",
-    "url": "https://livelive24.com/",
-    "mirrors": [
-     "https://livelive24.st/"
-    ],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "vipotv",
     "url": "https://vipotv.com/",
     "mirrors": [],
@@ -6234,6 +6235,15 @@
    {
     "name": "WatchSports",
     "url": "https://watchsports.su/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Full90",
+    "url": "https://full90.org/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -6376,15 +6386,6 @@
    {
     "name": "Sportsurge",
     "url": "https://v2.sportsurge.net/",
-    "mirrors": [],
-    "tags": [],
-    "group": "Live Sports",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Full90",
-    "url": "https://full90.org/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -6536,7 +6537,7 @@
    },
    {
     "name": "FCTV33",
-    "url": "https://www.fctv33go.rest/",
+    "url": "https://www.fctv33go.casa/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -6840,7 +6841,7 @@
    },
    {
     "name": "Time Soccer TV",
-    "url": "https://timesoccertv.com/",
+    "url": "https://timesoccer.tv/",
     "mirrors": [],
     "tags": [
      "Football Replays"
@@ -7115,6 +7116,19 @@
     "group": "Sports Replays",
     "pick": false,
     "index": false
+   },
+   {
+    "name": "HideScore",
+    "url": "https://hidescore.com/",
+    "mirrors": [],
+    "tags": [
+     "Spoiler-Free Sports Highlights",
+     "Ratings",
+     "Schedule"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
    }
   ],
   "anime": [
@@ -7122,6 +7136,7 @@
     "name": "Bingr",
     "url": "https://bingr.st/home",
     "mirrors": [
+     "https://bingr.ac/home",
      "https://snugtv.one/",
      "https://bingr.ac/"
     ],
@@ -7200,7 +7215,8 @@
     "url": "https://gotaku.to/",
     "mirrors": [
      "https://gotaku.ch",
-     "https://gotaku.li"
+     "https://gotaku.li",
+     "https://lite.anipm.pk/"
     ],
     "tags": [
      "Sub",
@@ -7214,9 +7230,7 @@
    {
     "name": "MKissa",
     "url": "https://mkissa.to/",
-    "mirrors": [
-     "https://allmanga.to/"
-    ],
+    "mirrors": [],
     "tags": [
      "Sub",
      "Dub"
@@ -7230,9 +7244,7 @@
     "url": "https://anipm.pk/",
     "mirrors": [
      "https://ani.nz/",
-     "https://ani.vg/",
-     "https://anipm.tv/",
-     "https://ani.pm/"
+     "https://ani.vg/"
     ],
     "tags": [
      "Sub",
@@ -7317,6 +7329,18 @@
      "Sub",
      "Dub",
      "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "AniChan",
+    "url": "https://anichan.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
     ],
     "group": "Anime Streaming",
     "pick": true,
@@ -7413,6 +7437,19 @@
    {
     "name": "Anime Nexus",
     "url": "https://anime.nexus/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AniGato",
+    "url": "https://anigato.lol/",
     "mirrors": [],
     "tags": [
      "Sub",
@@ -7564,19 +7601,6 @@
     "index": false
    },
    {
-    "name": "AniGato",
-    "url": "https://anigato.lol/",
-    "mirrors": [],
-    "tags": [
-     "Sub",
-     "Dub",
-     "Auto-Next"
-    ],
-    "group": "Anime Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "AnimeHeaven",
     "url": "https://animeheaven.me/",
     "mirrors": [],
@@ -7608,18 +7632,6 @@
      "Soft Subs",
      "Dub",
      "Auto-Next"
-    ],
-    "group": "Anime Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "AniChan",
-    "url": "https://anichan.to/",
-    "mirrors": [],
-    "tags": [
-     "Sub",
-     "Dub"
     ],
     "group": "Anime Streaming",
     "pick": false,
@@ -7692,18 +7704,6 @@
    {
     "name": "Anikura",
     "url": "https://anikura.club/",
-    "mirrors": [],
-    "tags": [
-     "Sub",
-     "Dub"
-    ],
-    "group": "Anime Streaming",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "AnimeParadise",
-    "url": "https://www.animeparadise.moe/",
     "mirrors": [],
     "tags": [
      "Sub",
@@ -8219,6 +8219,20 @@
     "index": false
    },
    {
+    "name": "Live24",
+    "url": "https://livelive24.com/",
+    "mirrors": [
+     "https://livelive24.st/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "TVNow",
     "url": "https://tvnow.st/",
     "mirrors": [],
@@ -8325,20 +8339,6 @@
     "name": "CXtv",
     "url": "https://www.cxtvlive.com/",
     "mirrors": [],
-    "tags": [
-     "TV",
-     "Sports"
-    ],
-    "group": "Live TV",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Live24",
-    "url": "https://livelive24.com/",
-    "mirrors": [
-     "https://livelive24.st/"
-    ],
     "tags": [
      "TV",
      "Sports"
@@ -11277,6 +11277,19 @@
   ],
   "Indian Languages": [
    {
+    "name": "Screenscape",
+    "url": "https://screenscape.me/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Kartoons",
     "url": "https://kartoons.to/home",
     "mirrors": [],
@@ -11554,19 +11567,6 @@
      "TV",
      "Anime",
      "720p"
-    ],
-    "group": "Indian Languages",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Screenscape",
-    "url": "https://screenscape.me/",
-    "mirrors": [],
-    "tags": [
-     "Movies",
-     "TV",
-     "Anime"
     ],
     "group": "Indian Languages",
     "pick": false,
@@ -12825,6 +12825,21 @@
     "name": "redecanais",
     "url": "https://redecanais.af/",
     "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Pomfy",
+    "url": "https://pomfy.my/",
+    "mirrors": [
+     "https://pomfy.stream/"
+    ],
     "tags": [
      "Movies",
      "TV",
