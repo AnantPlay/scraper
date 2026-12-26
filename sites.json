@@ -19,19 +19,6 @@
     "index": false
    },
    {
-    "name": "Catflix",
-    "url": "https://catflix.mov/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "PopcornMovies",
     "url": "https://popcornmovies.st/",
     "mirrors": [
@@ -218,11 +205,9 @@
     "index": false
    },
    {
-    "name": "Cuebox",
-    "url": "https://cuebox.tv/",
-    "mirrors": [
-     "https://reelix.ac/"
-    ],
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
     "tags": [
      "4K",
      "External Subs",
@@ -422,6 +407,21 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Cuebox",
+    "url": "https://cuebox.tv/",
+    "mirrors": [
+     "https://reelix.ac/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
@@ -3101,19 +3101,6 @@
     "index": false
    },
    {
-    "name": "Catflix",
-    "url": "https://catflix.mov/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "PopcornMovies",
     "url": "https://popcornmovies.st/",
     "mirrors": [
@@ -3300,11 +3287,9 @@
     "index": false
    },
    {
-    "name": "Cuebox",
-    "url": "https://cuebox.tv/",
-    "mirrors": [
-     "https://reelix.ac/"
-    ],
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
     "tags": [
      "4K",
      "External Subs",
@@ -3504,6 +3489,21 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Cuebox",
+    "url": "https://cuebox.tv/",
+    "mirrors": [
+     "https://reelix.ac/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
      "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
