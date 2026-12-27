@@ -20,21 +20,6 @@
     "index": false
    },
    {
-    "name": "PopcornMovies",
-    "url": "https://popcornmovies.st/",
-    "mirrors": [
-     "https://bingebox.st/"
-    ],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Atlantic",
     "url": "https://atlantic.st/",
     "mirrors": [
@@ -222,6 +207,21 @@
     "name": "dulo",
     "url": "https://dulo.foo/",
     "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
+    "mirrors": [
+     "https://bingebox.st/"
+    ],
     "tags": [
      "4K",
      "External Subs",
@@ -3103,21 +3103,6 @@
     "index": false
    },
    {
-    "name": "PopcornMovies",
-    "url": "https://popcornmovies.st/",
-    "mirrors": [
-     "https://bingebox.st/"
-    ],
-    "tags": [
-     "4K",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Atlantic",
     "url": "https://atlantic.st/",
     "mirrors": [
@@ -3305,6 +3290,21 @@
     "name": "dulo",
     "url": "https://dulo.foo/",
     "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
+    "mirrors": [
+     "https://bingebox.st/"
+    ],
     "tags": [
      "4K",
      "External Subs",
