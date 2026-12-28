@@ -20,22 +20,6 @@
     "index": false
    },
    {
-    "name": "Atlantic",
-    "url": "https://atlantic.st/",
-    "mirrors": [
-     "https://fprime.at/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ShuttleTV",
     "url": "https://shuttletv.pk/",
     "mirrors": [
@@ -175,10 +159,10 @@
    },
    {
     "name": "7Movies",
-    "url": "https://7movies.mn/",
+    "url": "https://7movies.la/",
     "mirrors": [
      "https://7shows.st/",
-     "https://7movies.la/"
+     "https://7movies.mn/"
     ],
     "tags": [
      "4K",
@@ -224,6 +208,22 @@
     ],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Atlantic",
+    "url": "https://atlantic.st/",
+    "mirrors": [
+     "https://fprime.at/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -372,7 +372,9 @@
    {
     "name": "Daoban",
     "url": "https://daoban.lol/",
-    "mirrors": [],
+    "mirrors": [
+     "https://daoban.mom/"
+    ],
     "tags": [
      "4K",
      "Dual Audio",
@@ -385,9 +387,10 @@
    },
    {
     "name": "moanatv.",
-    "url": "https://moanatv.live/",
+    "url": "https://moana.st/",
     "mirrors": [
-     "https://moanatv.lfmx.app/beta"
+     "https://moanatv.live",
+     "https://moanatv.lfmx.app/new"
     ],
     "tags": [
      "4K",
@@ -448,7 +451,8 @@
     "url": "https://aether.st/",
     "mirrors": [
      "https://aether.cx/",
-     "https://aether.ist/"
+     "https://aether.ist/",
+     "https://aether.bar/"
     ],
     "tags": [
      "4K",
@@ -588,6 +592,19 @@
     "tags": [
      "11 Sources",
      "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "AuroraScreen",
+    "url": "https://www.aurorascreen.mov/",
+    "mirrors": [
+     "https://www.aurorascreen.org/"
+    ],
+    "tags": [
+     "4 Sources"
     ],
     "group": "Multi-Server",
     "pick": true,
@@ -768,7 +785,7 @@
    },
    {
     "name": "DramaHQ",
-    "url": "https://dramahq.tv/",
+    "url": "https://dramahq.to/",
     "mirrors": [],
     "tags": [
      "TV",
@@ -955,7 +972,7 @@
     "index": false
    },
    {
-    "name": "4Movie",
+    "name": "4movie",
     "url": "https://4movie.in/",
     "mirrors": [],
     "tags": [
@@ -1103,18 +1120,6 @@
     "index": false
    },
    {
-    "name": "StreamlyFun",
-    "url": "https://streamlyfun.nl/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "Bowd",
     "url": "https://bowdtv.com/",
     "mirrors": [],
@@ -1212,6 +1217,17 @@
     "mirrors": [],
     "tags": [
      "1080p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamlyFun",
+    "url": "https://streamlyfun.nl/",
+    "mirrors": [],
+    "tags": [
+     "4K"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -1771,19 +1787,6 @@
      "480p"
     ],
     "group": "Dedicated-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "AuroraScreen",
-    "url": "https://www.aurorascreen.mov/",
-    "mirrors": [
-     "https://www.aurorascreen.org/"
-    ],
-    "tags": [
-     "4 Sources"
-    ],
-    "group": "Multi-Server",
     "pick": false,
     "index": false
    },
@@ -2543,6 +2546,18 @@
     "index": false
    },
    {
+    "name": "Amasian",
+    "url": "https://amasian.tv/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "KissKH",
     "url": "https://kisskh.ovh/",
     "mirrors": [
@@ -3103,22 +3118,6 @@
     "index": false
    },
    {
-    "name": "Atlantic",
-    "url": "https://atlantic.st/",
-    "mirrors": [
-     "https://fprime.at/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ShuttleTV",
     "url": "https://shuttletv.pk/",
     "mirrors": [
@@ -3258,10 +3257,10 @@
    },
    {
     "name": "7Movies",
-    "url": "https://7movies.mn/",
+    "url": "https://7movies.la/",
     "mirrors": [
      "https://7shows.st/",
-     "https://7movies.la/"
+     "https://7movies.mn/"
     ],
     "tags": [
      "4K",
@@ -3307,6 +3306,22 @@
     ],
     "tags": [
      "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Atlantic",
+    "url": "https://atlantic.st/",
+    "mirrors": [
+     "https://fprime.at/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3455,7 +3470,9 @@
    {
     "name": "Daoban",
     "url": "https://daoban.lol/",
-    "mirrors": [],
+    "mirrors": [
+     "https://daoban.mom/"
+    ],
     "tags": [
      "4K",
      "Dual Audio",
@@ -3468,9 +3485,10 @@
    },
    {
     "name": "moanatv.",
-    "url": "https://moanatv.live/",
+    "url": "https://moana.st/",
     "mirrors": [
-     "https://moanatv.lfmx.app/beta"
+     "https://moanatv.live",
+     "https://moanatv.lfmx.app/new"
     ],
     "tags": [
      "4K",
@@ -3531,7 +3549,8 @@
     "url": "https://aether.st/",
     "mirrors": [
      "https://aether.cx/",
-     "https://aether.ist/"
+     "https://aether.ist/",
+     "https://aether.bar/"
     ],
     "tags": [
      "4K",
@@ -3677,6 +3696,19 @@
     "index": false
    },
    {
+    "name": "AuroraScreen",
+    "url": "https://www.aurorascreen.mov/",
+    "mirrors": [
+     "https://www.aurorascreen.org/"
+    ],
+    "tags": [
+     "4 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Primeshows",
     "url": "https://www.primeshows.org/",
     "mirrors": [
@@ -3801,7 +3833,7 @@
    },
    {
     "name": "DramaHQ",
-    "url": "https://dramahq.tv/",
+    "url": "https://dramahq.to/",
     "mirrors": [],
     "tags": [
      "TV",
@@ -3941,7 +3973,7 @@
     "index": false
    },
    {
-    "name": "4Movie",
+    "name": "4movie",
     "url": "https://4movie.in/",
     "mirrors": [],
     "tags": [
@@ -4089,18 +4121,6 @@
     "index": false
    },
    {
-    "name": "StreamlyFun",
-    "url": "https://streamlyfun.nl/",
-    "mirrors": [],
-    "tags": [
-     "4K",
-     "Popup + Redirect Free"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "Bowd",
     "url": "https://bowdtv.com/",
     "mirrors": [],
@@ -4198,6 +4218,17 @@
     "mirrors": [],
     "tags": [
      "1080p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamlyFun",
+    "url": "https://streamlyfun.nl/",
+    "mirrors": [],
+    "tags": [
+     "4K"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -4757,19 +4788,6 @@
      "480p"
     ],
     "group": "Dedicated-Server",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "AuroraScreen",
-    "url": "https://www.aurorascreen.mov/",
-    "mirrors": [
-     "https://www.aurorascreen.org/"
-    ],
-    "tags": [
-     "4 Sources"
-    ],
-    "group": "Multi-Server",
     "pick": false,
     "index": false
    },
@@ -5659,6 +5677,18 @@
     "index": false
    },
    {
+    "name": "Amasian",
+    "url": "https://amasian.tv/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "KissKH",
     "url": "https://kisskh.ovh/",
     "mirrors": [
@@ -6364,6 +6394,15 @@
    {
     "name": "Cinevid",
     "url": "https://cinevid.link/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamUltras",
+    "url": "https://streamultrashq.com/",
     "mirrors": [],
     "tags": [],
     "group": "Live Sports",
@@ -7244,7 +7283,8 @@
     "url": "https://anipm.pk/",
     "mirrors": [
      "https://ani.nz/",
-     "https://ani.vg/"
+     "https://ani.vg/",
+     "https://ani.pm"
     ],
     "tags": [
      "Sub",
@@ -8525,6 +8565,7 @@
      "https://www.shortverse.com/explore",
      "https://vflix.pages.dev/",
      "https://www.shortoftheweek.com/",
+     "https://cinelet.com/",
      "https://web.watchargo.com/"
     ],
     "tags": [
@@ -10024,21 +10065,8 @@
   ],
   "French": [
    {
-    "name": "FlixVison",
-    "url": "https://flixvision.xyz/",
-    "mirrors": [],
-    "tags": [
-     "Movies",
-     "TV",
-     "Anime"
-    ],
-    "group": "French",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "yablom",
-    "url": "https://pirvab.com/",
+    "name": "zagziv",
+    "url": "https://zagziv.com/",
     "mirrors": [
      "https://dadfoz.com/"
     ],
@@ -10068,7 +10096,7 @@
    },
    {
     "name": "Purstream",
-    "url": "https://purstream.wiki/",
+    "url": "https://purstream.bot/",
     "mirrors": [],
     "tags": [
      "Movies",
@@ -10097,7 +10125,7 @@
    },
    {
     "name": "frembed",
-    "url": "https://frembed.uno/",
+    "url": "https://frembed.blog/",
     "mirrors": [],
     "tags": [
      "Movies",
@@ -10111,7 +10139,7 @@
    },
    {
     "name": "Movix",
-    "url": "https://movix.online/",
+    "url": "https://movix.ninja/",
     "mirrors": [],
     "tags": [
      "Movies",
@@ -11290,17 +11318,6 @@
     "index": false
    },
    {
-    "name": "Kartoons",
-    "url": "https://kartoons.to/home",
-    "mirrors": [],
-    "tags": [
-     "Cartoons"
-    ],
-    "group": "Indian Languages",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "PirateXPlay",
     "url": "https://piratexplay.cc/",
     "mirrors": [],
@@ -11736,6 +11753,18 @@
     "mirrors": [],
     "tags": [
      "TV"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Kartoons",
+    "url": "https://kartoons.to/home",
+    "mirrors": [],
+    "tags": [
+     "Cartoons",
+     "Requires Discord Login"
     ],
     "group": "Indian Languages",
     "pick": false,
@@ -14216,6 +14245,22 @@
     "index": false
    },
    {
+    "name": "[Aether",
+    "url": "https://aether.ist/",
+    "mirrors": [
+     "https://aether.cx/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next"
+    ],
+    "group": "Spanish",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "AnimeAV1",
     "url": "https://animeav1.com/",
     "mirrors": [],
@@ -14326,22 +14371,6 @@
     "tags": [
      "Movies",
      "TV"
-    ],
-    "group": "Spanish",
-    "pick": false,
-    "index": false
-   },
-   {
-    "name": "Aether",
-    "url": "https://aether.ist/",
-    "mirrors": [
-     "https://aether.cx/"
-    ],
-    "tags": [
-     "Movies",
-     "TV",
-     "Anime",
-     "Auto-Next"
     ],
     "group": "Spanish",
     "pick": false,
