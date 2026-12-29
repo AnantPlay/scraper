@@ -20,22 +20,6 @@
     "index": false
    },
    {
-    "name": "ShuttleTV",
-    "url": "https://shuttletv.pk/",
-    "mirrors": [
-     "https://shuttletv.me/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "SweetFox",
     "url": "https://sweetfox.st/",
     "mirrors": [
@@ -249,13 +233,16 @@
     "index": false
    },
    {
-    "name": "Sleepy",
-    "url": "https://sleepy.lat/",
-    "mirrors": [],
+    "name": "ShuttleTV",
+    "url": "https://shuttletv.pk/",
+    "mirrors": [
+     "https://shuttletv.me/"
+    ],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
-     "Pop up + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -424,6 +411,19 @@
      "Dual Audio",
      "External Subs",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3159,22 +3159,6 @@
     "index": false
    },
    {
-    "name": "ShuttleTV",
-    "url": "https://shuttletv.pk/",
-    "mirrors": [
-     "https://shuttletv.me/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "SweetFox",
     "url": "https://sweetfox.st/",
     "mirrors": [
@@ -3388,13 +3372,16 @@
     "index": false
    },
    {
-    "name": "Sleepy",
-    "url": "https://sleepy.lat/",
-    "mirrors": [],
+    "name": "ShuttleTV",
+    "url": "https://shuttletv.pk/",
+    "mirrors": [
+     "https://shuttletv.me/"
+    ],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
-     "Pop up + Redirect Free"
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3563,6 +3550,19 @@
      "Dual Audio",
      "External Subs",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": true,
