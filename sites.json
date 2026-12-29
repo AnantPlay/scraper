@@ -265,22 +265,6 @@
     "index": false
    },
    {
-    "name": "Flixer",
-    "url": "https://flixer.gd",
-    "mirrors": [
-     "https://flixer.su",
-     "https://flixer.cx",
-     "https://hexa.su/"
-    ],
-    "tags": [
-     "1080p",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Nexa",
     "url": "https://nexa.mov/",
     "mirrors": [],
@@ -375,6 +359,7 @@
     "name": "Cuebox",
     "url": "https://cuebox.tv/",
     "mirrors": [
+     "https://coreflix.tv/",
      "https://reelix.ac/"
     ],
     "tags": [
@@ -935,22 +920,6 @@
     "index": false
    },
    {
-    "name": "Lightflix",
-    "url": "https://lightflix.app/",
-    "mirrors": [
-     "https://afterdusk.app/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "NUUH",
     "url": "https://nuuh.lat/",
     "mirrors": [],
@@ -1238,6 +1207,22 @@
     "index": false
    },
    {
+    "name": "Flixer",
+    "url": "https://flixer.gd",
+    "mirrors": [
+     "https://flixer.su",
+     "https://flixer.cx",
+     "https://hexa.su/"
+    ],
+    "tags": [
+     "720p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Willow",
     "url": "https://willowmovies.com/",
     "mirrors": [],
@@ -1347,6 +1332,21 @@
      "1080p",
      "Dual Audio",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Lightflix",
+    "url": "https://lightflix.app/",
+    "mirrors": [
+     "https://afterdusk.app/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3404,22 +3404,6 @@
     "index": false
    },
    {
-    "name": "Flixer",
-    "url": "https://flixer.gd",
-    "mirrors": [
-     "https://flixer.su",
-     "https://flixer.cx",
-     "https://hexa.su/"
-    ],
-    "tags": [
-     "1080p",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "Nexa",
     "url": "https://nexa.mov/",
     "mirrors": [],
@@ -3514,6 +3498,7 @@
     "name": "Cuebox",
     "url": "https://cuebox.tv/",
     "mirrors": [
+     "https://coreflix.tv/",
      "https://reelix.ac/"
     ],
     "tags": [
@@ -3977,22 +3962,6 @@
     "index": false
    },
    {
-    "name": "Lightflix",
-    "url": "https://lightflix.app/",
-    "mirrors": [
-     "https://afterdusk.app/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": false,
-    "index": false
-   },
-   {
     "name": "NUUH",
     "url": "https://nuuh.lat/",
     "mirrors": [],
@@ -4280,6 +4249,22 @@
     "index": false
    },
    {
+    "name": "Flixer",
+    "url": "https://flixer.gd",
+    "mirrors": [
+     "https://flixer.su",
+     "https://flixer.cx",
+     "https://hexa.su/"
+    ],
+    "tags": [
+     "720p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
     "name": "Willow",
     "url": "https://willowmovies.com/",
     "mirrors": [],
@@ -4389,6 +4374,21 @@
      "1080p",
      "Dual Audio",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Lightflix",
+    "url": "https://lightflix.app/",
+    "mirrors": [
+     "https://afterdusk.app/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -7279,6 +7279,8 @@
     "name": "Aniyan",
     "url": "https://aniyan.to/",
     "mirrors": [
+     "https://aniyan.ch/",
+     "https://aniyan.tv/",
      "https://animesuge.cz/"
     ],
     "tags": [
@@ -10239,8 +10241,10 @@
    },
    {
     "name": "Movix",
-    "url": "https://movix.ninja/",
-    "mirrors": [],
+    "url": "https://movix.taxi/",
+    "mirrors": [
+     "https://movix.online/"
+    ],
     "tags": [
      "Movies",
      "TV",
