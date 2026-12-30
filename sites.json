@@ -20,22 +20,6 @@
     "index": false
    },
    {
-    "name": "SweetFox",
-    "url": "https://sweetfox.st/",
-    "mirrors": [
-     "https://111flix.net/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "FlyStream",
     "url": "https://flystream.net/",
     "mirrors": [],
@@ -249,10 +233,10 @@
     "index": false
    },
    {
-    "name": "MeowTV",
-    "url": "https://meowtv.ru/",
+    "name": "SweetFox",
+    "url": "https://sweetfox.st/",
     "mirrors": [
-     "https://flickystream.mov/"
+     "https://111flix.net/"
     ],
     "tags": [
      "4K",
@@ -409,6 +393,22 @@
      "4K",
      "External Subs",
      "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "MeowTV",
+    "url": "https://meowtv.ru/",
+    "mirrors": [
+     "https://flickystream.mov/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3159,22 +3159,6 @@
     "index": false
    },
    {
-    "name": "SweetFox",
-    "url": "https://sweetfox.st/",
-    "mirrors": [
-     "https://111flix.net/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "FlyStream",
     "url": "https://flystream.net/",
     "mirrors": [],
@@ -3388,10 +3372,10 @@
     "index": false
    },
    {
-    "name": "MeowTV",
-    "url": "https://meowtv.ru/",
+    "name": "SweetFox",
+    "url": "https://sweetfox.st/",
     "mirrors": [
-     "https://flickystream.mov/"
+     "https://111flix.net/"
     ],
     "tags": [
      "4K",
@@ -3548,6 +3532,22 @@
      "4K",
      "External Subs",
      "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "MeowTV",
+    "url": "https://meowtv.ru/",
+    "mirrors": [
+     "https://flickystream.mov/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
