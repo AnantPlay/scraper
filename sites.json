@@ -464,6 +464,19 @@
     "index": false
    },
    {
+    "name": "Moovie",
+    "url": "https://moovie.fun/",
+    "mirrors": [],
+    "tags": [
+     "Dual Audio",
+     "External Subtitles",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Bikiniflix",
     "url": "https://bikiniflix.xyz/",
     "mirrors": [],
@@ -1135,6 +1148,20 @@
      "Dual Audio",
      "External Subtitles",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Watchly",
+    "url": "https://watchly.bz/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subtitles",
+     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -3603,6 +3630,19 @@
     "index": false
    },
    {
+    "name": "Moovie",
+    "url": "https://moovie.fun/",
+    "mirrors": [],
+    "tags": [
+     "Dual Audio",
+     "External Subtitles",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
     "name": "Bikiniflix",
     "url": "https://bikiniflix.xyz/",
     "mirrors": [],
@@ -4177,6 +4217,20 @@
      "Dual Audio",
      "External Subtitles",
      "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Watchly",
+    "url": "https://watchly.bz/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subtitles",
+     "Pop up + Redirect Free"
     ],
     "group": "Stream Aggregators",
     "pick": false,
@@ -6696,6 +6750,17 @@
     "tags": [
      "MMA",
      "Wrestling"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SlamVision",
+    "url": "https://ring-channel-tv.emergent.host/",
+    "mirrors": [],
+    "tags": [
+     "Retro Wrestling"
     ],
     "group": "Live Sports",
     "pick": false,
