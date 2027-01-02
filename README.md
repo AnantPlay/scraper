@@ -43,7 +43,7 @@ node events.mjs      # writes events.json
 
 ## Working sites
 
-`working.mjs` opens a film, an episode and an anime episode on every site that has a title link, in a real Chrome window, and looks for a video of ten minutes or more that has started loading. The result is [`working.json`](working.json): for each site, how many checks in a row found no video (0 = one played at the last check). AnantPlay lists sites that played first and sites that failed twice last. It only reads this file: nothing about what someone watches is sent anywhere. A site that asks for a human check, or that could not be reached, keeps its last result. A GitHub Action runs it once a day; when fewer than ten checks play, the run fails and the old file stays.
+`working.mjs` opens a film, an episode and an anime episode on every site that has a title link, in a real Chrome window, and looks for a video of ten minutes or more that has started loading. The result is [`working.json`](working.json): for each site, how many checks in a row found no video (0 = one played at the last check). AnantPlay lists sites that played first and sites that failed twice last. It only reads this file: nothing about what someone watches is sent anywhere. A site that asks for a human check, or that could not be reached, keeps its last result. A GitHub Action runs it once a day, through the app's own WARP helper (many sites turn a data center's address away); when fewer than ten checks play, the run fails and the old file stays.
 
 ```sh
 node working.mjs                     # needs a Chrome started with --remote-debugging-port=9222

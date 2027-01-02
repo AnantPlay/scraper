@@ -21,12 +21,28 @@ jobs:
         with:
           node-version: "22"
       - run: node --test
-      - name: Start Chrome in a window on a virtual screen
+      - uses: actions/checkout@v4   # for its WARP helper: the sites are opened the way the app opens them, many turn a data center away
+        with:
+          repository: AnantPlay/android
+          path: app
+          sparse-checkout: warp
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: app/warp/go.mod
+          cache-dependency-path: app/warp/go.sum
+      - run: cd app/warp && go build -o "$RUNNER_TEMP/warp" .
+      - name: Check the sites through WARP
+        # one step: the helper ends with the shell that started it
         run: |
-          xvfb-run -a google-chrome --remote-debugging-port=9222 --user-data-dir="$RUNNER_TEMP/chrome" --window-size=1280,720 \
+          mkdir "$RUNNER_TEMP/state"
+          SSL_CERT_DIR=/etc/ssl/certs "$RUNNER_TEMP/warp" "$RUNNER_TEMP/state" > "$RUNNER_TEMP/warp.log" 2>&1 &
+          for i in $(seq 90); do grep -qE "^(READY|FAIL)" "$RUNNER_TEMP/warp.log" && break; sleep 1; done
+          port=$(sed -n 's/^READY //p' "$RUNNER_TEMP/warp.log")
+          curl -sf -m 20 -x "http://127.0.0.1:$port" https://www.cloudflare.com/cdn-cgi/trace | grep -x "warp=on" || { cat "$RUNNER_TEMP/warp.log"; exit 1; }
+          xvfb-run -a google-chrome --proxy-server="http://127.0.0.1:$port" --remote-debugging-port=9222 --user-data-dir="$RUNNER_TEMP/chrome" --window-size=1280,720 \
             --autoplay-policy=no-user-gesture-required --mute-audio --no-first-run --no-default-browser-check about:blank > "$RUNNER_TEMP/chrome.log" 2>&1 &
           curl -sf --retry 30 --retry-delay 1 --retry-all-errors http://127.0.0.1:9222/json/version || { cat "$RUNNER_TEMP/chrome.log"; exit 1; }
-      - run: node working.mjs working.json
+          node working.mjs working.json
       - name: Commit when it changed
         run: |
           git add working.json
