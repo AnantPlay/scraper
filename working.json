@@ -1,11 +1,11 @@
 {
- "at": 1798860343,
+ "at": 1798887671,
  "sites": {
-  "vivarium": {
+  "arrowtv": {
    "movie": 0,
    "episode": 0
   },
-  "arrowtv": {
+  "cinejoy": {
    "movie": 0,
    "episode": 0
   },
@@ -14,10 +14,6 @@
    "movie": 0
   },
   "vumeto": {
-   "movie": 0,
-   "episode": 0
-  },
-  "cinejoy": {
    "movie": 0,
    "episode": 0
   },
@@ -32,23 +28,27 @@
   "atlantic": {
    "episode": 0,
    "movie": 0,
-   "anime": 1
+   "anime": 0
   },
   "ghostflix": {
    "episode": 0,
    "movie": 0
   },
   "shuttletv": {
-   "episode": 0,
-   "movie": 0
-  },
-  "catflix": {
-   "movie": 1
+   "movie": 0,
+   "episode": 0
   },
   "flystream": {
-   "movie": 0,
    "episode": 0,
-   "anime": 0
+   "movie": 0,
+   "anime": 1
+  },
+  "catflix": {
+   "movie": 0
+  },
+  "vivarium": {
+   "movie": 0,
+   "episode": 0
   },
   "thugtv": {
    "movie": 0
@@ -61,6 +61,7 @@
    "episode": 0
   },
   "meowtv": {
+   "movie": 0,
    "episode": 0
   },
   "nexa": {
@@ -68,33 +69,33 @@
    "episode": 0
   },
   "cinelite": {
-   "movie": 1,
-   "episode": 1
+   "episode": 2,
+   "movie": 2
   },
   "cno": {
    "movie": 0,
    "episode": 0
   },
-  "aether": {
-   "movie": 0
-  },
   "moovie": {
    "episode": 0,
    "movie": 0
   },
-  "anicine": {
-   "movie": 0,
-   "anime": 0,
-   "episode": 0
+  "aether": {
+   "movie": 0
   },
   "basementx": {
-   "movie": 1
+   "movie": 2
   },
-  "zetmoon": {
+  "anicine": {
+   "movie": 1,
+   "episode": 1,
+   "anime": 1
+  },
+  "primeshows": {
    "movie": 0,
    "episode": 0
   },
-  "primeshows": {
+  "zetmoon": {
    "movie": 0,
    "episode": 0
   },
@@ -103,18 +104,18 @@
   },
   "1waves": {
    "episode": 0,
-   "movie": 1
+   "movie": 2
   },
   "aurorascreen": {
-   "movie": 1
+   "movie": 2
   },
   "chillflix": {
    "movie": 0,
    "episode": 0
   },
   "watched": {
-   "movie": 1,
-   "episode": 1
+   "movie": 2,
+   "episode": 2
   },
   "m-zone": {
    "movie": 0,
@@ -128,12 +129,12 @@
    "movie": 0,
    "episode": 0
   },
+  "reeflix": {
+   "movie": 2,
+   "episode": 2
+  },
   "svstream": {
    "movie": 0
-  },
-  "reeflix": {
-   "movie": 1,
-   "episode": 1
   },
   "kaizoku": {
    "movie": 0,
@@ -141,45 +142,49 @@
    "anime": 0
   },
   "bowdtv": {
-   "movie": 1
+   "movie": 2
   },
   "stellar": {
-   "movie": 1,
-   "episode": 1
+   "movie": 2,
+   "episode": 2
   },
   "vaultplayer.co": {
-   "movie": 1
+   "movie": 2
   },
   "vidplay": {
-   "movie": 1,
-   "episode": 1
+   "movie": 2,
+   "episode": 2
   },
   "flixer": {
    "episode": 0,
-   "movie": 1
+   "movie": 2
   },
   "hivex": {
-   "movie": 1
+   "movie": 2
   },
   "web.nxsha": {
    "movie": 0,
    "episode": 0
   },
-  "willowmovies": {
-   "movie": 1,
-   "episode": 1
-  },
   "cineruv": {
    "episode": 0,
    "movie": 0
   },
+  "willowmovies": {
+   "episode": 2,
+   "movie": 2
+  },
   "cinebros": {
-   "episode": 0,
-   "movie": 0
+   "movie": 1,
+   "episode": 1
+  },
+  "lightflix": {
+   "movie": 2,
+   "episode": 2
   },
   "framextv": {
-   "movie": 0,
-   "episode": 0
+   "episode": 0,
+   "movie": 0
   },
   "mapple": {
    "movie": 0,
@@ -191,57 +196,53 @@
   },
   "smashystream": {
    "episode": 0,
-   "movie": 1,
-   "anime": 1
-  },
-  "lightflix": {
-   "movie": 1,
-   "episode": 1
-  },
-  "zoryva": {
-   "movie": 0
+   "movie": 2,
+   "anime": 2
   },
   "netplayz": {
    "movie": 0,
    "episode": 0
   },
   "novahd": {
-   "episode": 1,
-   "movie": 1
+   "episode": 2,
+   "movie": 2
+  },
+  "zoryva": {
+   "movie": 0
   },
   "cinefork": {
    "movie": 0
   },
   "kofi": {
-   "movie": 1,
-   "episode": 1
-  },
-  "fmfau": {
-   "movie": 0
+   "episode": 2,
+   "movie": 2
   },
   "streamwatch": {
    "movie": 0
   },
   "kdesa": {
+   "movie": 2
+  },
+  "fmfau": {
    "movie": 1
   },
   "flixtrz": {
-   "movie": 1,
-   "episode": 1
+   "movie": 2,
+   "episode": 2
   },
   "vidbox": {
-   "movie": 1
+   "movie": 2
   },
-  "hdtoday.com": {
-   "movie": 0
+  "candlestream": {
+   "movie": 2,
+   "episode": 2
   },
   "cineshine": {
    "episode": 0,
    "movie": 0
   },
-  "candlestream": {
-   "movie": 1,
-   "episode": 1
+  "hdtoday.com": {
+   "movie": 0
   },
   "comvie": {
    "movie": 0,
@@ -256,31 +257,31 @@
    "episode": 0
   },
   "watch.cinewave.qzz": {
-   "movie": 1
+   "movie": 2
   },
   "aloso.vercel": {
-   "movie": 1,
-   "episode": 1
+   "movie": 2,
+   "episode": 2
   },
   "bingeflix": {
-   "movie": 1,
-   "episode": 1
+   "movie": 2,
+   "episode": 2
   },
   "fishystream-app.pages": {
    "movie": 0,
    "episode": 0
   },
-  "cine-nest-nine.vercel": {
+  "meowly.qzz": {
    "movie": 1
   },
-  "cinebytv": {
-   "movie": 1
+  "cine-nest-nine.vercel": {
+   "movie": 2
   },
   "animex": {
    "anime": 0
   },
-  "nekowatch": {
-   "anime": 0
+  "cinebytv": {
+   "movie": 2
   },
   "anidap": {
    "anime": 0
@@ -288,12 +289,12 @@
   "meguanime": {
    "anime": 0
   },
-  "meowly.qzz": {
-   "movie": 1
-  },
   "watchorbit": {
-   "movie": 1,
-   "episode": 1
+   "movie": 2,
+   "episode": 2
+  },
+  "nekowatch": {
+   "anime": 0
   },
   "anigato": {
    "anime": 0
@@ -305,40 +306,40 @@
    "anime": 0
   },
   "anistream": {
-   "anime": 1
+   "anime": 2
   },
   "justanime": {
-   "anime": 1
+   "anime": 2
   },
   "2dhive": {
    "anime": 0
   },
   "animey": {
-   "anime": 1
-  },
-  "tsukuyomi": {
-   "anime": 0
+   "anime": 2
   },
   "shonen": {
+   "anime": 0
+  },
+  "tsukuyomi": {
    "anime": 0
   },
   "yomi": {
    "anime": 0
   },
+  "zen-bu": {
+   "anime": 0
+  },
   "yenime": {
-   "anime": 1
+   "anime": 2
   },
   "kawaiianime": {
    "anime": 0
   },
   "aniclover": {
-   "anime": 1
+   "anime": 2
   },
   "animedex": {
-   "anime": 1
-  },
-  "zen-bu": {
-   "anime": 1
+   "anime": 2
   }
  }
 }
