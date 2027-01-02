@@ -20,23 +20,6 @@
     "index": false
    },
    {
-    "name": "Vivarium",
-    "url": "https://vivarium.st/",
-    "mirrors": [
-     "https://vivarium.cx/",
-     "https://sinya.st/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ArrowTV",
     "url": "https://arrowtv.net/",
     "mirrors": [
@@ -249,11 +232,15 @@
     "index": false
    },
    {
-    "name": "BingeBang",
-    "url": "https://bingebang.sx/",
-    "mirrors": [],
+    "name": "Vivarium",
+    "url": "https://vivarium.st/",
+    "mirrors": [
+     "https://vivarium.cx/",
+     "https://sinya.st/"
+    ],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -410,6 +397,19 @@
      "4K",
      "Dual Audio",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "BingeBang",
+    "url": "https://bingebang.sx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
@@ -3186,23 +3186,6 @@
     "index": false
    },
    {
-    "name": "Vivarium",
-    "url": "https://vivarium.st/",
-    "mirrors": [
-     "https://vivarium.cx/",
-     "https://sinya.st/"
-    ],
-    "tags": [
-     "4K",
-     "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
     "name": "ArrowTV",
     "url": "https://arrowtv.net/",
     "mirrors": [
@@ -3415,11 +3398,15 @@
     "index": false
    },
    {
-    "name": "BingeBang",
-    "url": "https://bingebang.sx/",
-    "mirrors": [],
+    "name": "Vivarium",
+    "url": "https://vivarium.st/",
+    "mirrors": [
+     "https://vivarium.cx/",
+     "https://sinya.st/"
+    ],
     "tags": [
      "4K",
+     "Dual Audio",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3576,6 +3563,19 @@
      "4K",
      "Dual Audio",
      "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "BingeBang",
+    "url": "https://bingebang.sx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
     ],
     "group": "Stream Aggregators",
     "pick": true,
